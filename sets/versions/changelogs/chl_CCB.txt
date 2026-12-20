@@ -1,4 +1,18 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Arcane Encore added.
+Masked Fearcaller added.
+Strike Twice added.
+Voyage into the Unknown added.
+Shomi, Wanderer of Tales added.
+Facsimile of Faith added.
+Too Many Mouths to Feed added.
+Aryeh added.
+
+
+
+VERSION 2 CHANGELOG
 ====================
 
 No changes.
