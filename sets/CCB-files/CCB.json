@@ -1,6 +1,6 @@
 ﻿{
     "name": "Community Cube",
-    "formats": "Cube",
+    "formats": "",
     "image_type": "png",
     "draft_structure": "none",
     "unpreviewed": "card back",
@@ -1697,5 +1697,5 @@
             "notes": ""
         }
     ],
-    "version": 1
+    "version": 2
 }
