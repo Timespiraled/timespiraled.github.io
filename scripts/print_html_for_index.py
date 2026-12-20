@@ -9,13 +9,16 @@ def generateHTML():
 	html_content = '''<html>
 	<head>
 		<title>MSE Set Hub</title>
-		<link rel="icon" type="image/x-icon" href="/img/favicon.png">
+		<link rel="icon" type="image/x-icon" href="./img/favicon.png">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	</head>
+	<script title="root">
+		const rootPath = ".";
+	</script>
 	<style>
 	@font-face {
 	  font-family: 'Beleren Small Caps';
-	  src: url('/resources/beleren-caps.ttf');
+	  src: url('./resources/beleren-caps.ttf');
 	}
 	body {
 		background-image: linear-gradient(to top, #ffdde1, #ee9ca7);
@@ -38,7 +41,7 @@ def generateHTML():
 		max-height: 200px;
 		display: block;
 		margin: auto;
-		padding-bottom: 20px;
+		padding: 20px 0;
 	}
 	select {
 		position: absolute;
@@ -104,10 +107,10 @@ def generateHTML():
 		border-bottom: 2px solid #171717;
 	}
 	.button-grid {
-		display: grid;
+		display: flex;
+		justify-content: center;
 		margin: auto;
-		grid-template-columns: repeat(3, 1fr);
-		gap: 20px;
+		gap: 12px;
 		padding-top: 10px;
 		padding-bottom: 20px;
 	}
@@ -115,10 +118,10 @@ def generateHTML():
 		background-color: #171717;
 		border: none;
 		color: #f3f3f3;
-		border-radius: 5px;
+		border-radius: 8px;
 		cursor: pointer;
-		font-size: 15px;
-		width: 150px;
+		font-size: 14px;
+		width: 135px;
 		height: 35px;
 		display: flex;
 		align-items: center;
@@ -160,6 +163,7 @@ def generateHTML():
 		width: 100%;
 		display: block;
 		margin: auto;
+		border-radius: 3.733% / 2.677%;
 	}
 	.set-icon-container {
 		font-family: 'Beleren Small Caps';
@@ -188,7 +192,6 @@ def generateHTML():
 	}
 	.set-icon-name {
 		min-height: 30px;
-		height: 100%;
 	}
 	@media ( max-width: 750px ) {
 		.item-container {
@@ -211,9 +214,11 @@ def generateHTML():
 			<img class="banner" src="img/banner.png"></img>
 			<input type="text" inputmode="search" placeholder="Search ..." autofocus="autofocus" name="search" id="search" spellcheck="false" autocomplete="off" autocorrext="off" spellcheck="false">
 			<div class="button-grid">
-				<button onclick="goToSets()"><img src="/img/sets.png" class="btn-img">All Sets</button>
-				<button onclick="goToDeckbuilder()"><img src="/img/deck.png" class="btn-img">Deckbuilder</button>
-				<button onclick="randomCard()"><img src="/img/random.png" class="btn-img">Random Card</button>
+				<button onclick="goToSets()"><img src="img/sets.png" class="btn-img">All Sets</button>
+				<button id="home-articles-btn" onclick="goToArticles()" style="display: none;"><img src="img/articles.png" class="btn-img">Articles</button>
+				<button id="home-decks-btn" onclick="goToDecks()" style="display: none;"><img src="img/deck.png" class="btn-img">Decks</button>
+				<button onclick="goToDeckbuilder()"><img src="img/deckbuilder.png" class="btn-img">Deckbuilder</button>
+				<button onclick="randomCard()"><img src="img/random.png" class="btn-img">Random</button>
 			</div>
 			<div class="two-part-grid">
 				<div class="container" id="preview-container">
@@ -230,6 +235,9 @@ def generateHTML():
 		'''
 		set_codes = so_json[key]
 		for code in set_codes:
+			if code == "":
+				continue
+			set_name = 'MISSING'
 			if not os.path.exists(os.path.join('sets', code + '-files', 'ignore.txt')):
 				with open(os.path.join('lists', 'all-sets.json'), encoding='utf-8-sig') as f:
 					data = json.load(f)
@@ -239,7 +247,7 @@ def generateHTML():
 							break
 
 				html_content += '''<div class="set-icon-container">
-									<a href="''' + code + '''-spoiler"><div class="set-icon"><img src="sets/''' + code + '''-files/icon.png" title="''' + set_name + '''"></img></div>
+									<a href="previews/''' + code + '''"><div class="set-icon"><img src="sets/''' + code + '''-files/icon.png" title="''' + set_name + '''"></img></div>
 									<div class="set-icon-name">''' + set_name + '''</div></a>
 								</div>
 				'''
@@ -258,10 +266,23 @@ def generateHTML():
 			let gradients = [];
 			let card_list_arrayified = [];
 			let specialchars = "";
+			let initial_gradient = true;
 
 			document.addEventListener("DOMContentLoaded", async function () {
+				// Hide Articles if none exist
+				fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+					.then(response => {
+						if (response.ok) document.getElementById('home-articles-btn').style.display = 'flex';
+					}).catch(() => {});
+
+				// Hide Decks if none exist
+				fetch(rootPath + '/decks.html', { method: 'HEAD' })
+					.then(response => {
+						if (response.ok) document.getElementById('home-decks-btn').style.display = 'flex';
+					}).catch(() => {});
+
 				try {
-					const response = await fetch('./resources/gradients.json');
+					const response = await fetch(rootPath + '/resources/gradients.json');
 					raw_gradients = await response.json();
 				}
 				catch(error) {
@@ -273,7 +294,7 @@ def generateHTML():
 
 				'''
 
-	with open(os.path.join('resources', 'snippets', 'load-files.txt'), encoding='utf-8-sig') as f:
+	with open(os.path.join('scripts', 'snippets', 'load-files.txt'), encoding='utf-8-sig') as f:
 		snippet = f.read()
 		html_content += snippet
 	
@@ -306,18 +327,29 @@ def generateHTML():
 				const card_stats = card_list_cleaned[cotd];
 
 				const a = document.createElement("a");
-				let card_name = card_stats.card_name;
-				for (const char of specialchars)
-				{
-					card_name = card_name.replaceAll(char, "");
+
+				const url = new URL(rootPath + '/card', window.location.origin);
+				const params = {
+					set: card_stats.set,
+					num: card_stats.number,
+					name: card_stats.card_name
 				}
-				a.href = '/cards/' + card_stats.set + '/' + card_stats.number + '_' + card_name;
+				for (const key in params) {
+					url.searchParams.append(key, params[key]);
+				}
+				a.href = url;
 
 				const img = document.createElement("img");
 				img.id = "cotd";
 
-
-				img.src = '/sets/' + card_stats.set + '-files/img/' + card_stats.number + '_' + card_stats.card_name + (card_stats.shape.includes('double') ? '_front' : '') + '.' + card_stats.image_type;
+				if ("position" in card_stats)
+				{
+					img.src = rootPath + '/sets/' + card_stats.set + '-files/img/' + card_stats.position + (card_stats.shape.includes('double') ? '_front' : '') + '.' + card_stats.image_type;
+				}
+				else
+				{
+					img.src = rootPath + '/sets/' + card_stats.set + '-files/img/' + card_stats.number + '_' + card_stats.card_name + (card_stats.shape.includes('double') ? '_front' : '') + '.' + card_stats.image_type;
+				}
 
 				a.append(img);
 				document.getElementById("cotd-image").append(a);
@@ -378,7 +410,12 @@ def generateHTML():
 			}
 
 			function setGradient() {
-				gradient = document.getElementById("color-select").value;
+				if (!initial_gradient || !localStorage.getItem("gradient"))
+				{
+					localStorage.setItem("gradient", document.getElementById("color-select").value);
+				}
+				
+				gradient = localStorage.getItem("gradient");
 
 				gradTop = "#000000";
 				gradBottom = "#FFFFFF";
@@ -390,25 +427,41 @@ def generateHTML():
 						gradBottom = grad.color2;
 					}
 				}
+				
+				if (initial_gradient)
+				{
+					document.getElementById("color-select").value = gradient;
+				}
 
+				initial_gradient = false;
 				document.body.style.backgroundImage = `linear-gradient(to bottom, ${gradTop}, ${gradBottom})`;
 			}
 
 			function goToSets() {
-				window.location = ("/all-sets");
+				window.location = (rootPath + "/all-sets");
+			}
+
+			function goToArticles() {
+				window.location = (rootPath + "/all-articles");
+			}
+
+			function goToDecks() {
+				window.location = (rootPath + "/decks");
 			}
 
 			function goToDeckbuilder() {
-				window.location = ("/deckbuilder");
+				window.location = (rootPath + "/deckbuilder");
 			}
 
 			function search() {
-				window.location = ("search?search=" + document.getElementById("search").value);
+				const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+				url.searchParams.append('search', document.getElementById("search").value);
+				window.location.href = url.pathname + url.search;
 			}
 
 			'''
 
-	with open(os.path.join('resources', 'snippets', 'random-card.txt'), encoding='utf-8-sig') as f:
+	with open(os.path.join('scripts', 'snippets', 'random-card.txt'), encoding='utf-8-sig') as f:
 		snippet = f.read()
 		html_content += snippet
 

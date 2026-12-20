@@ -1,50 +1,118 @@
 function tokenizeTerms(searchTerms)
 		{
-			let searchTokens = [];
-			let key = 0;
-			let inParens = false;
-			let inQuotes = false;
-			for (let i = 0; i < searchTerms.length; i++)
+			let tokens = [];
+			let i = 0;
+			while (i < searchTerms.length)
 			{
-				if (searchTerms.charAt(i) == '(')
+				if (searchTerms[i] == ' ' || searchTerms[i] == '\t' || searchTerms[i] == '\n' || searchTerms[i] == '\r')
 				{
-					inParens = true;
+					i++;
+					continue;
 				}
-				if (searchTerms.charAt(i) == ')')
+
+				let start = i;
+				if (searchTerms[i] == '-')
 				{
-					inParens = false;
+					i++;
 				}
-				if (!inParens && !inQuotes && (searchTerms.charAt(i) == '"' || searchTerms.charAt(i) == '“' || searchTerms.charAt(i) == '/'))
+				while (i < searchTerms.length && /[a-zA-Z0-9_]/.test(searchTerms[i]))
 				{
-					inQuotes = true;
+					i++;
 				}
-				else if (!inParens && inQuotes && (searchTerms.charAt(i) == '"' || searchTerms.charAt(i) == '”' || searchTerms.charAt(i) == '/'))
+				if (i < searchTerms.length && /[!:<>=]/.test(searchTerms[i]))
 				{
-					inQuotes = false;
+					i++;
+					if (i < searchTerms.length && searchTerms[i] == '=')
+					{
+						i++;
+					}
 				}
-				if (searchTerms.charAt(i) == ' ' && !inParens && !inQuotes)
+
+				if (i < searchTerms.length)
 				{
-					searchTokens.push(searchTerms.substring(key, i));
-					key = i + 1;
+					if (searchTerms[i] == '"' || searchTerms[i] == '“')
+					{
+						let quoteChar = searchTerms[i];
+						let endChar = quoteChar == '“' ? '”' : '"';
+						i++;
+						while (i < searchTerms.length && searchTerms[i] != endChar)
+						{
+							i++;
+						}
+						if (i < searchTerms.length)
+						{
+							i++;
+						}
+						tokens.push(searchTerms.substring(start, i));
+					}
+					else if (searchTerms[i] == '(')
+					{
+						let parenCount = 0;
+						while (i < searchTerms.length)
+						{
+							if (searchTerms[i] == '(')
+							{
+								parenCount++;
+							}
+							else if (searchTerms[i] == ')')
+							{
+								parenCount--;
+							}
+							i++;
+							if (parenCount == 0)
+							{
+								break;
+							}
+						}
+						tokens.push(searchTerms.substring(start, i));
+					}
+					else if (searchTerms[i] == '/')
+					{
+						i++;
+						while (i < searchTerms.length && searchTerms[i] != '/')
+						{
+							i++;
+						}
+						if (i < searchTerms.length)
+						{
+							i++;
+						}
+						tokens.push(searchTerms.substring(start, i));
+					}
+					else
+					{
+						while (i < searchTerms.length && !/[ "\(\)\/“”]/.test(searchTerms[i]))
+						{
+							i++;
+						}
+						tokens.push(searchTerms.substring(start, i));
+					}
 				}
-				if (i == searchTerms.length - 1)
+				else if (start < i)
 				{
-					searchTokens.push(searchTerms.substring(key));
+					tokens.push(searchTerms.substring(start, i));
 				}
 			}
 
-			return searchTokens;
+			return tokens;
 		}
 
 		function searchAllTokens(card, tokens)
 		{
-			if (tokens.length < 1)
+			if (tokens == null || tokens == '')
 			{
 				return true;
 			}
+
+			tokens = tokens.filter(t => !t.startsWith("sort:") && !t.startsWith("direction:"));
+			if (tokens.length == 0)
+			{
+				return true;
+			}
+
 			for (let i = 0; i < tokens.length; i++)
 			{
-				if (tokens[i].charAt(0) == '*')
+				if (tokens[i].charAt(0) == '+')
 				{
 					return searchAllTokens(card, tokens.slice(0, i)) && searchAllTokens(card, tokens.slice(i + 1));
 				}
@@ -86,6 +154,31 @@ function tokenizeTerms(searchTerms)
 			return ret_str;
 		}
 
+		function convertToMV(cost)
+		{
+			let mv = 0;
+			
+			costTokens = cost.substring(1, cost.length - 1).replaceAll("}{"," ").split(' ');
+			for (const token of costTokens)
+			{
+				if (isDecimal(token))
+				{
+					mv += parseInt(token);
+				}
+				// 2brid
+				else if (token.includes('2'))
+				{
+					mv += 2;
+				}
+				else if (token != "x" && token != "")
+				{
+					mv += 1;
+				}
+			}
+
+			return mv;
+		}
+
 		function searchToken(card, token)
 		{
 			let card_stats = [];
@@ -103,13 +196,13 @@ function tokenizeTerms(searchTerms)
 			}
 
 			let card_name = card_stats.card_name;
-			let card_color = card_stats.color != "" ? card_stats.color : "c";
+			let card_color = card_stats.color;
 			let card_rarity = card_stats.rarity;
 			let card_type = card_stats.type;
 			// 4: collector number
 			let card_ci = removeDuplicateChars(card_stats.color_identity);
 			let card_cost = card_stats.cost;
-			let card_mv = isDecimal(card_cost.charAt(1)) ? parseInt(card_cost.substring(1, card_cost.indexOf('}'))) + card_cost.replaceAll('x','').split('{').length - 2 : card_cost.replaceAll('x','').split('{').length - 1;
+			let card_mv = convertToMV(card_cost);
 			//Strip out the lingering [i][/i] and [b][/b] tags while we're searching just in case someone decided to bold something in the
 			//middle of their rules text for some reason
 			let card_oracle_text = card_stats.rules_text != "" ? card_stats.rules_text.replace(/\[(\/)?([ib])\]/g, "") : card_stats.special_text.replace(/\[(\/)?([ib])\]/g, "");
@@ -119,11 +212,14 @@ function tokenizeTerms(searchTerms)
 			let card_set = card_stats.set;
 			let card_loyalty = card_stats.loyalty;
 			let card_notes = card_stats.notes;
+			let card_artist = card_stats.artist;
+			let card_alias = card_stats.alias ? card_stats.alias : ""; // do this so that we have backwards compatibility
+			let card_ft = card_stats.flavor_text ? card_stats.flavor_text : "";
 			let card_color_2 = "";
 			let card_cost_2 = "";
 			let card_power_2 = "";
 			let card_toughness_2 = "";
-			let card_loyalty_2 = ""
+			let card_loyalty_2 = "";
 
 			let color_map = new Map([
 				["azorius", "wu"],
@@ -154,27 +250,40 @@ function tokenizeTerms(searchTerms)
 				card_name = card_name + "	" + card_stats.card_name2;
 				card_type = card_type + "	" + card_stats.type2;
 				card_oracle_text = card_oracle_text + "	" + (card_stats.rules_text2 != "" ? card_stats.rules_text2.replace(/\[(\/)?([ib])\]/g, "") : card_stats.special_text2.replace(/\[(\/)?([ib])\]/g, ""));
-				card_color_2 = card_stats.color2 != "" ? card_stats.color2 : "c";
+				if (card_stats.flavor_text2)
+				{
+					card_ft = card_ft + "\n" + card_stats.flavor_text2;
+				}
+				card_color_2 = card_stats.color2;
 				card_cost_2 = card_stats.cost2;
 				card_power_2 = card_stats.pt2.substring(0,card_stats.pt2.indexOf('/'));
 				card_toughness_2 = card_stats.pt.substring(card_stats.pt.indexOf('/')+1);
 				card_loyalty_2 = card_stats.loyalty2;
 			}
 
-			token = token.replaceAll("~", card_name).replaceAll("cardname", card_name).replaceAll('"','').replaceAll('/','').replaceAll('“','').replaceAll('”','');
+			function includesWithPossessive(text, token) {
+				if (!text || !token) return false;
+				if (text.includes(token)) return true;
+				if (token.endsWith('s')) {
+					let possessive = token.slice(0, -1) + "'s";
+					if (text.includes(possessive)) return true;
+				}
+				return false;
+			}
 
-			const modifierRegex = /[!:<>=]+/g;
+			token = token.replaceAll("~", card_name).replaceAll("cardname", card_name).replaceAll('"','').replaceAll('“','').replaceAll('”','');
+
+			const modifierRegex = /[!:<>=][=]*/g;
 			const match = token.match(modifierRegex);
 
 			if (match)
 			{
 				const modifier = match[0];
-				const term = token.substring(0, token.indexOf(modifier));
+				const term = token.substring(0, token.indexOf(modifier)).toLowerCase();
 				let check = token.substring(token.indexOf(modifier) + modifier.length);
-
-				if (color_map.has(check))
+				if (!(check.startsWith("/") && check.endsWith("/")))
 				{
-					check = color_map.get(check);
+					check = check.toLowerCase();
 				}
 
 				// availableTokens = ["mv", "c", "ci", "t", "o", "pow", "tou", "r", "is"]
@@ -199,7 +308,7 @@ function tokenizeTerms(searchTerms)
 
 					}
 				} */
-				if (term == "mv")
+				if (term == "mv" || term == "cmc")
 				{
 					if (modifier == "!" || modifier == "=")
 					{
@@ -228,57 +337,83 @@ function tokenizeTerms(searchTerms)
 				}
 				if (term == "c" || term == "color")
 				{
-					if (modifier == "!" || modifier == "=")
+					if (color_map.has(check))
 					{
-						if (!isNaN(check))
+						check = color_map.get(check);
+					}
+					if (!isNaN(check))
+					{
+						if (modifier == "!" || modifier == "=")
 						{
 							return card_color.length == parseInt(check);
 						}
-						return (card_color.split("").sort().join("") == check.split("").sort().join(""));
-					}
-					else if (modifier == ":")
-					{
-						if (!isNaN(check))
+						else if (modifier == ":")
 						{
 							return card_color.length == parseInt(check);
 						}
-						return hasAllChars(card_color, check);
-					}
-					else if (modifier == "<")
-					{
-						if (!isNaN(check))
+						else if (modifier == "<")
 						{
 							return card_color.length < parseInt(check);
 						}
-						return card_color == "c" || (check.length > card_color.length && hasAllChars(check, card_color));
-					}
-					else if (modifier == ">")
-					{
-						if (!isNaN(check))
+						else if (modifier == ">")
 						{
 							return card_color.length > parseInt(check);
 						}
-						return card_color.length > check.length && hasAllChars(card_color, check);
-					}
-					else if (modifier == "<=")
-					{
-						if (!isNaN(check))
+						else if (modifier == "<=")
 						{
 							return card_color.length <= parseInt(check);
 						}
-						return card_color == "c" || hasAllChars(check, card_color);
-					}
-					else if (modifier == ">=")
-					{
-						if (!isNaN(check))
+						else if (modifier == ">=")
 						{
 							return card_color.length >= parseInt(check);
 						}
-						return hasAllChars(card_color, check);
+					}
+					else
+					{
+						card_color = card_color == "" ? "c" : card_color;
+						if (check == "m")
+						{
+							if (modifier == "<")
+							{
+								return card_color.length < 2;
+							}
+							else
+							{
+								return card_color.length > 1;							
+							}
+						}
+						else if (modifier == "!" || modifier == "=")
+						{
+							return (card_color.split("").sort().join("") == check.split("").sort().join(""));
+						}
+						else if (modifier == ":")
+						{
+							return hasAllChars(card_color, check);
+						}
+						else if (modifier == "<")
+						{
+							return card_color == "c" || (check.length > card_color.length && hasAllChars(check, card_color));
+						}
+						else if (modifier == ">")
+						{
+							return card_color.length > check.length && hasAllChars(card_color, check);
+						}
+						else if (modifier == "<=")
+						{
+							return card_color == "c" || hasAllChars(check, card_color);
+						}
+						else if (modifier == ">=")
+						{
+							return hasAllChars(card_color, check);
+						}
 					}
 				}
 				if (term == "cost" || term == "mana")
 				{
+					if (color_map.has(check))
+					{
+						check = color_map.get(check);
+					}
 					if (modifier == "!" || modifier == "=" || modifier == ":")
 					{
 						card_cost_cleaned = card_cost.replaceAll('{', '').replaceAll('}', '');
@@ -287,62 +422,68 @@ function tokenizeTerms(searchTerms)
 				}
 				if (term == "ci" || term == "id")
 				{
-					if (modifier == "!" || modifier == "=")
+					if (color_map.has(check))
 					{
-						// why is this the best way to do this?
-						if (!isNaN(check))
+						check = color_map.get(check);
+					}
+					if (!isNaN(check))
+					{
+						card_ci = card_ci == "c" ? "" : card_ci;
+						if (modifier == "!" || modifier == "=")
 						{
 							return card_ci.length == parseInt(check);
 						}
-						return (card_ci.split("").sort().join("") == check.split("").sort().join(""));
-					}
-					else if (modifier == ":")
-					{
-						if (!isNaN(check))
+						else if (modifier == ":")
 						{
 							return card_ci.length == parseInt(check);
 						}
-						return hasAllChars(card_ci, check);
-					}
-					else if (modifier == "<")
-					{
-						if (!isNaN(check))
+						else if (modifier == "<")
 						{
 							return card_ci.length < parseInt(check);
 						}
-						return card_ci == "c" || (check.length > card_ci.length && hasAllChars(check, card_ci));
-					}
-					else if (modifier == ">")
-					{
-
-						if (!isNaN(check))
+						else if (modifier == ">")
 						{
 							return card_ci.length > parseInt(check);
 						}
-						return card_ci.length > check.length && hasAllChars(card_ci, check);
-					}
-					else if (modifier == "<=")
-					{
-						if (!isNaN(check))
+						else if (modifier == "<=")
 						{
 							return card_ci.length <= parseInt(check);
 						}
-						return card_ci == "c" || hasAllChars(check, card_ci);
-					}
-					else if (modifier == ">=")
-					{
-						if (!isNaN(check))
+						else if (modifier == ">=")
 						{
 							return card_ci.length >= parseInt(check);
 						}
-						return hasAllChars(card_ci, check);
+					}
+					else
+					{
+						if (modifier == "!" || modifier == "=")
+						{
+							return (card_ci.split("").sort().join("") == check.split("").sort().join(""));
+						}
+						else if (modifier == "<")
+						{
+							return card_ci == "c" || (check.length > card_ci.length && hasAllChars(check, card_ci));
+						}
+						else if (modifier == ">")
+						{
+							return card_ci.length > check.length && hasAllChars(card_ci, check);
+						}
+						else if (modifier == ":" || modifier == "<=")
+						{
+							return card_ci == "c" || hasAllChars(check, card_ci);
+						}
+						else if (modifier == ">=")
+						{
+							return hasAllChars(card_ci, check);
+						}
 					}
 				}
 				if (term == "t" || term == "type")
 				{
 					if (modifier == ":")
 					{
-						return card_type.includes(check);
+						regex = new RegExp("\\b" + check + "\\b");
+						return regex.test(card_type);
 					}
 					/* unsupported flows
 					if (modifier == "!" || modifier == "=")
@@ -362,8 +503,17 @@ function tokenizeTerms(searchTerms)
 				{
 					if (modifier == ":")
 					{
-						regex = new RegExp(check);
-						return regex.test(card_oracle_text);
+						if (check.startsWith("/") && check.endsWith("/"))
+						{
+							check = check.substring(1, check.length - 1);
+
+							regex = new RegExp(check.replaceAll("+","\\+"));
+							return regex.test(card_oracle_text);
+						}
+						else
+						{
+							return includesWithPossessive(card_oracle_text, check);
+						}
 					}
 					/* unsupported flows
 					if (modifier == "!" || modifier == "=")
@@ -480,6 +630,13 @@ function tokenizeTerms(searchTerms)
 
 					} */
 				}
+				if (term == "cube")
+				{
+					if (modifier == ":" || modifier == "!" || modifier == "=")
+					{
+						return (card_notes.includes("cube:" + check));
+					}
+				}
 				if (term == "keyword" || term=="kw" || term == "has")
 				{
 					if (modifier == ":" || modifier == "!" || modifier == "=")
@@ -526,6 +683,13 @@ function tokenizeTerms(searchTerms)
 					}
 					return false;
 				}
+				if (term == "lore")
+				{
+					if (modifier == ":")
+					{
+						return includesWithPossessive(card_name, check) || includesWithPossessive(card_ft, check);
+					}
+				}
 				if (term == "is")
 				{
 					if (modifier == ":" || modifier == "!" || modifier == "=")
@@ -565,14 +729,55 @@ function tokenizeTerms(searchTerms)
 
 					} */
 				}
+				if (term == "not")
+				{
+					return !searchToken(card, token.replace("not:", "is:"));
+				}
 				if (term == "tag")
 				{
 					if (modifier == ":" || modifier == "=" || modifier == "!")
 					{
-						return card_notes.includes("!tag " + check);
+						regex = new RegExp("!tag " + check + "\\b");
+						return regex.test(card_notes);
 					}
 				}
+				if (term == "a" || term == "art" || term == "artist")
+				{
+					if (modifier == ":" || modifier == "=" || modifier == "!")
+					{
+						return card_artist.includes(check);
+					}
+				}
+				if (term == "ft" || term == "flavor" || term == "flavortext")
+				{
+					if (modifier == ":")
+					{
+						return includesWithPossessive(card_ft, check);
+					}
+				}
+				if (term == "godzilla" || term == "alias") {
+					if (modifier == "!" || modifier == "=")
+					{
+						return card_alias == check;
+					}
+					else if (modifier == ":")
+					{
+						return includesWithPossessive(card_alias, check);
+					}
+					else if (modifier == "<")
+					{
+						return card_alias < check;
+					}
+					else if (modifier == ">")
+					{
+						return card_alias > check;
+					}
+				}
+				if (modifier == ":" || modifier == "=" || modifier == "!") {
+                    let regex = new RegExp(`!tag<${term}> ${check}\\b`);
+                    return regex.test(card_notes);
+                }
 			}
 
-			return card_name.includes(token);
+			return includesWithPossessive(card_name, token.toLowerCase());
 		}
