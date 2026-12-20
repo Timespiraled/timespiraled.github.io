@@ -2,7 +2,7 @@
 	[
 		{
 			"name": "Shiftscape Canyon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "435",
@@ -12,7 +12,7 @@
 		},
 		{
 			"name": "Shiftscape Cascade",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "436",
@@ -22,7 +22,7 @@
 		},
 		{
 			"name": "Shiftscape Crag",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "437",
@@ -32,7 +32,7 @@
 		},
 		{
 			"name": "Shiftscape Grove",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "438",
@@ -42,7 +42,7 @@
 		},
 		{
 			"name": "Shiftscape Morass",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "439",
@@ -52,7 +52,7 @@
 		},
 		{
 			"name": "Angelic Barracks",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "396",
@@ -62,7 +62,7 @@
 		},
 		{
 			"name": "Citadel Gates",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "404",
@@ -72,7 +72,7 @@
 		},
 		{
 			"name": "Coveted Tower",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "406",
@@ -82,7 +82,7 @@
 		},
 		{
 			"name": "Den of Vice",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "407",
@@ -92,7 +92,7 @@
 		},
 		{
 			"name": "Destroyed Isle",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "409",
@@ -102,7 +102,7 @@
 		},
 		{
 			"name": "Pristine Chapel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "429",
@@ -112,7 +112,7 @@
 		},
 		{
 			"name": "Reborn Altar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "431",
@@ -122,7 +122,7 @@
 		},
 		{
 			"name": "Sturdy Outpost",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "442",
@@ -132,7 +132,7 @@
 		},
 		{
 			"name": "Sunflower Fields",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "443",
@@ -142,7 +142,7 @@
 		},
 		{
 			"name": "Tree of Timelines",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "445",
@@ -152,9 +152,9 @@
 		},
 		{
 			"name": "Formless Eidolon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}",
-			"type": "Creature — Spirit Horror ",
+			"type": "Creature — Spirit Horror",
 			"collector_number": "3",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/3_Formless Eidolon.png"
@@ -162,9 +162,9 @@
 		},
 		{
 			"name": "Intrepid",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Legendary Artifact — Vehicle ",
+			"type": "Legendary Artifact — Vehicle",
 			"collector_number": "379",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/379_Intrepid.png"
@@ -172,9 +172,9 @@
 		},
 		{
 			"name": "Mutalithic Golem",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact Creature — Golem Shapeshifter ",
+			"type": "Artifact Creature — Golem Shapeshifter",
 			"collector_number": "383",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/383_Mutalithic Golem.png"
@@ -182,7 +182,7 @@
 		},
 		{
 			"name": "Morphic Verge",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "423",
@@ -192,9 +192,9 @@
 		},
 		{
 			"name": "Zareen's Pariah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}",
-			"type": "Creature — Djinn Shaman ",
+			"type": "Creature — Djinn Shaman",
 			"collector_number": "6",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/6_Zareen's Pariah.png"
@@ -202,7 +202,7 @@
 		},
 		{
 			"name": "Elemental Essence",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
 			"type": "Artifact",
 			"collector_number": "367",
@@ -212,9 +212,9 @@
 		},
 		{
 			"name": "Gilded Guardian",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
-			"type": "Artifact Creature — Construct ",
+			"type": "Artifact Creature — Construct",
 			"collector_number": "371",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/371_Gilded Guardian.png"
@@ -222,9 +222,9 @@
 		},
 		{
 			"name": "Greater Masticore",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}",
-			"type": "Artifact Creature — Masticore ",
+			"type": "Artifact Creature — Masticore",
 			"collector_number": "374",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/374_Greater Masticore.png"
@@ -232,9 +232,9 @@
 		},
 		{
 			"name": "Haunted Heirloom",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
-			"type": "Artifact Creature — Spirit Knight ",
+			"type": "Artifact Creature — Spirit Knight",
 			"collector_number": "375",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/375_Haunted Heirloom.png"
@@ -242,9 +242,9 @@
 		},
 		{
 			"name": "Heartless Army",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact Creature — Soldier Army ",
+			"type": "Artifact Creature — Soldier Army",
 			"collector_number": "377",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/377_Heartless Army.png"
@@ -252,9 +252,9 @@
 		},
 		{
 			"name": "Sword of Rags and Riches",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "389",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/389_Sword of Rags and Riches.png"
@@ -262,9 +262,9 @@
 		},
 		{
 			"name": "Xedrios, Progenitor Wyrm",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}",
-			"type": "Legendary Artifact Creature — Dragon ",
+			"type": "Legendary Artifact Creature — Dragon",
 			"collector_number": "395",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/395_Xedrios, Progenitor Wyrm.png"
@@ -272,7 +272,7 @@
 		},
 		{
 			"name": "Bustling Marketplace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "400",
@@ -282,7 +282,7 @@
 		},
 		{
 			"name": "Cave of Pleonexia",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "401",
@@ -292,7 +292,7 @@
 		},
 		{
 			"name": "Chamber of Splendor",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "402",
@@ -302,7 +302,7 @@
 		},
 		{
 			"name": "Nebula of Empty Gold",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "424",
@@ -312,7 +312,7 @@
 		},
 		{
 			"name": "New Divide",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "425",
@@ -322,7 +322,7 @@
 		},
 		{
 			"name": "Wondrous Bazaar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "449",
@@ -332,7 +332,7 @@
 		},
 		{
 			"name": "Concordant Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "405",
@@ -342,7 +342,7 @@
 		},
 		{
 			"name": "Eidolic Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "410",
@@ -352,7 +352,7 @@
 		},
 		{
 			"name": "Eminent Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "411",
@@ -362,7 +362,7 @@
 		},
 		{
 			"name": "Forbidden Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "413",
@@ -372,7 +372,7 @@
 		},
 		{
 			"name": "Forsaken Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "414",
@@ -382,7 +382,7 @@
 		},
 		{
 			"name": "Montane Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "422",
@@ -392,7 +392,7 @@
 		},
 		{
 			"name": "Ominous Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "426",
@@ -402,7 +402,7 @@
 		},
 		{
 			"name": "Opalescent Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "427",
@@ -412,7 +412,7 @@
 		},
 		{
 			"name": "Radiant Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "430",
@@ -422,7 +422,7 @@
 		},
 		{
 			"name": "Serene Palace",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "434",
@@ -432,7 +432,7 @@
 		},
 		{
 			"name": "Autumnal Boscage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "397",
@@ -442,7 +442,7 @@
 		},
 		{
 			"name": "Molten Mire",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "421",
@@ -452,7 +452,7 @@
 		},
 		{
 			"name": "Splendid Scenery",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "441",
@@ -462,7 +462,7 @@
 		},
 		{
 			"name": "Waterfront Market",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "446",
@@ -472,7 +472,7 @@
 		},
 		{
 			"name": "Whispering Canal",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "448",
@@ -482,7 +482,7 @@
 		},
 		{
 			"name": "Basin Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "398",
@@ -492,7 +492,7 @@
 		},
 		{
 			"name": "Boneyard Pass",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "399",
@@ -502,7 +502,7 @@
 		},
 		{
 			"name": "Frostpoint Caldera",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "415",
@@ -512,7 +512,7 @@
 		},
 		{
 			"name": "Spinerock Canyon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "440",
@@ -522,7 +522,7 @@
 		},
 		{
 			"name": "Thawing Valley",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "444",
@@ -532,7 +532,7 @@
 		},
 		{
 			"name": "Chromatic Lantern",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
 			"collector_number": "364",
@@ -542,9 +542,9 @@
 		},
 		{
 			"name": "Sword of Silver and Gold",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "390",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/390_Sword of Silver and Gold.png"
@@ -552,7 +552,7 @@
 		},
 		{
 			"name": "Imperial Port",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "419",
@@ -562,7 +562,7 @@
 		},
 		{
 			"name": "Adrift into Endless Stories",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{W}{U}",
 			"type": "Enchantment",
 			"collector_number": "306",
@@ -572,9 +572,9 @@
 		},
 		{
 			"name": "Aminatou, Justicar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{U}{B}",
-			"type": "Legendary Planeswalker — Aminatou ",
+			"type": "Legendary Planeswalker — Aminatou",
 			"collector_number": "307",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/307_Aminatou, Justicar.png"
@@ -582,9 +582,9 @@
 		},
 		{
 			"name": "Angel of Infinite Faces",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}{W}{U}",
-			"type": "Creature — Angel Shaman ",
+			"type": "Creature — Angel Shaman",
 			"collector_number": "308",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/308_Angel of Infinite Faces.png"
@@ -592,7 +592,7 @@
 		},
 		{
 			"name": "Call of the Huma",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}{R}{W}",
 			"type": "Instant",
 			"collector_number": "314",
@@ -602,9 +602,9 @@
 		},
 		{
 			"name": "Champion of Foibles",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{R}{G}",
-			"type": "Creature — Azra Wizard ",
+			"type": "Creature — Azra Wizard",
 			"collector_number": "315",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/315_Champion of Foibles.png"
@@ -612,9 +612,9 @@
 		},
 		{
 			"name": "Champion of Ideals",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{W}{U}",
-			"type": "Creature — Nephilim Warrior ",
+			"type": "Creature — Nephilim Warrior",
 			"collector_number": "316",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/316_Champion of Ideals.png"
@@ -622,9 +622,9 @@
 		},
 		{
 			"name": "Chosen of Aminatou",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{U}{B}",
-			"type": "Creature — Angel Wizard ",
+			"type": "Creature — Angel Wizard",
 			"collector_number": "317",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/317_Chosen of Aminatou.png"
@@ -632,9 +632,9 @@
 		},
 		{
 			"name": "Guardian of the Devout",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{W}{B}",
-			"type": "Creature — Angel Cleric ",
+			"type": "Creature — Angel Cleric",
 			"collector_number": "322",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/322_Guardian of the Devout.png"
@@ -642,9 +642,9 @@
 		},
 		{
 			"name": "Maaru, Tomb Guardian",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{R}{G}",
-			"type": "Legendary Creature — Snake ",
+			"type": "Legendary Creature — Snake",
 			"collector_number": "325",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/325_Maaru, Tomb Guardian.png"
@@ -652,9 +652,9 @@
 		},
 		{
 			"name": "Nakia, Infinity Seer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{R}{W}",
-			"type": "Legendary Creature — Angel Cleric ",
+			"type": "Legendary Creature — Angel Cleric",
 			"collector_number": "329",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/329_Nakia, Infinity Seer.png"
@@ -662,9 +662,9 @@
 		},
 		{
 			"name": "Unruly Magus",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{B}{R}",
-			"type": "Creature — Azra Rogue Wizard ",
+			"type": "Creature — Azra Rogue Wizard",
 			"collector_number": "344",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/344_Unruly Magus.png"
@@ -672,9 +672,9 @@
 		},
 		{
 			"name": "Ya'Ling, the Rune-Drake",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}{W}{U}",
-			"type": "Legendary Creature — Drake ",
+			"type": "Legendary Creature — Drake",
 			"collector_number": "346",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/346_Ya'Ling, the Rune-Drake.png"
@@ -682,9 +682,9 @@
 		},
 		{
 			"name": "Orlesia, First of the Sen",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}{B}",
-			"type": "Legendary Artifact Creature — Wizard ",
+			"type": "Legendary Artifact Creature — Wizard",
 			"collector_number": "331",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/331_Orlesia, First of the Sen.png"
@@ -692,7 +692,7 @@
 		},
 		{
 			"name": "Dayang's Displeasure",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}{B}",
 			"type": "Instant",
 			"collector_number": "319",
@@ -702,9 +702,9 @@
 		},
 		{
 			"name": "Arcanist's Reaver",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{B}{R}",
-			"type": "Creature — Zombie Beast ",
+			"type": "Creature — Zombie Beast",
 			"collector_number": "310",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/310_Arcanist's Reaver.png"
@@ -712,9 +712,9 @@
 		},
 		{
 			"name": "Nefarox, Strifelord",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{B}{R}",
-			"type": "Legendary Creature — Demon ",
+			"type": "Legendary Creature — Demon",
 			"collector_number": "330",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/330_Nefarox, Strifelord.png"
@@ -722,9 +722,9 @@
 		},
 		{
 			"name": "Tumultipede",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{R}{G}",
-			"type": "Creature — Insect ",
+			"type": "Creature — Insect",
 			"collector_number": "342",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/342_Tumultipede.png"
@@ -732,9 +732,9 @@
 		},
 		{
 			"name": "Antali Archdruid",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{G}{W}",
-			"type": "Creature — Cat Druid ",
+			"type": "Creature — Cat Druid",
 			"collector_number": "309",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/309_Antali Archdruid.png"
@@ -742,9 +742,9 @@
 		},
 		{
 			"name": "Soulwrought Songster",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{B}{R}",
-			"type": "Creature — Demon Horror ",
+			"type": "Creature — Demon Horror",
 			"collector_number": "338",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/338_Soulwrought Songster.png"
@@ -752,9 +752,9 @@
 		},
 		{
 			"name": "Inciter of Spirits Scorned",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R/G}{B}",
-			"type": "Creature — Goat Shaman ",
+			"type": "Creature — Goat Shaman",
 			"collector_number": "361",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/361_Inciter of Spirits Scorned.png"
@@ -762,9 +762,9 @@
 		},
 		{
 			"name": "Breyga, Frontier Expert",
-			"rarity": "rare",
-			"mana_cost": "{1{R}/W}{G}",
-			"type": "Legendary Creature — Human Scout ",
+			"rarity": "special",
+			"mana_cost": "{1{R}W}{G}",
+			"type": "Legendary Creature — Human Scout",
 			"collector_number": "358",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/358_Breyga, Frontier Expert.png"
@@ -772,9 +772,9 @@
 		},
 		{
 			"name": "Satyr Celebrant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{G}{W}",
-			"type": "Creature — Satyr Shaman ",
+			"type": "Creature — Satyr Shaman",
 			"collector_number": "337",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/337_Satyr Celebrant.png"
@@ -782,9 +782,9 @@
 		},
 		{
 			"name": "Salim and Certo",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{G}{W}",
-			"type": "Legendary Planeswalker — Salim Certo ",
+			"type": "Legendary Planeswalker — Salim Certo",
 			"collector_number": "336",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/336_Salim and Certo.png"
@@ -792,9 +792,9 @@
 		},
 		{
 			"name": "Calenfyr",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G/W}{B}",
-			"type": "Legendary Creature — Dryad Avatar ",
+			"type": "Legendary Creature — Dryad Avatar",
 			"collector_number": "359",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/359_Calenfyr.png"
@@ -802,7 +802,7 @@
 		},
 		{
 			"name": "Streets of Mustasheen",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{B}{G}",
 			"type": "Enchantment",
 			"collector_number": "339",
@@ -812,9 +812,9 @@
 		},
 		{
 			"name": "Rain Zai, Spiritscale",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{B}{G}",
-			"type": "Legendary Planeswalker — Rain ",
+			"type": "Legendary Planeswalker — Rain",
 			"collector_number": "333",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/333_Rain Zai, Spiritscale.png"
@@ -822,7 +822,7 @@
 		},
 		{
 			"name": "Mortal Benediction",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W/B}{G}",
 			"type": "Sorcery",
 			"collector_number": "362",
@@ -832,9 +832,9 @@
 		},
 		{
 			"name": "A Recipe for Disaster",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{G}{U}",
-			"type": "Enchantment — Saga ",
+			"type": "Enchantment — Saga",
 			"collector_number": "334",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/334_A Recipe for Disaster.png"
@@ -842,9 +842,9 @@
 		},
 		{
 			"name": "Eryth, Mire Dredger",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U/B}{G}",
-			"type": "Legendary Creature — Hag Warlock ",
+			"type": "Legendary Creature — Hag Warlock",
 			"collector_number": "360",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/360_Eryth, Mire Dredger.png"
@@ -852,9 +852,9 @@
 		},
 		{
 			"name": "Dali, the Eyes of Danaj",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{G}{U}",
-			"type": "Legendary Creature — Sphinx Noble ",
+			"type": "Legendary Creature — Sphinx Noble",
 			"collector_number": "318",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/318_Dali, the Eyes of Danaj.png"
@@ -862,9 +862,9 @@
 		},
 		{
 			"name": "Ineptitude",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{U}{R}",
-			"type": "Legendary Creature — Horror Incarnation ",
+			"type": "Legendary Creature — Horror Incarnation",
 			"collector_number": "324",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/324_Ineptitude.png"
@@ -872,9 +872,9 @@
 		},
 		{
 			"name": "Mia, Into the Unknown",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{U}{R}",
-			"type": "Legendary Creature — Human Druid ",
+			"type": "Legendary Creature — Human Druid",
 			"collector_number": "327",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/327_Mia, Into the Unknown.png"
@@ -882,9 +882,9 @@
 		},
 		{
 			"name": "Main Role Maiden",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{U}{R}",
-			"type": "Creature — Construct Noble ",
+			"type": "Creature — Construct Noble",
 			"collector_number": "326",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/326_Main Role Maiden.png"
@@ -892,9 +892,9 @@
 		},
 		{
 			"name": "Over the Moon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{U}{R}",
-			"type": "Enchantment — Saga ",
+			"type": "Enchantment — Saga",
 			"collector_number": "332",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/332_Over the Moon.png"
@@ -902,9 +902,9 @@
 		},
 		{
 			"name": "Host of the Celebration",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{R}{W}",
-			"type": "Creature — Horror ",
+			"type": "Creature — Horror",
 			"collector_number": "323",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/323_Host of the Celebration.png"
@@ -912,9 +912,9 @@
 		},
 		{
 			"name": "The Ardent Prodigy",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{R}{W}",
-			"type": "Legendary Creature — Human Warrior ",
+			"type": "Legendary Creature — Human Warrior",
 			"collector_number": "311",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/311_The Ardent Prodigy.png"
@@ -922,9 +922,9 @@
 		},
 		{
 			"name": "A Bond that Spans Planes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{W}{B}",
-			"type": "Enchantment — Saga ",
+			"type": "Enchantment — Saga",
 			"collector_number": "312",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/312_A Bond that Spans Planes.png"
@@ -932,9 +932,9 @@
 		},
 		{
 			"name": "Updraft Dancer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{W}{B}",
-			"type": "Creature — Human ",
+			"type": "Creature — Human",
 			"collector_number": "345",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/345_Updraft Dancer.png"
@@ -942,9 +942,9 @@
 		},
 		{
 			"name": "Brandy Axel, Combat's Baby",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{W}{B}",
-			"type": "Legendary Creature — Human Soldier ",
+			"type": "Legendary Creature — Human Soldier",
 			"collector_number": "313",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/313_Brandy Axel, Combat's Baby.png"
@@ -952,9 +952,9 @@
 		},
 		{
 			"name": "Emperor Dan Te Mogui",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{G}{U}",
-			"type": "Legendary Creature — Human Noble ",
+			"type": "Legendary Creature — Human Noble",
 			"collector_number": "320",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/320_Emperor Dan Te Mogui.png"
@@ -962,7 +962,7 @@
 		},
 		{
 			"name": "Power Plant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "428",
@@ -972,7 +972,7 @@
 		},
 		{
 			"name": "Contemplate the Cosmos",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{U}",
 			"type": "Instant",
 			"collector_number": "259",
@@ -989,7 +989,7 @@
 		},
 		{
 			"name": "Fight for Succession",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{B}",
 			"type": "Instant",
 			"collector_number": "281",
@@ -1006,9 +1006,9 @@
 		},
 		{
 			"name": "Salome",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{U}{B}",
-			"type": "Legendary Planeswalker — Salome ",
+			"type": "Legendary Planeswalker — Salome",
 			"collector_number": "265",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/265_Salome.png"
@@ -1016,9 +1016,9 @@
 		},
 		{
 			"name": "Esmerie, Skysworn General",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}",
-			"type": "Legendary Creature — Human Knight ",
+			"type": "Legendary Creature — Human Knight",
 			"collector_number": "261",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/261_Esmerie, Skysworn General.png"
@@ -1026,9 +1026,9 @@
 		},
 		{
 			"name": "Nozar, Dunesea Merchant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{U}",
-			"type": "Legendary Creature — Human Merchant ",
+			"type": "Legendary Creature — Human Merchant",
 			"collector_number": "304",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/304_Nozar, Dunesea Merchant.png"
@@ -1036,9 +1036,9 @@
 		},
 		{
 			"name": "Ajani Resolute",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{W}",
-			"type": "Legendary Planeswalker — Ajani ",
+			"type": "Legendary Planeswalker — Ajani",
 			"collector_number": "277",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/277_Ajani Resolute.png"
@@ -1046,9 +1046,9 @@
 		},
 		{
 			"name": "Bitter Duckling",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{B}",
-			"type": "Creature — Bird ",
+			"type": "Creature — Bird",
 			"collector_number": "262",
 			"back": {
 				"name": "",
@@ -1063,7 +1063,7 @@
 		},
 		{
 			"name": "Omegalomania",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{R}",
 			"type": "Enchantment",
 			"collector_number": "270",
@@ -1073,9 +1073,9 @@
 		},
 		{
 			"name": "Atieh, Seer of Distant Futures",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{U}",
-			"type": "Legendary Creature — Merfolk Advisor ",
+			"type": "Legendary Creature — Merfolk Advisor",
 			"collector_number": "257",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/257_Atieh, Seer of Distant Futures.png"
@@ -1083,9 +1083,9 @@
 		},
 		{
 			"name": "Fahrib, the Ever-Scheming",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{B}",
-			"type": "Legendary Creature — Human Advisor ",
+			"type": "Legendary Creature — Human Advisor",
 			"collector_number": "264",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/264_Fahrib, the Ever-Scheming.png"
@@ -1093,9 +1093,9 @@
 		},
 		{
 			"name": "Andazir, First to Aspire",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{B}{R}",
-			"type": "Legendary Creature — Mutant Warlock ",
+			"type": "Legendary Creature — Mutant Warlock",
 			"collector_number": "266",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/266_Andazir, First to Aspire.png"
@@ -1103,9 +1103,9 @@
 		},
 		{
 			"name": "Sahra, Hadak's Last Warrior",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{G}",
-			"type": "Legendary Creature — Ogre Warrior ",
+			"type": "Legendary Creature — Ogre Warrior",
 			"collector_number": "273",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/273_Sahra, Hadak's Last Warrior.png"
@@ -1113,9 +1113,9 @@
 		},
 		{
 			"name": "Abwad Kahroba, Failed Son",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}{W}",
-			"type": "Legendary Creature — Mutant Warrior ",
+			"type": "Legendary Creature — Mutant Warrior",
 			"collector_number": "276",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/276_Abwad Kahroba, Failed Son.png"
@@ -1123,9 +1123,9 @@
 		},
 		{
 			"name": "Mahara, General of All",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{W}{B}",
-			"type": "Legendary Creature — Human Soldier ",
+			"type": "Legendary Creature — Human Soldier",
 			"collector_number": "283",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/283_Mahara, General of All.png"
@@ -1133,9 +1133,9 @@
 		},
 		{
 			"name": "Rahstahde, Brand of Truth",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{R}",
-			"type": "Legendary Creature — Human Wizard ",
+			"type": "Legendary Creature — Human Wizard",
 			"collector_number": "288",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/288_Rahstahde, Brand of Truth.png"
@@ -1143,9 +1143,9 @@
 		},
 		{
 			"name": "Tamaak the Arid Swarm",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{G}",
-			"type": "Legendary Creature — Insect ",
+			"type": "Legendary Creature — Insect",
 			"collector_number": "295",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/295_Tamaak the Arid Swarm.png"
@@ -1153,9 +1153,9 @@
 		},
 		{
 			"name": "Cyrukan of Heart and Iron",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{W}",
-			"type": "Legendary Creature — Human Cleric ",
+			"type": "Legendary Creature — Human Cleric",
 			"collector_number": "298",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/298_Cyrukan of Heart and Iron.png"
@@ -1163,9 +1163,9 @@
 		},
 		{
 			"name": "Martoob of Flowing Life",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{U}",
-			"type": "Legendary Creature — Human Druid ",
+			"type": "Legendary Creature — Human Druid",
 			"collector_number": "303",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/303_Martoob of Flowing Life.png"
@@ -1173,9 +1173,9 @@
 		},
 		{
 			"name": "Veeni, High Truthseeker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}{R}",
-			"type": "Legendary Creature — Human Noble Wizard ",
+			"type": "Legendary Creature — Human Noble Wizard",
 			"collector_number": "290",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/290_Veeni, High Truthseeker.png"
@@ -1183,7 +1183,7 @@
 		},
 		{
 			"name": "Ghulish Unearthing",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{R}",
 			"type": "Sorcery",
 			"collector_number": "269",
@@ -1200,9 +1200,9 @@
 		},
 		{
 			"name": "Sahra, the Consuming",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{G}",
-			"type": "Legendary Creature — Elder Demon ",
+			"type": "Legendary Creature — Elder Demon",
 			"collector_number": "274",
 			"back": {
 				"name": "",
@@ -1217,9 +1217,9 @@
 		},
 		{
 			"name": "Kahroba, Forefather of All",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}{W}",
-			"type": "Legendary Creature — Elder Demon ",
+			"type": "Legendary Creature — Elder Demon",
 			"collector_number": "279",
 			"back": {
 				"name": "",
@@ -1234,9 +1234,9 @@
 		},
 		{
 			"name": "Mahara, the Universal",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{B}",
-			"type": "Legendary Creature — Elder Angel ",
+			"type": "Legendary Creature — Elder Angel",
 			"collector_number": "284",
 			"back": {
 				"name": "",
@@ -1251,9 +1251,9 @@
 		},
 		{
 			"name": "Rahstahde, Word of Truth",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{R}",
-			"type": "Legendary Creature — Elder Angel ",
+			"type": "Legendary Creature — Elder Angel",
 			"collector_number": "289",
 			"back": {
 				"name": "",
@@ -1268,9 +1268,9 @@
 		},
 		{
 			"name": "Martoob, Blessing of Water",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}{U}",
-			"type": "Legendary Creature — Elder Angel ",
+			"type": "Legendary Creature — Elder Angel",
 			"collector_number": "302",
 			"back": {
 				"name": "",
@@ -1285,9 +1285,9 @@
 		},
 		{
 			"name": "Ruinous Naga",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{G}",
-			"type": "Creature — Snake Warrior ",
+			"type": "Creature — Snake Warrior",
 			"collector_number": "272",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/272_Ruinous Naga.png"
@@ -1295,9 +1295,9 @@
 		},
 		{
 			"name": "Archive Guardian",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{G}",
-			"type": "Creature — Elemental ",
+			"type": "Creature — Elemental",
 			"collector_number": "291",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/291_Archive Guardian.png"
@@ -1305,9 +1305,9 @@
 		},
 		{
 			"name": "Tyrant of Tributes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}{R}{G}",
-			"type": "Creature — Dragon ",
+			"type": "Creature — Dragon",
 			"collector_number": "275",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/275_Tyrant of Tributes.png"
@@ -1315,9 +1315,9 @@
 		},
 		{
 			"name": "Tenvilu, Earthen Warden",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}{W}",
-			"type": "Legendary Creature — Elder Wurm ",
+			"type": "Legendary Creature — Elder Wurm",
 			"collector_number": "280",
 			"back": {
 				"name": "",
@@ -1332,9 +1332,9 @@
 		},
 		{
 			"name": "Quinn, the Performer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{W}",
-			"type": "Legendary Creature — Human Actor ",
+			"type": "Legendary Creature — Human Actor",
 			"collector_number": "300",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/300_Quinn, the Performer.png"
@@ -1342,7 +1342,7 @@
 		},
 		{
 			"name": "Titanic Fossil",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
 			"collector_number": "392",
@@ -1359,9 +1359,9 @@
 		},
 		{
 			"name": "Recall Forgotten Eons",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}{U}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "305",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/305_Recall Forgotten Eons.png"
@@ -1369,9 +1369,9 @@
 		},
 		{
 			"name": "Dai Gui, Pillar of Sea and Sky",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{U}",
-			"type": "Legendary Creature — Turtle Monk ",
+			"type": "Legendary Creature — Turtle Monk",
 			"collector_number": "301",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/301_Dai Gui, Pillar of Sea and Sky.png"
@@ -1379,9 +1379,9 @@
 		},
 		{
 			"name": "Hannah, Aethertechnician",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}{R}",
-			"type": "Legendary Creature — Human Artificer ",
+			"type": "Legendary Creature — Human Artificer",
 			"collector_number": "287",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/287_Hannah, Aethertechnician.png"
@@ -1389,9 +1389,9 @@
 		},
 		{
 			"name": "One of Purpose",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{W}",
-			"type": "Creature — Human Monk ",
+			"type": "Creature — Human Monk",
 			"collector_number": "299",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/299_One of Purpose.png"
@@ -1399,9 +1399,9 @@
 		},
 		{
 			"name": "Desraen, Serpent's Will",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{U}",
-			"type": "Legendary Creature — Human Wizard ",
+			"type": "Legendary Creature — Human Wizard",
 			"collector_number": "260",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/260_Desraen, Serpent's Will.png"
@@ -1409,9 +1409,9 @@
 		},
 		{
 			"name": "Death Pits Hawker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{R}",
-			"type": "Creature — Orc Rogue ",
+			"type": "Creature — Orc Rogue",
 			"collector_number": "267",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/267_Death Pits Hawker.png"
@@ -1419,9 +1419,9 @@
 		},
 		{
 			"name": "Azun, Sheriff of Daisite",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{W}",
-			"type": "Legendary Planeswalker — Azun ",
+			"type": "Legendary Planeswalker — Azun",
 			"collector_number": "297",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/297_Azun, Sheriff of Daisite.png"
@@ -1429,7 +1429,7 @@
 		},
 		{
 			"name": "Ishim's Meddling",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{B}",
 			"type": "Enchantment",
 			"collector_number": "282",
@@ -1439,9 +1439,9 @@
 		},
 		{
 			"name": "Bvala, Queen of the Swarm",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}{W}",
-			"type": "Legendary Planeswalker — Bvala ",
+			"type": "Legendary Planeswalker — Bvala",
 			"collector_number": "278",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/278_Bvala, Queen of the Swarm.png"
@@ -1449,9 +1449,9 @@
 		},
 		{
 			"name": "Cd-hr, Raid Leader",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{G}",
-			"type": "Legendary Planeswalker — Cd-hr ",
+			"type": "Legendary Planeswalker — Cd-hr",
 			"collector_number": "293",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/293_Cd-hr, Raid Leader.png"
@@ -1459,9 +1459,9 @@
 		},
 		{
 			"name": "Atieh's Destiny",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}",
-			"type": "Creature — Nephilim Cleric ",
+			"type": "Creature — Nephilim Cleric",
 			"collector_number": "258",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/258_Atieh's Destiny.png"
@@ -1469,7 +1469,7 @@
 		},
 		{
 			"name": "Delve for Treasures",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{U}{B}",
 			"type": "Instant",
 			"collector_number": "263",
@@ -1479,9 +1479,9 @@
 		},
 		{
 			"name": "Djinn of the Waning Candle",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{R}",
-			"type": "Creature — Djinn Wizard ",
+			"type": "Creature — Djinn Wizard",
 			"collector_number": "268",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/268_Djinn of the Waning Candle.png"
@@ -1489,7 +1489,7 @@
 		},
 		{
 			"name": "Boon of the Pacts",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Enchantment",
 			"collector_number": "292",
@@ -1499,9 +1499,9 @@
 		},
 		{
 			"name": "Ameret, Pride of Cyrukan",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{R}{W}{W}",
-			"type": "Legendary Planeswalker — Ameret ",
+			"type": "Legendary Planeswalker — Ameret",
 			"collector_number": "296",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/296_Ameret, Pride of Cyrukan.png"
@@ -1509,9 +1509,9 @@
 		},
 		{
 			"name": "Chi Lee of the Underworld",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{G}",
-			"type": "Legendary Creature — Human Shaman ",
+			"type": "Legendary Creature — Human Shaman",
 			"collector_number": "294",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/294_Chi Lee of the Underworld.png"
@@ -1519,7 +1519,7 @@
 		},
 		{
 			"name": "Will of a Fickle Lord",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W/U}{W/U}",
 			"type": "Enchantment",
 			"collector_number": "348",
@@ -1529,9 +1529,9 @@
 		},
 		{
 			"name": "Neural Contagion",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U/B}{U/B}",
-			"type": "Enchantment — Aura Curse ",
+			"type": "Enchantment — Aura Curse",
 			"collector_number": "349",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/349_Neural Contagion.png"
@@ -1539,9 +1539,9 @@
 		},
 		{
 			"name": "Glinthide Hero",
-			"rarity": "rare",
-			"mana_cost": "{1{G}/U}{G/U}",
-			"type": "Creature — Lizard Warrior ",
+			"rarity": "special",
+			"mana_cost": "{1{G}U}{G/U}",
+			"type": "Creature — Lizard Warrior",
 			"collector_number": "357",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/357_Glinthide Hero.png"
@@ -1549,9 +1549,9 @@
 		},
 		{
 			"name": "The Lost and Seeking",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R/W}",
-			"type": "Legendary Creature — Human Cleric ",
+			"type": "Legendary Creature — Human Cleric",
 			"collector_number": "356",
 			"back": {
 				"name": "",
@@ -1566,9 +1566,9 @@
 		},
 		{
 			"name": "Ye Feng, Lotus Apothecary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B/G}",
-			"type": "Legendary Creature — Rat Druid ",
+			"type": "Legendary Creature — Rat Druid",
 			"collector_number": "355",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/355_Ye Feng, Lotus Apothecary.png"
@@ -1576,9 +1576,9 @@
 		},
 		{
 			"name": "Oracle's Disciple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U/R}{U/R}",
-			"type": "Creature — Human Wizard Knight ",
+			"type": "Creature — Human Wizard Knight",
 			"collector_number": "354",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/354_Oracle's Disciple.png"
@@ -1586,9 +1586,9 @@
 		},
 		{
 			"name": "All-Enduring Mafua",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W/B}{W/B}",
-			"type": "Legendary Planeswalker — Mafua ",
+			"type": "Legendary Planeswalker — Mafua",
 			"collector_number": "353",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/353_All-Enduring Mafua.png"
@@ -1596,9 +1596,9 @@
 		},
 		{
 			"name": "Opportunistic Raiders",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B/R}{B/R}",
-			"type": "Creature — Human Rogue ",
+			"type": "Creature — Human Rogue",
 			"collector_number": "350",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/350_Opportunistic Raiders.png"
@@ -1606,9 +1606,9 @@
 		},
 		{
 			"name": "Lumbering Ox",
-			"rarity": "rare",
-			"mana_cost": "{1{R}/G}{R/G}",
-			"type": "Creature — Ox Warrior ",
+			"rarity": "special",
+			"mana_cost": "{1{R}G}{R/G}",
+			"type": "Creature — Ox Warrior",
 			"collector_number": "351",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/351_Lumbering Ox.png"
@@ -1616,9 +1616,9 @@
 		},
 		{
 			"name": "Unlikeliest Heroes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G/W}",
-			"type": "Creature — Mouse Army ",
+			"type": "Creature — Mouse Army",
 			"collector_number": "352",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/352_Unlikeliest Heroes.png"
@@ -1626,9 +1626,9 @@
 		},
 		{
 			"name": "Siaveed, Commander of Armies",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{B}",
-			"type": "Legendary Creature — Nephilim Noble ",
+			"type": "Legendary Creature — Nephilim Noble",
 			"collector_number": "285",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/285_Siaveed, Commander of Armies.png"
@@ -1636,9 +1636,9 @@
 		},
 		{
 			"name": "The Grand Simurgh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}{B}{R}{G}",
-			"type": "Legendary Creature — Chimera ",
+			"type": "Legendary Creature — Chimera",
 			"collector_number": "321",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/321_The Grand Simurgh.png"
@@ -1646,9 +1646,9 @@
 		},
 		{
 			"name": "Zareen Kahroba, Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}{B}{R}{G}",
-			"type": "Legendary Creature — Human Noble ",
+			"type": "Legendary Creature — Human Noble",
 			"collector_number": "347",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/347_Zareen Kahroba, Shah.png"
@@ -1656,7 +1656,7 @@
 		},
 		{
 			"name": "Guardians of Kallian's Tomb",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{G}",
 			"type": "Artifact",
 			"collector_number": "271",
@@ -1666,9 +1666,9 @@
 		},
 		{
 			"name": "Tempting Shahmaran",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}{U}{B}{R}",
-			"type": "Creature — Snake Warlock ",
+			"type": "Creature — Snake Warlock",
 			"collector_number": "341",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/341_Tempting Shahmaran.png"
@@ -1676,9 +1676,9 @@
 		},
 		{
 			"name": "Sahra's Harbinger",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{B}{R}{G}",
-			"type": "Creature — Demon Warlock ",
+			"type": "Creature — Demon Warlock",
 			"collector_number": "335",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/335_Sahra's Harbinger.png"
@@ -1686,9 +1686,9 @@
 		},
 		{
 			"name": "Swooping Manticore",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{R}{G}{W}",
-			"type": "Creature — Manticore ",
+			"type": "Creature — Manticore",
 			"collector_number": "340",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/340_Swooping Manticore.png"
@@ -1696,7 +1696,7 @@
 		},
 		{
 			"name": "Muktann Protectors",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{G}{W}{U}",
 			"type": "Enchantment",
 			"collector_number": "328",
@@ -1706,7 +1706,7 @@
 		},
 		{
 			"name": "Twice Blessed",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{W}{U}{B}",
 			"type": "Enchantment",
 			"collector_number": "343",
@@ -1716,7 +1716,7 @@
 		},
 		{
 			"name": "Hidden Garden Entrance",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "417",
@@ -1733,7 +1733,7 @@
 		},
 		{
 			"name": "Feather of the Simurgh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Legendary Artifact",
 			"collector_number": "368",
@@ -1743,7 +1743,7 @@
 		},
 		{
 			"name": "Entelan Deep Storage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{R}",
 			"type": "Enchantment",
 			"collector_number": "286",
@@ -1753,7 +1753,7 @@
 		},
 		{
 			"name": "Celestial Concordance",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
 			"collector_number": "17",
@@ -1763,7 +1763,7 @@
 		},
 		{
 			"name": "Change of Station",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
 			"collector_number": "18",
@@ -1773,7 +1773,7 @@
 		},
 		{
 			"name": "Unwrite",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "54",
@@ -1783,7 +1783,7 @@
 		},
 		{
 			"name": "Once More with Heart",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Sorcery",
 			"collector_number": "39",
@@ -1793,7 +1793,7 @@
 		},
 		{
 			"name": "Journey's End",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "31",
@@ -1803,7 +1803,7 @@
 		},
 		{
 			"name": "Beyond the Veil",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
 			"collector_number": "14",
@@ -1813,7 +1813,7 @@
 		},
 		{
 			"name": "Ayala's Blessing",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}",
 			"type": "Enchantment",
 			"collector_number": "12",
@@ -1823,7 +1823,7 @@
 		},
 		{
 			"name": "End of Days",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
 			"collector_number": "25",
@@ -1833,9 +1833,9 @@
 		},
 		{
 			"name": "Mari, Dawn Resurgent",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{W}{W}",
-			"type": "Legendary Planeswalker — Mari ",
+			"type": "Legendary Planeswalker — Mari",
 			"collector_number": "38",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/38_Mari, Dawn Resurgent.png"
@@ -1843,7 +1843,7 @@
 		},
 		{
 			"name": "Ostracizer Orb",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
 			"type": "Artifact",
 			"collector_number": "40",
@@ -1853,7 +1853,7 @@
 		},
 		{
 			"name": "Polytheism",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}{W}{W}{W}",
 			"type": "Enchantment",
 			"collector_number": "43",
@@ -1863,9 +1863,9 @@
 		},
 		{
 			"name": "Calfu, Greatest Toqui",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
-			"type": "Legendary Creature — Human Warrior Noble ",
+			"type": "Legendary Creature — Human Warrior Noble",
 			"collector_number": "2",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/2_Calfu, Greatest Toqui.png"
@@ -1873,7 +1873,7 @@
 		},
 		{
 			"name": "Heart of Carü Mapu",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact",
 			"collector_number": "376",
@@ -1883,9 +1883,9 @@
 		},
 		{
 			"name": "Castigated Sister",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
-			"type": "Creature — Horror Cleric ",
+			"type": "Creature — Horror Cleric",
 			"collector_number": "16",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/16_Castigated Sister.png"
@@ -1893,9 +1893,9 @@
 		},
 		{
 			"name": "Etlan High Priest",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "26",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/26_Etlan High Priest.png"
@@ -1903,9 +1903,9 @@
 		},
 		{
 			"name": "Herald of the White Orchid",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
-			"type": "Creature — Human Soldier ",
+			"type": "Creature — Human Soldier",
 			"collector_number": "28",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/28_Herald of the White Orchid.png"
@@ -1913,9 +1913,9 @@
 		},
 		{
 			"name": "Waxing Angel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
-			"type": "Creature — Angel ",
+			"type": "Creature — Angel",
 			"collector_number": "55",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/55_Waxing Angel.png"
@@ -1923,9 +1923,9 @@
 		},
 		{
 			"name": "Satrapy General",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Creature — Angel Warrior ",
+			"type": "Creature — Angel Warrior",
 			"collector_number": "48",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/48_Satrapy General.png"
@@ -1933,9 +1933,9 @@
 		},
 		{
 			"name": "Conchhorn Shinygrabber",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Turtle Knight ",
+			"type": "Creature — Turtle Knight",
 			"collector_number": "19",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/19_Conchhorn Shinygrabber.png"
@@ -1943,9 +1943,9 @@
 		},
 		{
 			"name": "Disciple of Faradia",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "23",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/23_Disciple of Faradia.png"
@@ -1953,9 +1953,9 @@
 		},
 		{
 			"name": "Major Benjamin Stout",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
-			"type": "Legendary Creature — Rabbit Soldier ",
+			"type": "Legendary Creature — Rabbit Soldier",
 			"collector_number": "37",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/37_Major Benjamin Stout.png"
@@ -1963,9 +1963,9 @@
 		},
 		{
 			"name": "Dawn Over Soli",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "21",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/21_Dawn Over Soli.png"
@@ -1973,9 +1973,9 @@
 		},
 		{
 			"name": "Seraph of Sunset",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{W}{W}",
-			"type": "Creature — Angel ",
+			"type": "Creature — Angel",
 			"collector_number": "50",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/50_Seraph of Sunset.png"
@@ -1983,9 +1983,9 @@
 		},
 		{
 			"name": "Savior-Tactician",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
-			"type": "Creature — Angel Soldier ",
+			"type": "Creature — Angel Soldier",
 			"collector_number": "49",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/49_Savior-Tactician.png"
@@ -1993,9 +1993,9 @@
 		},
 		{
 			"name": "Seraph of the Stage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
-			"type": "Creature — Construct Angel ",
+			"type": "Creature — Construct Angel",
 			"collector_number": "51",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/51_Seraph of the Stage.png"
@@ -2003,9 +2003,9 @@
 		},
 		{
 			"name": "Promised Exaltation",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
-			"type": "Creature — Angel Spirit  ",
+			"type": "Creature — Angel Spirit",
 			"collector_number": "44",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/44_Promised Exaltation.png"
@@ -2013,9 +2013,9 @@
 		},
 		{
 			"name": "Zareen, the Second Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Legendary Creature — Human Noble ",
+			"type": "Legendary Creature — Human Noble",
 			"collector_number": "56",
 			"back": {
 				"name": "",
@@ -2030,7 +2030,7 @@
 		},
 		{
 			"name": "Hollow Simulacrum",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Enchantment",
 			"collector_number": "30",
@@ -2040,9 +2040,9 @@
 		},
 		{
 			"name": "High Priest of Kahroba",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Creature — Azra Cleric ",
+			"type": "Creature — Azra Cleric",
 			"collector_number": "29",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/29_High Priest of Kahroba.png"
@@ -2050,9 +2050,9 @@
 		},
 		{
 			"name": "Atieh's Elite",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
-			"type": "Creature — Angel Cleric ",
+			"type": "Creature — Angel Cleric",
 			"collector_number": "10",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/10_Atieh's Elite.png"
@@ -2060,9 +2060,9 @@
 		},
 		{
 			"name": "Aberrant Apostle",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Horror Cleric ",
+			"type": "Creature — Horror Cleric",
 			"collector_number": "7",
 			"back": {
 				"name": "",
@@ -2077,7 +2077,7 @@
 		},
 		{
 			"name": "Blessing from Wings on High",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Enchantment",
 			"collector_number": "15",
@@ -2087,9 +2087,9 @@
 		},
 		{
 			"name": "Underpass Sentinel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Dwarf Soldier ",
+			"type": "Creature — Dwarf Soldier",
 			"collector_number": "53",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/53_Underpass Sentinel.png"
@@ -2097,9 +2097,9 @@
 		},
 		{
 			"name": "Queen Hannaru",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
-			"type": "Legendary Creature — Human Noble Soldier ",
+			"type": "Legendary Creature — Human Noble Soldier",
 			"collector_number": "46",
 			"back": {
 				"name": "",
@@ -2114,9 +2114,9 @@
 		},
 		{
 			"name": "Luna, Loyal Friend",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Legendary Creature — Fox ",
+			"type": "Legendary Creature — Fox",
 			"collector_number": "36",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/36_Luna, Loyal Friend.png"
@@ -2124,7 +2124,7 @@
 		},
 		{
 			"name": "Embodied Soul",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Legendary Enchantment",
 			"collector_number": "24",
@@ -2134,9 +2134,9 @@
 		},
 		{
 			"name": "Parish Paragon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "42",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/42_Parish Paragon.png"
@@ -2144,9 +2144,9 @@
 		},
 		{
 			"name": "Queen Andarli, the Fierce",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Legendary Creature — Human Noble Soldier ",
+			"type": "Legendary Creature — Human Noble Soldier",
 			"collector_number": "45",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/45_Queen Andarli, the Fierce.png"
@@ -2154,9 +2154,9 @@
 		},
 		{
 			"name": "Bearer of the Lantern",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
-			"type": "Creature — Human Soldier ",
+			"type": "Creature — Human Soldier",
 			"collector_number": "13",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/13_Bearer of the Lantern.png"
@@ -2164,9 +2164,9 @@
 		},
 		{
 			"name": "Soli Arbalist",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}",
-			"type": "Creature — Nephilim Ranger ",
+			"type": "Creature — Nephilim Ranger",
 			"collector_number": "52",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/52_Soli Arbalist.png"
@@ -2174,9 +2174,9 @@
 		},
 		{
 			"name": "Crisis in Soli",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "20",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/20_Crisis in Soli.png"
@@ -2184,9 +2184,9 @@
 		},
 		{
 			"name": "Avaz Rising",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{W}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "11",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/11_Avaz Rising.png"
@@ -2194,9 +2194,9 @@
 		},
 		{
 			"name": "Runeclad Seeker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
-			"type": "Creature — Human Scout ",
+			"type": "Creature — Human Scout",
 			"collector_number": "47",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/47_Runeclad Seeker.png"
@@ -2204,7 +2204,7 @@
 		},
 		{
 			"name": "Deliverance Branch",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Enchantment",
 			"collector_number": "22",
@@ -2214,9 +2214,9 @@
 		},
 		{
 			"name": "Abjuration Savant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "8",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/8_Abjuration Savant.png"
@@ -2224,9 +2224,9 @@
 		},
 		{
 			"name": "Justiciar Overseer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Creature — Angel Soldier ",
+			"type": "Creature — Angel Soldier",
 			"collector_number": "32",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/32_Justiciar Overseer.png"
@@ -2234,9 +2234,9 @@
 		},
 		{
 			"name": "Knight of Valimir",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Creature — Human Knight Avatar ",
+			"type": "Creature — Human Knight Avatar",
 			"collector_number": "33",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/33_Knight of Valimir.png"
@@ -2244,9 +2244,9 @@
 		},
 		{
 			"name": "Lijing, the True Divinity",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}{W}",
-			"type": "Legendary Creature — Fox Spirit ",
+			"type": "Legendary Creature — Fox Spirit",
 			"collector_number": "34",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/34_Lijing, the True Divinity.png"
@@ -2254,9 +2254,9 @@
 		},
 		{
 			"name": "Dawn Over Nizev",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}{U}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "63",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/63_Dawn Over Nizev.png"
@@ -2264,7 +2264,7 @@
 		},
 		{
 			"name": "Golden Age",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Enchantment",
 			"collector_number": "69",
@@ -2274,9 +2274,9 @@
 		},
 		{
 			"name": "Jahan, the Third Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}{U}",
-			"type": "Legendary Creature — Nephilim Noble ",
+			"type": "Legendary Creature — Nephilim Noble",
 			"collector_number": "72",
 			"back": {
 				"name": "",
@@ -2291,9 +2291,9 @@
 		},
 		{
 			"name": "Marilye, the Thieving Blade",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
-			"type": "Legendary Planeswalker — Marilye ",
+			"type": "Legendary Planeswalker — Marilye",
 			"collector_number": "75",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/75_Marilye, the Thieving Blade.png"
@@ -2301,9 +2301,9 @@
 		},
 		{
 			"name": "Martoob Lifeshaper",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Nephilim Wizard ",
+			"type": "Creature — Nephilim Wizard",
 			"collector_number": "76",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/76_Martoob Lifeshaper.png"
@@ -2311,7 +2311,7 @@
 		},
 		{
 			"name": "One Person's Trash",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Sorcery",
 			"collector_number": "80",
@@ -2321,9 +2321,9 @@
 		},
 		{
 			"name": "Opulent Ankulim",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Elemental ",
+			"type": "Creature — Elemental",
 			"collector_number": "81",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/81_Opulent Ankulim.png"
@@ -2331,9 +2331,9 @@
 		},
 		{
 			"name": "Satrapy Merchant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}{U}{U}",
-			"type": "Creature — Djinn Wizard ",
+			"type": "Creature — Djinn Wizard",
 			"collector_number": "89",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/89_Satrapy Merchant.png"
@@ -2341,9 +2341,9 @@
 		},
 		{
 			"name": "Settling of Soli",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "93",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/93_Settling of Soli.png"
@@ -2351,9 +2351,9 @@
 		},
 		{
 			"name": "Streetwise Spellseeker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "98",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/98_Streetwise Spellseeker.png"
@@ -2361,9 +2361,9 @@
 		},
 		{
 			"name": "Tyrant of the Depths",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}{U}",
-			"type": "Creature — Construct Merfolk ",
+			"type": "Creature — Construct Merfolk",
 			"collector_number": "101",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/101_Tyrant of the Depths.png"
@@ -2371,7 +2371,7 @@
 		},
 		{
 			"name": "Wildershrine Pilgrimage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Sorcery",
 			"collector_number": "106",
@@ -2381,7 +2381,7 @@
 		},
 		{
 			"name": "Wayfarer's Shrine",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "447",
@@ -2391,7 +2391,7 @@
 		},
 		{
 			"name": "Channeling Stone",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "403",
@@ -2401,9 +2401,9 @@
 		},
 		{
 			"name": "Desert Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Legendary Land — Desert ",
+			"type": "Legendary Land — Desert",
 			"collector_number": "408",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/408_Desert Temple.png"
@@ -2411,7 +2411,7 @@
 		},
 		{
 			"name": "Heart of Zhedina",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
 			"collector_number": "416",
@@ -2421,7 +2421,7 @@
 		},
 		{
 			"name": "Lotus Barrens",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "420",
@@ -2431,7 +2431,7 @@
 		},
 		{
 			"name": "Royal Domain",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "433",
@@ -2441,7 +2441,7 @@
 		},
 		{
 			"name": "The High Prairies",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Legendary Land",
 			"collector_number": "418",
@@ -2451,7 +2451,7 @@
 		},
 		{
 			"name": "Zhedina Exchange",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "450",
@@ -2461,9 +2461,9 @@
 		},
 		{
 			"name": "Azamir, Wayward Titan",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{8}",
-			"type": "Legendary Planeswalker — Azamir ",
+			"type": "Legendary Planeswalker — Azamir",
 			"collector_number": "1",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/1_Azamir, Wayward Titan.png"
@@ -2471,7 +2471,7 @@
 		},
 		{
 			"name": "Coalition Relic",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
 			"collector_number": "365",
@@ -2481,9 +2481,9 @@
 		},
 		{
 			"name": "Mettalia, Light from Above",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
-			"type": "Legendary Artifact Creature — Construct ",
+			"type": "Legendary Artifact Creature — Construct",
 			"collector_number": "382",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/382_Mettalia, Light from Above.png"
@@ -2491,7 +2491,7 @@
 		},
 		{
 			"name": "Runic Pillars",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}",
 			"type": "Artifact",
 			"collector_number": "386",
@@ -2501,9 +2501,9 @@
 		},
 		{
 			"name": "Makshi, Patron of Blades",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}",
-			"type": "Legendary Creature — Horror Warrior ",
+			"type": "Legendary Creature — Horror Warrior",
 			"collector_number": "4",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/4_Makshi, Patron of Blades.png"
@@ -2511,9 +2511,9 @@
 		},
 		{
 			"name": "Unravel Shattered Worlds",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "5",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/5_Unravel Shattered Worlds.png"
@@ -2521,7 +2521,7 @@
 		},
 		{
 			"name": "Weeping Lotus",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
 			"collector_number": "394",
@@ -2531,7 +2531,7 @@
 		},
 		{
 			"name": "Gilded Lotus",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}",
 			"type": "Artifact",
 			"collector_number": "372",
@@ -2541,7 +2541,7 @@
 		},
 		{
 			"name": "Gate of Realms",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
 			"collector_number": "369",
@@ -2551,7 +2551,7 @@
 		},
 		{
 			"name": "Sealed Riftway",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Artifact",
 			"collector_number": "387",
@@ -2561,7 +2561,7 @@
 		},
 		{
 			"name": "Renewal Grove",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "432",
@@ -2571,7 +2571,7 @@
 		},
 		{
 			"name": "Fabled Passage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "412",
@@ -2581,7 +2581,7 @@
 		},
 		{
 			"name": "Mana Rose",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}",
 			"type": "Artifact",
 			"collector_number": "380",
@@ -2591,7 +2591,7 @@
 		},
 		{
 			"name": "Gilded Spyglass",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
 			"collector_number": "373",
@@ -2601,9 +2601,9 @@
 		},
 		{
 			"name": "Gilded Gearhulk",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}",
-			"type": "Artifact Creature — Construct ",
+			"type": "Artifact Creature — Construct",
 			"collector_number": "370",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/370_Gilded Gearhulk.png"
@@ -2611,7 +2611,7 @@
 		},
 		{
 			"name": "Titan Snare",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
 			"type": "Artifact",
 			"collector_number": "391",
@@ -2621,9 +2621,9 @@
 		},
 		{
 			"name": "Academic's Claymore",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "363",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/363_Academic's Claymore.png"
@@ -2631,9 +2631,9 @@
 		},
 		{
 			"name": "Cortex Coil",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "366",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/366_Cortex Coil.png"
@@ -2641,9 +2641,9 @@
 		},
 		{
 			"name": "Horn of Seasons",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "378",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/378_Horn of Seasons.png"
@@ -2651,9 +2651,9 @@
 		},
 		{
 			"name": "Setessan Armaments",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "388",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/388_Setessan Armaments.png"
@@ -2661,7 +2661,7 @@
 		},
 		{
 			"name": "Merchant's Outpost",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
 			"collector_number": "381",
@@ -2671,9 +2671,9 @@
 		},
 		{
 			"name": "Restored Automaton",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}",
-			"type": "Artifact Creature — Construct ",
+			"type": "Artifact Creature — Construct",
 			"collector_number": "384",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/384_Restored Automaton.png"
@@ -2681,7 +2681,7 @@
 		},
 		{
 			"name": "Rippling Curtain",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
 			"type": "Artifact",
 			"collector_number": "385",
@@ -2691,9 +2691,9 @@
 		},
 		{
 			"name": "Unicorn of the Vale",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}",
-			"type": "Artifact Creature — Unicorn ",
+			"type": "Artifact Creature — Unicorn",
 			"collector_number": "393",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/393_Unicorn of the Vale.png"
@@ -2701,9 +2701,9 @@
 		},
 		{
 			"name": "Seeker of Mysteries",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "92",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/92_Seeker of Mysteries.png"
@@ -2711,9 +2711,9 @@
 		},
 		{
 			"name": "Wanderer of Many",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Creature — Raccoon Monk ",
+			"type": "Creature — Raccoon Monk",
 			"collector_number": "103",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/103_Wanderer of Many.png"
@@ -2721,9 +2721,9 @@
 		},
 		{
 			"name": "Swarm of the Dispossessed",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Creature — Spirit ",
+			"type": "Creature — Spirit",
 			"collector_number": "99",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/99_Swarm of the Dispossessed.png"
@@ -2731,9 +2731,9 @@
 		},
 		{
 			"name": "Juyu Offering Pool",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Enchantment — Gallery ",
+			"type": "Enchantment — Gallery",
 			"collector_number": "73",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/73_Juyu Offering Pool.png"
@@ -2741,7 +2741,7 @@
 		},
 		{
 			"name": "Psionic Rebuke",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
 			"collector_number": "84",
@@ -2751,7 +2751,7 @@
 		},
 		{
 			"name": "Cosmic Sinkhole",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{U}",
 			"type": "Instant",
 			"collector_number": "61",
@@ -2761,7 +2761,7 @@
 		},
 		{
 			"name": "Cursory Glance",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
 			"collector_number": "62",
@@ -2771,7 +2771,7 @@
 		},
 		{
 			"name": "Portal Fracture",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
 			"collector_number": "82",
@@ -2781,7 +2781,7 @@
 		},
 		{
 			"name": "Redo",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{U}",
 			"type": "Instant",
 			"collector_number": "87",
@@ -2791,7 +2791,7 @@
 		},
 		{
 			"name": "Monkeyshines",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Sorcery",
 			"collector_number": "79",
@@ -2801,9 +2801,9 @@
 		},
 		{
 			"name": "Watch from Above",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "104",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/104_Watch from Above.png"
@@ -2811,7 +2811,7 @@
 		},
 		{
 			"name": "Wheat from Chaff",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Sorcery",
 			"collector_number": "105",
@@ -2821,7 +2821,7 @@
 		},
 		{
 			"name": "Flood of Information",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{U}",
 			"type": "Sorcery",
 			"collector_number": "66",
@@ -2831,9 +2831,9 @@
 		},
 		{
 			"name": "Duncaster Nightwatcher",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}",
-			"type": "Creature — Human Detective ",
+			"type": "Creature — Human Detective",
 			"collector_number": "64",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/64_Duncaster Nightwatcher.png"
@@ -2841,9 +2841,9 @@
 		},
 		{
 			"name": "Hasan of Clashing Truths",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}{U}",
-			"type": "Legendary Creature — Azra Wizard ",
+			"type": "Legendary Creature — Azra Wizard",
 			"collector_number": "70",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/70_Hasan of Clashing Truths.png"
@@ -2851,9 +2851,9 @@
 		},
 		{
 			"name": "Steward of Second Sphere",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}",
-			"type": "Creature — Avatar Wizard ",
+			"type": "Creature — Avatar Wizard",
 			"collector_number": "97",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/97_Steward of Second Sphere.png"
@@ -2861,9 +2861,9 @@
 		},
 		{
 			"name": "Shatter Mortal Conveyances",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}{U}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "94",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/94_Shatter Mortal Conveyances.png"
@@ -2871,7 +2871,7 @@
 		},
 		{
 			"name": "Reveal Eternities",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
 			"collector_number": "88",
@@ -2881,9 +2881,9 @@
 		},
 		{
 			"name": "Reconstructed Adept",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "86",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/86_Reconstructed Adept.png"
@@ -2891,9 +2891,9 @@
 		},
 		{
 			"name": "Prodigious Panya",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Legendary Creature — Mouse Warrior ",
+			"type": "Legendary Creature — Mouse Warrior",
 			"collector_number": "83",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/83_Prodigious Panya.png"
@@ -2901,9 +2901,9 @@
 		},
 		{
 			"name": "Sphinx of Ill Omens",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{U}{U}",
-			"type": "Creature — Sphinx ",
+			"type": "Creature — Sphinx",
 			"collector_number": "96",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/96_Sphinx of Ill Omens.png"
@@ -2911,9 +2911,9 @@
 		},
 		{
 			"name": "Fractured Prodigy",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
-			"type": "Creature — Construct Wizard ",
+			"type": "Creature — Construct Wizard",
 			"collector_number": "68",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/68_Fractured Prodigy.png"
@@ -2921,9 +2921,9 @@
 		},
 		{
 			"name": "Spectrum Archmage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "95",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/95_Spectrum Archmage.png"
@@ -2931,9 +2931,9 @@
 		},
 		{
 			"name": "Cephalovorous Flukes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Worm Horror ",
+			"type": "Creature — Worm Horror",
 			"collector_number": "59",
 			"back": {
 				"name": "",
@@ -2948,9 +2948,9 @@
 		},
 		{
 			"name": "Mirrorsoul Mage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "78",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/78_Mirrorsoul Mage.png"
@@ -2958,9 +2958,9 @@
 		},
 		{
 			"name": "Qing Long, Capricious Wind",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{U}{U}",
-			"type": "Legendary Creature — Elder Dragon ",
+			"type": "Legendary Creature — Elder Dragon",
 			"collector_number": "85",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/85_Qing Long, Capricious Wind.png"
@@ -2968,9 +2968,9 @@
 		},
 		{
 			"name": "Acolyte of Water",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Nephilim Cleric ",
+			"type": "Creature — Nephilim Cleric",
 			"collector_number": "57",
 			"back": {
 				"name": "",
@@ -2985,9 +2985,9 @@
 		},
 		{
 			"name": "Master Negotiator",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Human Pirate ",
+			"type": "Creature — Human Pirate",
 			"collector_number": "77",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/77_Master Negotiator.png"
@@ -2995,9 +2995,9 @@
 		},
 		{
 			"name": "Consult on Ages Lost",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "60",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/60_Consult on Ages Lost.png"
@@ -3005,7 +3005,7 @@
 		},
 		{
 			"name": "Wade Through",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{U}{U}",
 			"type": "Sorcery",
 			"collector_number": "102",
@@ -3015,7 +3015,7 @@
 		},
 		{
 			"name": "Terraformer's Globe",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Artifact",
 			"collector_number": "100",
@@ -3025,9 +3025,9 @@
 		},
 		{
 			"name": "Lurzog, Kytherax's Disciple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Legendary Creature — Zombie Wizard ",
+			"type": "Legendary Creature — Zombie Wizard",
 			"collector_number": "74",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/74_Lurzog, Kytherax's Disciple.png"
@@ -3035,7 +3035,7 @@
 		},
 		{
 			"name": "Assault of the Conscripted",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{B}{B}",
 			"type": "Instant",
 			"collector_number": "109",
@@ -3045,7 +3045,7 @@
 		},
 		{
 			"name": "Astral Assassination",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
 			"collector_number": "110",
@@ -3055,9 +3055,9 @@
 		},
 		{
 			"name": "Crisis in Kaneh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "111",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/111_Crisis in Kaneh.png"
@@ -3065,9 +3065,9 @@
 		},
 		{
 			"name": "Danaj Rising",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "112",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/112_Danaj Rising.png"
@@ -3075,9 +3075,9 @@
 		},
 		{
 			"name": "Dawn Over Kaneh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{B}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "114",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/114_Dawn Over Kaneh.png"
@@ -3085,9 +3085,9 @@
 		},
 		{
 			"name": "Doomed Explorer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Creature — Human Scout ",
+			"type": "Creature — Human Scout",
 			"collector_number": "118",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/118_Doomed Explorer.png"
@@ -3095,9 +3095,9 @@
 		},
 		{
 			"name": "Dutybound Ghul",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}",
-			"type": "Creature — Zombie Rogue ",
+			"type": "Creature — Zombie Rogue",
 			"collector_number": "120",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/120_Dutybound Ghul.png"
@@ -3105,9 +3105,9 @@
 		},
 		{
 			"name": "Greedstoker Demon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
-			"type": "Creature — Demon ",
+			"type": "Creature — Demon",
 			"collector_number": "122",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/122_Greedstoker Demon.png"
@@ -3115,9 +3115,9 @@
 		},
 		{
 			"name": "Merchant of Flesh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}",
-			"type": "Creature — Naga Advisor ",
+			"type": "Creature — Naga Advisor",
 			"collector_number": "130",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/130_Merchant of Flesh.png"
@@ -3125,9 +3125,9 @@
 		},
 		{
 			"name": "A Most Important Prince",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
-			"type": "Creature — Construct Noble ",
+			"type": "Creature — Construct Noble",
 			"collector_number": "132",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/132_A Most Important Prince.png"
@@ -3135,7 +3135,7 @@
 		},
 		{
 			"name": "Pay Up",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
 			"collector_number": "137",
@@ -3145,9 +3145,9 @@
 		},
 		{
 			"name": "Piruz, the Fourth Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{B}{B}",
-			"type": "Legendary Creature — Azra Noble ",
+			"type": "Legendary Creature — Azra Noble",
 			"collector_number": "138",
 			"back": {
 				"name": "",
@@ -3162,9 +3162,9 @@
 		},
 		{
 			"name": "Profane Emissary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{B}",
-			"type": "Creature — Human Warlock ",
+			"type": "Creature — Human Warlock",
 			"collector_number": "139",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/139_Profane Emissary.png"
@@ -3172,9 +3172,9 @@
 		},
 		{
 			"name": "Reckoner of Kaneh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}",
-			"type": "Creature — Angel Soldier ",
+			"type": "Creature — Angel Soldier",
 			"collector_number": "141",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/141_Reckoner of Kaneh.png"
@@ -3182,7 +3182,7 @@
 		},
 		{
 			"name": "Rhythm of Kaneh",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}",
 			"type": "Enchantment",
 			"collector_number": "142",
@@ -3192,9 +3192,9 @@
 		},
 		{
 			"name": "Satrapy Overseer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
-			"type": "Creature — Demon Wizard ",
+			"type": "Creature — Demon Wizard",
 			"collector_number": "143",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/143_Satrapy Overseer.png"
@@ -3202,9 +3202,9 @@
 		},
 		{
 			"name": "Settling of Nizev",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "144",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/144_Settling of Nizev.png"
@@ -3212,9 +3212,9 @@
 		},
 		{
 			"name": "Veindrinker's Cabalist",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Creature — Vampire Warlock ",
+			"type": "Creature — Vampire Warlock",
 			"collector_number": "153",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/153_Veindrinker's Cabalist.png"
@@ -3222,9 +3222,9 @@
 		},
 		{
 			"name": "Ashfeaster Ghouls",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Creature — Zombie Horror ",
+			"type": "Creature — Zombie Horror",
 			"collector_number": "108",
 			"back": {
 				"name": "",
@@ -3239,9 +3239,9 @@
 		},
 		{
 			"name": "Dark Rite Cultist",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "113",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/113_Dark Rite Cultist.png"
@@ -3249,9 +3249,9 @@
 		},
 		{
 			"name": "Impden Mother",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "123",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/123_Impden Mother.png"
@@ -3259,7 +3259,7 @@
 		},
 		{
 			"name": "Invoking the Name",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
 			"collector_number": "125",
@@ -3269,9 +3269,9 @@
 		},
 		{
 			"name": "Kai'Long, the Call of the Dark",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{B}",
-			"type": "Legendary Creature — Demon ",
+			"type": "Legendary Creature — Demon",
 			"collector_number": "127",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/127_Kai'Long, the Call of the Dark.png"
@@ -3279,9 +3279,9 @@
 		},
 		{
 			"name": "Lizhao, Last Breath of the Yenzu",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{B}",
-			"type": "Legendary Creature — Elder Demon ",
+			"type": "Legendary Creature — Elder Demon",
 			"collector_number": "128",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/128_Lizhao, Last Breath of the Yenzu.png"
@@ -3289,9 +3289,9 @@
 		},
 		{
 			"name": "Mind's Contagion",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
-			"type": "Creature — Bird Demon ",
+			"type": "Creature — Bird Demon",
 			"collector_number": "131",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/131_Mind's Contagion.png"
@@ -3299,9 +3299,9 @@
 		},
 		{
 			"name": "Nether Fiend",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{B}{B}",
-			"type": "Creature — Demon ",
+			"type": "Creature — Demon",
 			"collector_number": "134",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/134_Nether Fiend.png"
@@ -3309,9 +3309,9 @@
 		},
 		{
 			"name": "Niu Mo Wang, Ashen Absolution",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}",
-			"type": "Legendary Creature — Ox Demon Monk ",
+			"type": "Legendary Creature — Ox Demon Monk",
 			"collector_number": "135",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/135_Niu Mo Wang, Ashen Absolution.png"
@@ -3319,9 +3319,9 @@
 		},
 		{
 			"name": "Rapacious Demon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
-			"type": "Creature — Demon ",
+			"type": "Creature — Demon",
 			"collector_number": "140",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/140_Rapacious Demon.png"
@@ -3329,7 +3329,7 @@
 		},
 		{
 			"name": "Traverse the Endless Well",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Enchantment",
 			"collector_number": "149",
@@ -3339,9 +3339,9 @@
 		},
 		{
 			"name": "Undying Lich",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
-			"type": "Creature — Zombie Wizard ",
+			"type": "Creature — Zombie Wizard",
 			"collector_number": "151",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/151_Undying Lich.png"
@@ -3349,9 +3349,9 @@
 		},
 		{
 			"name": "Warden of the Dead",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
-			"type": "Creature — Demon ",
+			"type": "Creature — Demon",
 			"collector_number": "155",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/155_Warden of the Dead.png"
@@ -3359,9 +3359,9 @@
 		},
 		{
 			"name": "Archfiend of Rage",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{R}",
-			"type": "Creature — Manticore Demon ",
+			"type": "Creature — Manticore Demon",
 			"collector_number": "158",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/158_Archfiend of Rage.png"
@@ -3369,9 +3369,9 @@
 		},
 		{
 			"name": "Austere Instructor",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Creature — Human Scientist ",
+			"type": "Creature — Human Scientist",
 			"collector_number": "159",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/159_Austere Instructor.png"
@@ -3379,7 +3379,7 @@
 		},
 		{
 			"name": "Bustling Bazaar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Enchantment",
 			"collector_number": "164",
@@ -3389,7 +3389,7 @@
 		},
 		{
 			"name": "Byte Blitz",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
 			"collector_number": "165",
@@ -3399,9 +3399,9 @@
 		},
 		{
 			"name": "Cyrukan Battleaxe",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "170",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/170_Cyrukan Battleaxe.png"
@@ -3409,9 +3409,9 @@
 		},
 		{
 			"name": "Dawn Over Avaz",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{R}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "171",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/171_Dawn Over Avaz.png"
@@ -3419,9 +3419,9 @@
 		},
 		{
 			"name": "Efreetspeaker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Creature — Nephilim Cleric ",
+			"type": "Creature — Nephilim Cleric",
 			"collector_number": "172",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/172_Efreetspeaker.png"
@@ -3429,7 +3429,7 @@
 		},
 		{
 			"name": "Firebolt",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
 			"collector_number": "177",
@@ -3439,9 +3439,9 @@
 		},
 		{
 			"name": "Fiery Efreet",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}",
-			"type": "Creature — Djinn ",
+			"type": "Creature — Djinn",
 			"collector_number": "176",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/176_Fiery Efreet.png"
@@ -3449,9 +3449,9 @@
 		},
 		{
 			"name": "Enraptured Countess",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Creature — Human Noble ",
+			"type": "Creature — Human Noble",
 			"collector_number": "174",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/174_Enraptured Countess.png"
@@ -3459,9 +3459,9 @@
 		},
 		{
 			"name": "Flensing Tormentor",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Creature — Horror ",
+			"type": "Creature — Horror",
 			"collector_number": "178",
 			"back": {
 				"name": "",
@@ -3476,7 +3476,7 @@
 		},
 		{
 			"name": "Furious Blow",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Sorcery",
 			"collector_number": "179",
@@ -3486,7 +3486,7 @@
 		},
 		{
 			"name": "Hidden Cache",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
 			"collector_number": "181",
@@ -3503,7 +3503,7 @@
 		},
 		{
 			"name": "Ire of Ancient Tomes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
 			"collector_number": "182",
@@ -3513,9 +3513,9 @@
 		},
 		{
 			"name": "Jal's Spawn",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}",
-			"type": "Creature — Manticore ",
+			"type": "Creature — Manticore",
 			"collector_number": "183",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/183_Jal's Spawn.png"
@@ -3523,9 +3523,9 @@
 		},
 		{
 			"name": "Master of Imports",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Creature — Human Advisor ",
+			"type": "Creature — Human Advisor",
 			"collector_number": "186",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/186_Master of Imports.png"
@@ -3533,9 +3533,9 @@
 		},
 		{
 			"name": "Paygan Archer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Creature — Azra Archer ",
+			"type": "Creature — Azra Archer",
 			"collector_number": "189",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/189_Paygan Archer.png"
@@ -3543,9 +3543,9 @@
 		},
 		{
 			"name": "Ragavan, Most Wanted",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Legendary Creature — Monkey Pirate ",
+			"type": "Legendary Creature — Monkey Pirate",
 			"collector_number": "191",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/191_Ragavan, Most Wanted.png"
@@ -3553,9 +3553,9 @@
 		},
 		{
 			"name": "Satrapy Protector",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
-			"type": "Creature — Manticore ",
+			"type": "Creature — Manticore",
 			"collector_number": "193",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/193_Satrapy Protector.png"
@@ -3563,9 +3563,9 @@
 		},
 		{
 			"name": "Settling of Avaz",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "195",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/195_Settling of Avaz.png"
@@ -3573,9 +3573,9 @@
 		},
 		{
 			"name": "Shae, Master Evoker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Legendary Creature — Human Wizard ",
+			"type": "Legendary Creature — Human Wizard",
 			"collector_number": "196",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/196_Shae, Master Evoker.png"
@@ -3583,9 +3583,9 @@
 		},
 		{
 			"name": "Shapur, the Fifth Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Legendary Creature — Nephilim Noble ",
+			"type": "Legendary Creature — Nephilim Noble",
 			"collector_number": "197",
 			"back": {
 				"name": "",
@@ -3600,7 +3600,7 @@
 		},
 		{
 			"name": "Strongarm",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Instant",
 			"collector_number": "198",
@@ -3610,7 +3610,7 @@
 		},
 		{
 			"name": "Take All You Can Carry",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
 			"collector_number": "199",
@@ -3620,9 +3620,9 @@
 		},
 		{
 			"name": "Truthseeker's Blade",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Artifact — Equipment ",
+			"type": "Artifact — Equipment",
 			"collector_number": "200",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/200_Truthseeker's Blade.png"
@@ -3630,9 +3630,9 @@
 		},
 		{
 			"name": "Xiyue Dragondancer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
-			"type": "Creature — Construct Actor ",
+			"type": "Creature — Construct Actor",
 			"collector_number": "204",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/204_Xiyue Dragondancer.png"
@@ -3640,9 +3640,9 @@
 		},
 		{
 			"name": "Border Seeker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Creature — Human Scout ",
+			"type": "Creature — Human Scout",
 			"collector_number": "214",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/214_Border Seeker.png"
@@ -3650,9 +3650,9 @@
 		},
 		{
 			"name": "Colossus of Alkabah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}{G}",
-			"type": "Creature — Manticore ",
+			"type": "Creature — Manticore",
 			"collector_number": "217",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/217_Colossus of Alkabah.png"
@@ -3660,9 +3660,9 @@
 		},
 		{
 			"name": "Crewmaster Gillo",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Legendary Creature — Monkey Pirate ",
+			"type": "Legendary Creature — Monkey Pirate",
 			"collector_number": "218",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/218_Crewmaster Gillo.png"
@@ -3670,9 +3670,9 @@
 		},
 		{
 			"name": "Crisis in Avaz",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "219",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/219_Crisis in Avaz.png"
@@ -3680,9 +3680,9 @@
 		},
 		{
 			"name": "Danaj Sightseer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Angel Scout ",
+			"type": "Creature — Angel Scout",
 			"collector_number": "220",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/220_Danaj Sightseer.png"
@@ -3690,7 +3690,7 @@
 		},
 		{
 			"name": "Distant Worlds",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Sorcery",
 			"collector_number": "222",
@@ -3700,9 +3700,9 @@
 		},
 		{
 			"name": "Fardancer Liege",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{G}",
-			"type": "Creature — Elf Druid Warrior ",
+			"type": "Creature — Elf Druid Warrior",
 			"collector_number": "224",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/224_Fardancer Liege.png"
@@ -3710,9 +3710,9 @@
 		},
 		{
 			"name": "Golna, the First Shah",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Legendary Creature — Human Noble ",
+			"type": "Legendary Creature — Human Noble",
 			"collector_number": "226",
 			"back": {
 				"name": "",
@@ -3727,9 +3727,9 @@
 		},
 		{
 			"name": "Hierarch Ranger",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Human Druid Ranger ",
+			"type": "Creature — Human Druid Ranger",
 			"collector_number": "227",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/227_Hierarch Ranger.png"
@@ -3737,9 +3737,9 @@
 		},
 		{
 			"name": "Jobiah, Devoted Farmer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}",
-			"type": "Legendary Creature — Goat Druid ",
+			"type": "Legendary Creature — Goat Druid",
 			"collector_number": "231",
 			"back": {
 				"name": "",
@@ -3754,7 +3754,7 @@
 		},
 		{
 			"name": "Lasting Legacy",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Enchantment",
 			"collector_number": "232",
@@ -3764,9 +3764,9 @@
 		},
 		{
 			"name": "Long-Term Method Actor",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{G}",
-			"type": "Creature — Construct Elemental ",
+			"type": "Creature — Construct Elemental",
 			"collector_number": "234",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/234_Long-Term Method Actor.png"
@@ -3774,9 +3774,9 @@
 		},
 		{
 			"name": "Mana Ascetic",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "235",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/235_Mana Ascetic.png"
@@ -3784,9 +3784,9 @@
 		},
 		{
 			"name": "Martoob Beastkeeper",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Nephilim Shaman ",
+			"type": "Creature — Nephilim Shaman",
 			"collector_number": "236",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/236_Martoob Beastkeeper.png"
@@ -3794,9 +3794,9 @@
 		},
 		{
 			"name": "Ophorion Refugee",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Elf Druid ",
+			"type": "Creature — Elf Druid",
 			"collector_number": "238",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/238_Ophorion Refugee.png"
@@ -3804,9 +3804,9 @@
 		},
 		{
 			"name": "Osk, the Maker's Pet",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Legendary Creature — Squirrel ",
+			"type": "Legendary Creature — Squirrel",
 			"collector_number": "239",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/239_Osk, the Maker's Pet.png"
@@ -3814,9 +3814,9 @@
 		},
 		{
 			"name": "Rethia Cultivator",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Creature — Human Scout ",
+			"type": "Creature — Human Scout",
 			"collector_number": "240",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/240_Rethia Cultivator.png"
@@ -3824,7 +3824,7 @@
 		},
 		{
 			"name": "Rhythm of Danaj",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}",
 			"type": "Enchantment",
 			"collector_number": "241",
@@ -3834,9 +3834,9 @@
 		},
 		{
 			"name": "Satrapy Courier",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Creature — Human Advisor ",
+			"type": "Creature — Human Advisor",
 			"collector_number": "243",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/243_Satrapy Courier.png"
@@ -3844,9 +3844,9 @@
 		},
 		{
 			"name": "Seeker of Untouched Beauty",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Elf Shaman ",
+			"type": "Creature — Elf Shaman",
 			"collector_number": "244",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/244_Seeker of Untouched Beauty.png"
@@ -3854,9 +3854,9 @@
 		},
 		{
 			"name": "Spawn of Andazir",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{G}",
-			"type": "Creature — Snake Hydra ",
+			"type": "Creature — Snake Hydra",
 			"collector_number": "248",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/248_Spawn of Andazir.png"
@@ -3864,9 +3864,9 @@
 		},
 		{
 			"name": "Thriving Budling",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Creature — Treefolk ",
+			"type": "Creature — Treefolk",
 			"collector_number": "250",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/250_Thriving Budling.png"
@@ -3874,9 +3874,9 @@
 		},
 		{
 			"name": "Voracious Spawn",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Horror ",
+			"type": "Creature — Horror",
 			"collector_number": "254",
 			"back": {
 				"name": "",
@@ -3891,7 +3891,7 @@
 		},
 		{
 			"name": "Voidflare",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Instant",
 			"collector_number": "201",
@@ -3901,9 +3901,9 @@
 		},
 		{
 			"name": "Champion of Scales",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{R}",
-			"type": "Creature — Human Soldier ",
+			"type": "Creature — Human Soldier",
 			"collector_number": "168",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/168_Champion of Scales.png"
@@ -3911,9 +3911,9 @@
 		},
 		{
 			"name": "Arbor Protector",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{7}{G}{G}",
-			"type": "Creature — Treefolk Shaman ",
+			"type": "Creature — Treefolk Shaman",
 			"collector_number": "209",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/209_Arbor Protector.png"
@@ -3921,9 +3921,9 @@
 		},
 		{
 			"name": "Undermarket Guildmaster",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}",
-			"type": "Creature — Human Rogue ",
+			"type": "Creature — Human Rogue",
 			"collector_number": "150",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/150_Undermarket Guildmaster.png"
@@ -3931,7 +3931,7 @@
 		},
 		{
 			"name": "Descend into Insanity",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Instant",
 			"collector_number": "116",
@@ -3941,7 +3941,7 @@
 		},
 		{
 			"name": "Infernal Portal",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{B}",
 			"type": "Enchantment",
 			"collector_number": "124",
@@ -3951,7 +3951,7 @@
 		},
 		{
 			"name": "Surge of Darkness",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
 			"collector_number": "147",
@@ -3961,9 +3961,9 @@
 		},
 		{
 			"name": "Jejun, Dark Hunter",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{B}{B}",
-			"type": "Legendary Creature — Demon ",
+			"type": "Legendary Creature — Demon",
 			"collector_number": "126",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/126_Jejun, Dark Hunter.png"
@@ -3971,9 +3971,9 @@
 		},
 		{
 			"name": "Lizhao, Lord of the Yaogu",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}{B}{B}",
-			"type": "Legendary Creature — Demon ",
+			"type": "Legendary Creature — Demon",
 			"collector_number": "129",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/129_Lizhao, Lord of the Yaogu.png"
@@ -3981,9 +3981,9 @@
 		},
 		{
 			"name": "Dreadbearer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}{B}{B}",
-			"type": "Creature — Leviathan ",
+			"type": "Creature — Leviathan",
 			"collector_number": "119",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/119_Dreadbearer.png"
@@ -3991,7 +3991,7 @@
 		},
 		{
 			"name": "Strike from the Shadows",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}{B}",
 			"type": "Instant",
 			"collector_number": "145",
@@ -4001,7 +4001,7 @@
 		},
 		{
 			"name": "Sudden Drought",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
 			"collector_number": "146",
@@ -4011,7 +4011,7 @@
 		},
 		{
 			"name": "The Afterlife Takes Its Due",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{B}{B}",
 			"type": "Sorcery",
 			"collector_number": "107",
@@ -4021,7 +4021,7 @@
 		},
 		{
 			"name": "Vibrant Rapture",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{B}{B}",
 			"type": "Sorcery",
 			"collector_number": "154",
@@ -4031,7 +4031,7 @@
 		},
 		{
 			"name": "Akrianos' Command",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Instant",
 			"collector_number": "9",
@@ -4041,7 +4041,7 @@
 		},
 		{
 			"name": "Edge of the Water",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Enchantment",
 			"collector_number": "65",
@@ -4051,9 +4051,9 @@
 		},
 		{
 			"name": "Avid Researcher",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "58",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/58_Avid Researcher.png"
@@ -4061,9 +4061,9 @@
 		},
 		{
 			"name": "Scuttling Gnat",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Creature — Insect ",
+			"type": "Creature — Insect",
 			"collector_number": "90",
 			"back": {
 				"name": "",
@@ -4078,9 +4078,9 @@
 		},
 		{
 			"name": "Departed Evangel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
-			"type": "Creature — Zombie Monk ",
+			"type": "Creature — Zombie Monk",
 			"collector_number": "115",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/115_Departed Evangel.png"
@@ -4088,7 +4088,7 @@
 		},
 		{
 			"name": "One Bad Night",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}",
 			"type": "Instant",
 			"collector_number": "136",
@@ -4098,7 +4098,7 @@
 		},
 		{
 			"name": "Unearth",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{B}",
 			"type": "Sorcery",
 			"collector_number": "152",
@@ -4108,9 +4108,9 @@
 		},
 		{
 			"name": "Whistling Blades",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{B}{B}",
-			"type": "Creature — Horror ",
+			"type": "Creature — Horror",
 			"collector_number": "156",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/156_Whistling Blades.png"
@@ -4118,9 +4118,9 @@
 		},
 		{
 			"name": "Crimson Hellmaw",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{R}",
-			"type": "Creature — Zombie Dragon ",
+			"type": "Creature — Zombie Dragon",
 			"collector_number": "169",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/169_Crimson Hellmaw.png"
@@ -4128,7 +4128,7 @@
 		},
 		{
 			"name": "Brazen Sacrilege",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}{R}",
 			"type": "Instant",
 			"collector_number": "163",
@@ -4138,9 +4138,9 @@
 		},
 		{
 			"name": "Ambitious Truthseeker",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}",
-			"type": "Creature — Nephilim Warrior ",
+			"type": "Creature — Nephilim Warrior",
 			"collector_number": "157",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/157_Ambitious Truthseeker.png"
@@ -4148,9 +4148,9 @@
 		},
 		{
 			"name": "Dawn Over Danaj",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}{G}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "221",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/221_Dawn Over Danaj.png"
@@ -4158,9 +4158,9 @@
 		},
 		{
 			"name": "Dreaded of Sahra",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{6}{G}{G}",
-			"type": "Creature — Demon Warrior ",
+			"type": "Creature — Demon Warrior",
 			"collector_number": "223",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/223_Dreaded of Sahra.png"
@@ -4168,9 +4168,9 @@
 		},
 		{
 			"name": "Settling of Danaj",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "245",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/245_Settling of Danaj.png"
@@ -4178,9 +4178,9 @@
 		},
 		{
 			"name": "Minister of Zealots",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Creature — Human Cleric ",
+			"type": "Creature — Human Cleric",
 			"collector_number": "188",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/188_Minister of Zealots.png"
@@ -4188,9 +4188,9 @@
 		},
 		{
 			"name": "Autumnal Watch",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Creature — Elf Soldier ",
+			"type": "Creature — Elf Soldier",
 			"collector_number": "160",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/160_Autumnal Watch.png"
@@ -4198,9 +4198,9 @@
 		},
 		{
 			"name": "Zare, Heart Transformed",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{R}{R}",
-			"type": "Legendary Creature — Human Shaman ",
+			"type": "Legendary Creature — Human Shaman",
 			"collector_number": "205",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/205_Zare, Heart Transformed.png"
@@ -4208,7 +4208,7 @@
 		},
 		{
 			"name": "Blood Cult Covenant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment",
 			"collector_number": "162",
@@ -4218,9 +4218,9 @@
 		},
 		{
 			"name": "Caller of Hunger",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Human Shaman ",
+			"type": "Creature — Human Shaman",
 			"collector_number": "216",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/216_Caller of Hunger.png"
@@ -4228,7 +4228,7 @@
 		},
 		{
 			"name": "Into Strange Territories",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}",
 			"type": "Enchantment",
 			"collector_number": "229",
@@ -4238,9 +4238,9 @@
 		},
 		{
 			"name": "Jade Vault Reclaimer",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Creature — Human Samurai ",
+			"type": "Creature — Human Samurai",
 			"collector_number": "230",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/230_Jade Vault Reclaimer.png"
@@ -4248,9 +4248,9 @@
 		},
 		{
 			"name": "Sacrificial Bull",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Ox ",
+			"type": "Creature — Ox",
 			"collector_number": "242",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/242_Sacrificial Bull.png"
@@ -4258,9 +4258,9 @@
 		},
 		{
 			"name": "Wildlife Sketches",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Enchantment — Gallery ",
+			"type": "Enchantment — Gallery",
 			"collector_number": "255",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/255_Wildlife Sketches.png"
@@ -4268,7 +4268,7 @@
 		},
 		{
 			"name": "World Made Anew",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
 			"type": "Sorcery",
 			"collector_number": "256",
@@ -4278,9 +4278,9 @@
 		},
 		{
 			"name": "Beyond All Horizons",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "213",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/213_Beyond All Horizons.png"
@@ -4288,9 +4288,9 @@
 		},
 		{
 			"name": "From Unbidden Realms",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "225",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/225_From Unbidden Realms.png"
@@ -4298,9 +4298,9 @@
 		},
 		{
 			"name": "Stand Unassailable",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "249",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/249_Stand Unassailable.png"
@@ -4308,9 +4308,9 @@
 		},
 		{
 			"name": "Tower Over The Sky",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{X}{G}{G}",
-			"type": "Sorcery — Revelation ",
+			"type": "Sorcery — Revelation",
 			"collector_number": "251",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/251_Tower Over The Sky.png"
@@ -4318,7 +4318,7 @@
 		},
 		{
 			"name": "Twisted Stampede",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{5}{G}{G}{G}",
 			"type": "Sorcery",
 			"collector_number": "252",
@@ -4328,7 +4328,7 @@
 		},
 		{
 			"name": "Build Monsters from Relics",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
 			"collector_number": "215",
@@ -4338,7 +4338,7 @@
 		},
 		{
 			"name": "Doom",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}",
 			"type": "Sorcery",
 			"collector_number": "117",
@@ -4348,9 +4348,9 @@
 		},
 		{
 			"name": "Kui Mu Lang, Warden Below",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}",
-			"type": "Legendary Creature — Wolf Monk ",
+			"type": "Legendary Creature — Wolf Monk",
 			"collector_number": "184",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/184_Kui Mu Lang, Warden Below.png"
@@ -4358,9 +4358,9 @@
 		},
 		{
 			"name": "Xijiang, the Fiend Judge",
-			"rarity": "uncommon",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
-			"type": "Legendary Creature — Crab Spirit ",
+			"type": "Legendary Creature — Crab Spirit",
 			"collector_number": "203",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/203_Xijiang, the Fiend Judge.png"
@@ -4368,7 +4368,7 @@
 		},
 		{
 			"name": "Hunter's Hideout",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Enchantment",
 			"collector_number": "228",
@@ -4378,9 +4378,9 @@
 		},
 		{
 			"name": "Extraction Mercenary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
-			"type": "Creature — Human Warrior ",
+			"type": "Creature — Human Warrior",
 			"collector_number": "175",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/175_Extraction Mercenary.png"
@@ -4388,9 +4388,9 @@
 		},
 		{
 			"name": "Horizon Augur",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{U}",
-			"type": "Creature — Human Wizard ",
+			"type": "Creature — Human Wizard",
 			"collector_number": "71",
 			"back": {
 				"name": "",
@@ -4405,9 +4405,9 @@
 		},
 		{
 			"name": "Tomb Steward",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}",
-			"type": "Creature — Mutant Rogue ",
+			"type": "Creature — Mutant Rogue",
 			"collector_number": "148",
 			"back": {
 				"name": "",
@@ -4422,9 +4422,9 @@
 		},
 		{
 			"name": "Emerald Warcaller",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}",
-			"type": "Creature — Human Warrior ",
+			"type": "Creature — Human Warrior",
 			"collector_number": "173",
 			"back": {
 				"name": "",
@@ -4439,9 +4439,9 @@
 		},
 		{
 			"name": "Sower of Wishes",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}",
-			"type": "Creature — Human Druid ",
+			"type": "Creature — Human Druid",
 			"collector_number": "247",
 			"back": {
 				"name": "",
@@ -4456,9 +4456,9 @@
 		},
 		{
 			"name": "Avatar of the Natural",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{G}{G}",
-			"type": "Creature — Avatar ",
+			"type": "Creature — Avatar",
 			"collector_number": "211",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/211_Avatar of the Natural.png"
@@ -4466,7 +4466,7 @@
 		},
 		{
 			"name": "Casualty of War",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Instant",
 			"collector_number": "167",
@@ -4476,9 +4476,9 @@
 		},
 		{
 			"name": "Calamari Dragon",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}{R}",
-			"type": "Creature — Squid Dragon ",
+			"type": "Creature — Squid Dragon",
 			"collector_number": "166",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/166_Calamari Dragon.png"
@@ -4486,9 +4486,9 @@
 		},
 		{
 			"name": "Hao'Tai, the Ancient One",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
-			"type": "Legendary Creature — Dragon ",
+			"type": "Legendary Creature — Dragon",
 			"collector_number": "180",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/180_Hao'Tai, the Ancient One.png"
@@ -4496,9 +4496,9 @@
 		},
 		{
 			"name": "Merkurio's Familiar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
-			"type": "Creature — Phoenix ",
+			"type": "Creature — Phoenix",
 			"collector_number": "187",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/187_Merkurio's Familiar.png"
@@ -4506,9 +4506,9 @@
 		},
 		{
 			"name": "Worldheart Avatar",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{R}",
-			"type": "Creature — Elemental Avatar ",
+			"type": "Creature — Elemental Avatar",
 			"collector_number": "202",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/202_Worldheart Avatar.png"
@@ -4516,9 +4516,9 @@
 		},
 		{
 			"name": "Zhu Long, Refulgent Wind",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{R}",
-			"type": "Legendary Creature — Elder Dragon ",
+			"type": "Legendary Creature — Elder Dragon",
 			"collector_number": "206",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/206_Zhu Long, Refulgent Wind.png"
@@ -4526,9 +4526,9 @@
 		},
 		{
 			"name": "Purphoros, the Fervid Flame",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{R}",
-			"type": "Legendary Enchantment Creature — God ",
+			"type": "Legendary Enchantment Creature — God",
 			"collector_number": "190",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/190_Purphoros, the Fervid Flame.png"
@@ -4536,9 +4536,9 @@
 		},
 		{
 			"name": "Roggar the Furious",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{R}",
-			"type": "Legendary Creature — Human Wizard ",
+			"type": "Legendary Creature — Human Wizard",
 			"collector_number": "192",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/192_Roggar the Furious.png"
@@ -4546,7 +4546,7 @@
 		},
 		{
 			"name": "Scorch",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
 			"collector_number": "194",
@@ -4556,9 +4556,9 @@
 		},
 		{
 			"name": "Nylea, the Wild Chase",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}",
-			"type": "Legendary Enchantment Creature — God ",
+			"type": "Legendary Enchantment Creature — God",
 			"collector_number": "237",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/237_Nylea, the Wild Chase.png"
@@ -4566,9 +4566,9 @@
 		},
 		{
 			"name": "Ancient of the Glade",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}{G}",
-			"type": "Creature — Elemental ",
+			"type": "Creature — Elemental",
 			"collector_number": "208",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/208_Ancient of the Glade.png"
@@ -4576,9 +4576,9 @@
 		},
 		{
 			"name": "Avatar of Plume de Val",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}",
-			"type": "Creature — Avatar ",
+			"type": "Creature — Avatar",
 			"collector_number": "210",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/210_Avatar of Plume de Val.png"
@@ -4586,9 +4586,9 @@
 		},
 		{
 			"name": "Untethered Disciple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{G}{G}",
-			"type": "Creature — Insect Monk ",
+			"type": "Creature — Insect Monk",
 			"collector_number": "253",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/253_Untethered Disciple.png"
@@ -4596,9 +4596,9 @@
 		},
 		{
 			"name": "Babyscale Bruiser",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Creature — Lizard Scout ",
+			"type": "Creature — Lizard Scout",
 			"collector_number": "212",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/212_Babyscale Bruiser.png"
@@ -4606,9 +4606,9 @@
 		},
 		{
 			"name": "Leyran Alpha",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{4}{G}{G}",
-			"type": "Creature — Wolf ",
+			"type": "Creature — Wolf",
 			"collector_number": "233",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/233_Leyran Alpha.png"
@@ -4616,9 +4616,9 @@
 		},
 		{
 			"name": "Avaz Citadel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "451",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/451_Avaz Citadel.png"
@@ -4626,9 +4626,9 @@
 		},
 		{
 			"name": "Avaz Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "452",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/452_Avaz Fortress.png"
@@ -4636,9 +4636,9 @@
 		},
 		{
 			"name": "Avaz Sanctuary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "453",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/453_Avaz Sanctuary.png"
@@ -4646,9 +4646,9 @@
 		},
 		{
 			"name": "Avaz Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "454",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/454_Avaz Temple.png"
@@ -4656,9 +4656,9 @@
 		},
 		{
 			"name": "Burgeoning Satrapy",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "455",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/455_Burgeoning Satrapy.png"
@@ -4666,9 +4666,9 @@
 		},
 		{
 			"name": "Danaj Citadel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "456",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/456_Danaj Citadel.png"
@@ -4676,9 +4676,9 @@
 		},
 		{
 			"name": "Danaj Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "457",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/457_Danaj Fortress.png"
@@ -4686,9 +4686,9 @@
 		},
 		{
 			"name": "Danaj Sanctuary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "458",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/458_Danaj Sanctuary.png"
@@ -4696,9 +4696,9 @@
 		},
 		{
 			"name": "Danaj Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "459",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/459_Danaj Temple.png"
@@ -4706,9 +4706,9 @@
 		},
 		{
 			"name": "Kaneh Citadel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "460",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/460_Kaneh Citadel.png"
@@ -4716,9 +4716,9 @@
 		},
 		{
 			"name": "Kaneh Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "461",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/461_Kaneh Fortress.png"
@@ -4726,9 +4726,9 @@
 		},
 		{
 			"name": "Kaneh Sanctuary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "462",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/462_Kaneh Sanctuary.png"
@@ -4736,9 +4736,9 @@
 		},
 		{
 			"name": "Kaneh Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "463",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/463_Kaneh Temple.png"
@@ -4746,9 +4746,9 @@
 		},
 		{
 			"name": "Marketplace Crossroads",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "464",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/464_Marketplace Crossroads.png"
@@ -4756,9 +4756,9 @@
 		},
 		{
 			"name": "Mercantile Satrapy",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "465",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/465_Mercantile Satrapy.png"
@@ -4766,9 +4766,9 @@
 		},
 		{
 			"name": "Neutral Citystate",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "466",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/466_Neutral Citystate.png"
@@ -4776,9 +4776,9 @@
 		},
 		{
 			"name": "Nizev Citadel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "467",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/467_Nizev Citadel.png"
@@ -4786,9 +4786,9 @@
 		},
 		{
 			"name": "Nizev Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "468",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/468_Nizev Fortress.png"
@@ -4796,9 +4796,9 @@
 		},
 		{
 			"name": "Nizev Sanctuary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "469",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/469_Nizev Sanctuary.png"
@@ -4806,9 +4806,9 @@
 		},
 		{
 			"name": "Nizev Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "470",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/470_Nizev Temple.png"
@@ -4816,7 +4816,7 @@
 		},
 		{
 			"name": "Shifting City",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "471",
@@ -4826,9 +4826,9 @@
 		},
 		{
 			"name": "Soli Citadel",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "472",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/472_Soli Citadel.png"
@@ -4836,9 +4836,9 @@
 		},
 		{
 			"name": "Soli Fortress",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "473",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/473_Soli Fortress.png"
@@ -4846,9 +4846,9 @@
 		},
 		{
 			"name": "Soli Sanctuary",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "474",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/474_Soli Sanctuary.png"
@@ -4856,9 +4856,9 @@
 		},
 		{
 			"name": "Soli Temple",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "",
-			"type": "Land — Satrapy ",
+			"type": "Land — Satrapy",
 			"collector_number": "475",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/475_Soli Temple.png"
@@ -4866,9 +4866,9 @@
 		},
 		{
 			"name": "Soli Rising",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{G}",
-			"type": "Battle — Encounter   ",
+			"type": "Battle — Encounter",
 			"collector_number": "246",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/246_Soli Rising.png"
@@ -4876,9 +4876,9 @@
 		},
 		{
 			"name": "Mahnaz of Moonlit Blades",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}{R}",
-			"type": "Legendary Creature — Human Warrior ",
+			"type": "Legendary Creature — Human Warrior",
 			"collector_number": "185",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/185_Mahnaz of Moonlit Blades.png"
@@ -4886,9 +4886,9 @@
 		},
 		{
 			"name": "Helena, the Awakener",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{W}{W}",
-			"type": "Legendary Planeswalker — Helena ",
+			"type": "Legendary Planeswalker — Helena",
 			"collector_number": "27",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/27_Helena, the Awakener.png"
@@ -4896,9 +4896,9 @@
 		},
 		{
 			"name": "Lisa, the Daughter",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{W}",
-			"type": "Legendary Creature — Human ",
+			"type": "Legendary Creature — Human",
 			"collector_number": "35",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/35_Lisa, the Daughter.png"
@@ -4906,7 +4906,7 @@
 		},
 		{
 			"name": "Mutual Destruction",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Enchantment",
 			"collector_number": "133",
@@ -4916,7 +4916,7 @@
 		},
 		{
 			"name": "Out-of-Body Experience",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{W}",
 			"type": "Instant",
 			"collector_number": "41",
@@ -4926,7 +4926,7 @@
 		},
 		{
 			"name": "Forbiddance",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{U}{U}",
 			"type": "Instant",
 			"collector_number": "67",
@@ -4936,7 +4936,7 @@
 		},
 		{
 			"name": "Blazing Exultation",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
 			"collector_number": "161",
@@ -4946,7 +4946,7 @@
 		},
 		{
 			"name": "Fatal Decision",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Sorcery",
 			"collector_number": "121",
@@ -4956,9 +4956,9 @@
 		},
 		{
 			"name": "Amorphous Tyrant",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{3}{G}{G}",
-			"type": "Creature — Horror ",
+			"type": "Creature — Horror",
 			"collector_number": "207",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/VOA-files/img/207_Amorphous Tyrant.png"
@@ -4966,7 +4966,7 @@
 		},
 		{
 			"name": "Search for a New Land",
-			"rarity": "rare",
+			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Enchantment",
 			"collector_number": "91",
@@ -4975,480 +4975,7 @@
 			}
 		}
 	]
-[Cube Slot(15)]
-	1 Shiftscape Canyon
-	1 Shiftscape Cascade
-	1 Shiftscape Crag
-	1 Shiftscape Grove
-	1 Shiftscape Morass
-	1 Angelic Barracks
-	1 Citadel Gates
-	1 Coveted Tower
-	1 Den of Vice
-	1 Destroyed Isle
-	1 Pristine Chapel
-	1 Reborn Altar
-	1 Sturdy Outpost
-	1 Sunflower Fields
-	1 Tree of Timelines
-	1 Formless Eidolon
-	1 Intrepid
-	1 Mutalithic Golem
-	1 Morphic Verge
-	1 Zareen's Pariah
-	1 Elemental Essence
-	1 Gilded Guardian
-	1 Greater Masticore
-	1 Haunted Heirloom
-	1 Heartless Army
-	1 Sword of Rags and Riches
-	1 Xedrios, Progenitor Wyrm
-	1 Bustling Marketplace
-	1 Cave of Pleonexia
-	1 Chamber of Splendor
-	1 Nebula of Empty Gold
-	1 New Divide
-	1 Wondrous Bazaar
-	1 Concordant Palace
-	1 Eidolic Palace
-	1 Eminent Palace
-	1 Forbidden Palace
-	1 Forsaken Palace
-	1 Montane Palace
-	1 Ominous Palace
-	1 Opalescent Palace
-	1 Radiant Palace
-	1 Serene Palace
-	1 Autumnal Boscage
-	1 Molten Mire
-	1 Splendid Scenery
-	1 Waterfront Market
-	1 Whispering Canal
-	1 Basin Fortress
-	1 Boneyard Pass
-	1 Frostpoint Caldera
-	1 Spinerock Canyon
-	1 Thawing Valley
-	1 Chromatic Lantern
-	1 Sword of Silver and Gold
-	1 Imperial Port
-	1 Adrift into Endless Stories
-	1 Aminatou, Justicar
-	1 Angel of Infinite Faces
-	1 Call of the Huma
-	1 Champion of Foibles
-	1 Champion of Ideals
-	1 Chosen of Aminatou
-	1 Guardian of the Devout
-	1 Maaru, Tomb Guardian
-	1 Nakia, Infinity Seer
-	1 Unruly Magus
-	1 Ya'Ling, the Rune-Drake
-	1 Orlesia, First of the Sen
-	1 Dayang's Displeasure
-	1 Arcanist's Reaver
-	1 Nefarox, Strifelord
-	1 Tumultipede
-	1 Antali Archdruid
-	1 Soulwrought Songster
-	1 Inciter of Spirits Scorned
-	1 Breyga, Frontier Expert
-	1 Satyr Celebrant
-	1 Salim and Certo
-	1 Calenfyr
-	1 Streets of Mustasheen
-	1 Rain Zai, Spiritscale
-	1 Mortal Benediction
-	1 A Recipe for Disaster
-	1 Eryth, Mire Dredger
-	1 Dali, the Eyes of Danaj
-	1 Ineptitude
-	1 Mia, Into the Unknown
-	1 Main Role Maiden
-	1 Over the Moon
-	1 Host of the Celebration
-	1 The Ardent Prodigy
-	1 A Bond that Spans Planes
-	1 Updraft Dancer
-	1 Brandy Axel, Combat's Baby
-	1 Emperor Dan Te Mogui
-	1 Power Plant
-	1 Contemplate the Cosmos
-	1 Fight for Succession
-	1 Salome
-	1 Esmerie, Skysworn General
-	1 Nozar, Dunesea Merchant
-	1 Ajani Resolute
-	1 Bitter Duckling
-	1 Omegalomania
-	1 Atieh, Seer of Distant Futures
-	1 Fahrib, the Ever-Scheming
-	1 Andazir, First to Aspire
-	1 Sahra, Hadak's Last Warrior
-	1 Abwad Kahroba, Failed Son
-	1 Mahara, General of All
-	1 Rahstahde, Brand of Truth
-	1 Tamaak the Arid Swarm
-	1 Cyrukan of Heart and Iron
-	1 Martoob of Flowing Life
-	1 Veeni, High Truthseeker
-	1 Ghulish Unearthing
-	1 Sahra, the Consuming
-	1 Kahroba, Forefather of All
-	1 Mahara, the Universal
-	1 Rahstahde, Word of Truth
-	1 Martoob, Blessing of Water
-	1 Ruinous Naga
-	1 Archive Guardian
-	1 Tyrant of Tributes
-	1 Tenvilu, Earthen Warden
-	1 Quinn, the Performer
-	1 Titanic Fossil
-	1 Recall Forgotten Eons
-	1 Dai Gui, Pillar of Sea and Sky
-	1 Hannah, Aethertechnician
-	1 One of Purpose
-	1 Desraen, Serpent's Will
-	1 Death Pits Hawker
-	1 Azun, Sheriff of Daisite
-	1 Ishim's Meddling
-	1 Bvala, Queen of the Swarm
-	1 Cd-hr, Raid Leader
-	1 Atieh's Destiny
-	1 Delve for Treasures
-	1 Djinn of the Waning Candle
-	1 Boon of the Pacts
-	1 Ameret, Pride of Cyrukan
-	1 Chi Lee of the Underworld
-	1 Will of a Fickle Lord
-	1 Neural Contagion
-	1 Glinthide Hero
-	1 The Lost and Seeking
-	1 Ye Feng, Lotus Apothecary
-	1 Oracle's Disciple
-	1 All-Enduring Mafua
-	1 Opportunistic Raiders
-	1 Lumbering Ox
-	1 Unlikeliest Heroes
-	1 Siaveed, Commander of Armies
-	1 The Grand Simurgh
-	1 Zareen Kahroba, Shah
-	1 Guardians of Kallian's Tomb
-	1 Tempting Shahmaran
-	1 Sahra's Harbinger
-	1 Swooping Manticore
-	1 Muktann Protectors
-	1 Twice Blessed
-	1 Hidden Garden Entrance
-	1 Feather of the Simurgh
-	1 Entelan Deep Storage
-	1 Celestial Concordance
-	1 Change of Station
-	1 Unwrite
-	1 Once More with Heart
-	1 Journey's End
-	1 Beyond the Veil
-	1 Ayala's Blessing
-	1 End of Days
-	1 Mari, Dawn Resurgent
-	1 Ostracizer Orb
-	1 Polytheism
-	1 Calfu, Greatest Toqui
-	1 Heart of Carü Mapu
-	1 Castigated Sister
-	1 Etlan High Priest
-	1 Herald of the White Orchid
-	1 Waxing Angel
-	1 Satrapy General
-	1 Conchhorn Shinygrabber
-	1 Disciple of Faradia
-	1 Major Benjamin Stout
-	1 Dawn Over Soli
-	1 Seraph of Sunset
-	1 Savior-Tactician
-	1 Seraph of the Stage
-	1 Promised Exaltation
-	1 Zareen, the Second Shah
-	1 Hollow Simulacrum
-	1 High Priest of Kahroba
-	1 Atieh's Elite
-	1 Aberrant Apostle
-	1 Blessing from Wings on High
-	1 Underpass Sentinel
-	1 Queen Hannaru
-	1 Luna, Loyal Friend
-	1 Embodied Soul
-	1 Parish Paragon
-	1 Queen Andarli, the Fierce
-	1 Bearer of the Lantern
-	1 Soli Arbalist
-	1 Crisis in Soli
-	1 Avaz Rising
-	1 Runeclad Seeker
-	1 Deliverance Branch
-	1 Abjuration Savant
-	1 Justiciar Overseer
-	1 Knight of Valimir
-	1 Lijing, the True Divinity
-	1 Dawn Over Nizev
-	1 Golden Age
-	1 Jahan, the Third Shah
-	1 Marilye, the Thieving Blade
-	1 Martoob Lifeshaper
-	1 One Person's Trash
-	1 Opulent Ankulim
-	1 Satrapy Merchant
-	1 Settling of Soli
-	1 Streetwise Spellseeker
-	1 Tyrant of the Depths
-	1 Wildershrine Pilgrimage
-	1 Wayfarer's Shrine
-	1 Channeling Stone
-	1 Desert Temple
-	1 Heart of Zhedina
-	1 Lotus Barrens
-	1 Royal Domain
-	1 The High Prairies
-	1 Zhedina Exchange
-	1 Azamir, Wayward Titan
-	1 Coalition Relic
-	1 Mettalia, Light from Above
-	1 Runic Pillars
-	1 Makshi, Patron of Blades
-	1 Unravel Shattered Worlds
-	1 Weeping Lotus
-	1 Gilded Lotus
-	1 Gate of Realms
-	1 Sealed Riftway
-	1 Renewal Grove
-	1 Fabled Passage
-	1 Mana Rose
-	1 Gilded Spyglass
-	1 Gilded Gearhulk
-	1 Titan Snare
-	1 Academic's Claymore
-	1 Cortex Coil
-	1 Horn of Seasons
-	1 Setessan Armaments
-	1 Merchant's Outpost
-	1 Restored Automaton
-	1 Rippling Curtain
-	1 Unicorn of the Vale
-	1 Seeker of Mysteries
-	1 Wanderer of Many
-	1 Swarm of the Dispossessed
-	1 Juyu Offering Pool
-	1 Psionic Rebuke
-	1 Cosmic Sinkhole
-	1 Cursory Glance
-	1 Portal Fracture
-	1 Redo
-	1 Monkeyshines
-	1 Watch from Above
-	1 Wheat from Chaff
-	1 Flood of Information
-	1 Duncaster Nightwatcher
-	1 Hasan of Clashing Truths
-	1 Steward of Second Sphere
-	1 Shatter Mortal Conveyances
-	1 Reveal Eternities
-	1 Reconstructed Adept
-	1 Prodigious Panya
-	1 Sphinx of Ill Omens
-	1 Fractured Prodigy
-	1 Spectrum Archmage
-	1 Cephalovorous Flukes
-	1 Mirrorsoul Mage
-	1 Qing Long, Capricious Wind
-	1 Acolyte of Water
-	1 Master Negotiator
-	1 Consult on Ages Lost
-	1 Wade Through
-	1 Terraformer's Globe
-	1 Lurzog, Kytherax's Disciple
-	1 Assault of the Conscripted
-	1 Astral Assassination
-	1 Crisis in Kaneh
-	1 Danaj Rising
-	1 Dawn Over Kaneh
-	1 Doomed Explorer
-	1 Dutybound Ghul
-	1 Greedstoker Demon
-	1 Merchant of Flesh
-	1 A Most Important Prince
-	1 Pay Up
-	1 Piruz, the Fourth Shah
-	1 Profane Emissary
-	1 Reckoner of Kaneh
-	1 Rhythm of Kaneh
-	1 Satrapy Overseer
-	1 Settling of Nizev
-	1 Veindrinker's Cabalist
-	1 Ashfeaster Ghouls
-	1 Dark Rite Cultist
-	1 Impden Mother
-	1 Invoking the Name
-	1 Kai'Long, the Call of the Dark
-	1 Lizhao, Last Breath of the Yenzu
-	1 Mind's Contagion
-	1 Nether Fiend
-	1 Niu Mo Wang, Ashen Absolution
-	1 Rapacious Demon
-	1 Traverse the Endless Well
-	1 Undying Lich
-	1 Warden of the Dead
-	1 Archfiend of Rage
-	1 Austere Instructor
-	1 Bustling Bazaar
-	1 Byte Blitz
-	1 Cyrukan Battleaxe
-	1 Dawn Over Avaz
-	1 Efreetspeaker
-	1 Firebolt
-	1 Fiery Efreet
-	1 Enraptured Countess
-	1 Flensing Tormentor
-	1 Furious Blow
-	1 Hidden Cache
-	1 Ire of Ancient Tomes
-	1 Jal's Spawn
-	1 Master of Imports
-	1 Paygan Archer
-	1 Ragavan, Most Wanted
-	1 Satrapy Protector
-	1 Settling of Avaz
-	1 Shae, Master Evoker
-	1 Shapur, the Fifth Shah
-	1 Strongarm
-	1 Take All You Can Carry
-	1 Truthseeker's Blade
-	1 Xiyue Dragondancer
-	1 Border Seeker
-	1 Colossus of Alkabah
-	1 Crewmaster Gillo
-	1 Crisis in Avaz
-	1 Danaj Sightseer
-	1 Distant Worlds
-	1 Fardancer Liege
-	1 Golna, the First Shah
-	1 Hierarch Ranger
-	1 Jobiah, Devoted Farmer
-	1 Lasting Legacy
-	1 Long-Term Method Actor
-	1 Mana Ascetic
-	1 Martoob Beastkeeper
-	1 Ophorion Refugee
-	1 Osk, the Maker's Pet
-	1 Rethia Cultivator
-	1 Rhythm of Danaj
-	1 Satrapy Courier
-	1 Seeker of Untouched Beauty
-	1 Spawn of Andazir
-	1 Thriving Budling
-	1 Voracious Spawn
-	1 Voidflare
-	1 Champion of Scales
-	1 Arbor Protector
-	1 Undermarket Guildmaster
-	1 Descend into Insanity
-	1 Infernal Portal
-	1 Surge of Darkness
-	1 Jejun, Dark Hunter
-	1 Lizhao, Lord of the Yaogu
-	1 Dreadbearer
-	1 Strike from the Shadows
-	1 Sudden Drought
-	1 The Afterlife Takes Its Due
-	1 Vibrant Rapture
-	1 Akrianos' Command
-	1 Edge of the Water
-	1 Avid Researcher
-	1 Scuttling Gnat
-	1 Departed Evangel
-	1 One Bad Night
-	1 Unearth
-	1 Whistling Blades
-	1 Crimson Hellmaw
-	1 Brazen Sacrilege
-	1 Ambitious Truthseeker
-	1 Dawn Over Danaj
-	1 Dreaded of Sahra
-	1 Settling of Danaj
-	1 Minister of Zealots
-	1 Autumnal Watch
-	1 Zare, Heart Transformed
-	1 Blood Cult Covenant
-	1 Caller of Hunger
-	1 Into Strange Territories
-	1 Jade Vault Reclaimer
-	1 Sacrificial Bull
-	1 Wildlife Sketches
-	1 World Made Anew
-	1 Beyond All Horizons
-	1 From Unbidden Realms
-	1 Stand Unassailable
-	1 Tower Over The Sky
-	1 Twisted Stampede
-	1 Build Monsters from Relics
-	1 Doom
-	1 Kui Mu Lang, Warden Below
-	1 Xijiang, the Fiend Judge
-	1 Hunter's Hideout
-	1 Extraction Mercenary
-	1 Horizon Augur
-	1 Tomb Steward
-	1 Emerald Warcaller
-	1 Sower of Wishes
-	1 Avatar of the Natural
-	1 Casualty of War
-	1 Calamari Dragon
-	1 Hao'Tai, the Ancient One
-	1 Merkurio's Familiar
-	1 Worldheart Avatar
-	1 Zhu Long, Refulgent Wind
-	1 Purphoros, the Fervid Flame
-	1 Roggar the Furious
-	1 Scorch
-	1 Nylea, the Wild Chase
-	1 Ancient of the Glade
-	1 Avatar of Plume de Val
-	1 Untethered Disciple
-	1 Babyscale Bruiser
-	1 Leyran Alpha
-	1 Soli Rising
-	1 Mahnaz of Moonlit Blades
-	1 Helena, the Awakener
-	1 Lisa, the Daughter
-	1 Mutual Destruction
-	1 Out-of-Body Experience
-	1 Forbiddance
-	1 Blazing Exultation
-	1 Fatal Decision
-	1 Amorphous Tyrant
-	1 Search for a New Land
-    [Satrapy Slot(1)]
-	1 Avaz Citadel
-	2 Avaz Fortress
-	2 Avaz Sanctuary
-	2 Avaz Temple
-	1 Burgeoning Satrapy
-	1 Danaj Citadel
-	2 Danaj Fortress
-	2 Danaj Sanctuary
-	2 Danaj Temple
-	1 Kaneh Citadel
-	2 Kaneh Fortress
-	2 Kaneh Sanctuary
-	2 Kaneh Temple
-	1 Marketplace Crossroads
-	1 Mercantile Satrapy
-	1 Neutral Citystate
-	1 Nizev Citadel
-	2 Nizev Fortress
-	2 Nizev Sanctuary
-	2 Nizev Temple
-	1 Shifting City
-	1 Soli Citadel
-	2 Soli Fortress
-	2 Soli Sanctuary
-	2 Soli Temple
+
+[rare(1)]
+[uncommon(3)]
+[common(10)]

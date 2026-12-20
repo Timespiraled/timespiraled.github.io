@@ -1,0 +1,127 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Bitter Corvus",
+			"rarity": "special",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Zombie Bird",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/7_Bitter Corvus.png"
+			}
+		},
+		{
+			"name": "Justiciar Overseer",
+			"rarity": "special",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Angel Soldier",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/1_Justiciar Overseer.png"
+			}
+		},
+		{
+			"name": "Arbor Protector",
+			"rarity": "special",
+			"mana_cost": "{7}{G}{G}",
+			"type": "Creature — Treefolk Shaman",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/12_Arbor Protector.png"
+			}
+		},
+		{
+			"name": "Pious Flutist",
+			"rarity": "special",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Bard",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/2_Pious Flutist.png"
+			}
+		},
+		{
+			"name": "Reflected Moment",
+			"rarity": "special",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/6_Reflected Moment.png"
+			}
+		},
+		{
+			"name": "Polis's Demise",
+			"rarity": "special",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/10_Polis's Demise.png"
+			}
+		},
+		{
+			"name": "Reckless Defiance",
+			"rarity": "special",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/11_Reckless Defiance.png"
+			}
+		},
+		{
+			"name": "Promised Exaltation",
+			"rarity": "special",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Angel Spirit",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/3_Promised Exaltation.png"
+			}
+		},
+		{
+			"name": "Realm Crossers",
+			"rarity": "special",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Human Scout",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/5_Realm Crossers.png"
+			}
+		},
+		{
+			"name": "Neon Claw Knight",
+			"rarity": "special",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact Creature — Droid Knight",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/9_Neon Claw Knight.png"
+			}
+		},
+		{
+			"name": "Mutual Destruction",
+			"rarity": "special",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Enchantment",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/8_Mutual Destruction.png"
+			}
+		},
+		{
+			"name": "Seraph of the Stage",
+			"rarity": "special",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Angel Construct",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CHAMP-files/img/4_Seraph of the Stage.png"
+			}
+		}
+	]
+
+[rare(1)]
+[uncommon(3)]
+[common(10)]
