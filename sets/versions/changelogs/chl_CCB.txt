@@ -1,4 +1,71 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+Koios, Reckoner added.
+Mare Admirers added.
+Xifang Hu, Light Within added.
+Hsu Fu, Architect of Sunrise added.
+Iterate added.
+Gear added.
+Sting added.
+Breathtaking Vista added.
+Fragrant Basin added.
+Gentle Clearing added.
+Impressive Peak added.
+Inspiring Cairn added.
+Picturesque Field added.
+Placid Icescape added.
+Promising Overlook added.
+Refreshing Spring added.
+Resplendent Moor added.
+Kindness added.
+Retrograde Mage added.
+Scorch added.
+Hexstone added.
+Agent of the Golden Maw added.
+Fireheart Channeler added.
+Molting Abomination added.
+
+
+Scroll Scouting
+rules_text: Draw two cards, then discard a card.
+Skill tree — {5}{U}{U}, Exile Scroll Scouting from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among permanents you control and/or cards you own exiled this turn. => Draw two cards, then discard a card.
+Skill tree — {5}{U}{U}, Exile this card from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among permanents you control and/or cards you own exiled this turn.
+
+Sworn Cohort
+rules_text: First strike
+When Sworn Cohort dies, you may search your library for a legendary card, reveal it, put it into your hand, then shuffle. => First strike
+When this creature dies, you may search your library for a legendary card, reveal it, put it into your hand, then shuffle.
+
+Goremound
+rules_text: When Goremound enters, target creature you don't control gets -3/-3 until end of turn. All other creatures you don't control with the same name as that creature get -1/-1 until end of turn.
+Evoke {1}{B} [i](You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)[/i] => When this creature enters, target creature you don't control gets -3/-3 until end of turn. All other creatures you don't control with the same name as that creature get -1/-1 until end of turn.
+Evoke {1}{B} [i](You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)[/i]
+
+Lay Bare Ambitions
+rules_text: When Lay Bare Ambitions enters the battlefield, if you cast it, target opponent reveals their hand. Choose a nonland card from it. That player discards that card.
+If a spell or ability an opponent controls would cause them to draw one or more cards, sacrifice Lay Bare Ambitions and they skip those draws. => When this enchantment enters, if you cast it, target opponent reveals their hand. Choose a nonland card from it. That player discards that card.
+If a spell or ability an opponent controls would cause them to draw one or more cards, sacrifice this enchantment and they skip those draws.
+
+Oozing Yaoguai
+rules_text: When Oozing Yaoguai enters the battlefield or a creature scavenges it, up to one target creature gets -3/-3 until end of turn and you gain 3 life.
+Scavenge {3}{B}{G} [i]({3}{B}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i] => When this creature enters or a creature scavenges it, up to one target creature gets -3/-3 until end of turn and you gain 3 life.
+Scavenge {3}{B}{G} [i]({3}{B}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+
+Rollickin' Randy Dandy
+rules_text: Rollickin' Randy Dandy has haste as long as you're steeled.
+At the beginning of combat on your turn, create a Treasure token if an opponent controls more lands than you. Put a +1/+1 counter on Rollickin' Randy Dandy if an opponent controls more creatures than you. => Rollickin' Randy Dandy has haste as long as you're steeled. [i](You're steeled if a token you control entered this turn or you control at least three.)[/i]
+At the beginning of combat on your turn, create a Treasure token if an opponent controls more lands than you. Put a +1/+1 counter on Rollickin' Randy Dandy if an opponent controls more creatures than you.
+
+Masked Fearcaller
+rules_text: At the beginning of combat on your turn, put a +1/+1 counter on a Nightmare you control. If you control no Nightmares, create a Banehound token. [i](It's a B 1/1 Nightmare Dog with lifelink and haste.)[/i] => At the beginning of combat on your turn, put a +1/+1 counter on a Nightmare you control. If you control no Nightmares, create a Banehound token. [i](It's a {B} 1/1 Nightmare Dog with lifelink and haste.)[/i]
+
+Too Many Mouths to Feed
+rules_text: Repeat the following process X times. Each opponent sacrifices a creature or planeswalker with the greatest mana value among creatures and planeswalkers they control. [i](If X is 0, this will have no effect.)[/i] => X can't be 0.
+Repeat the following process X times. Each opponent sacrifices a creature or planeswalker with the greatest mana value among creatures and planeswalkers they control.
+
+
+VERSION 3 CHANGELOG
 ====================
 
 Arcane Encore added.
