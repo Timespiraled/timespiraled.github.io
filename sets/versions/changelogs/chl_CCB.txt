@@ -1,4 +1,23 @@
-﻿VERSION 7 CHANGELOG
+﻿VERSION 8 CHANGELOG
+====================
+
+Eumorphosiac added.
+Final Blow added.
+Reflect added.
+Gravehaunt Orestai added.
+Mind-Morass Reaper added.
+Lightmonger's Chariot added.
+Acolyte of Evolution added.
+Olantine Demagogue added.
+Evolution's Sway added.
+Tormenting Questions added.
+Hollow Sentinel added.
+Unstable Threshold added.
+Maw of the Vortex added.
+
+
+
+VERSION 7 CHANGELOG
 ====================
 
 Renewable Explorer added.
