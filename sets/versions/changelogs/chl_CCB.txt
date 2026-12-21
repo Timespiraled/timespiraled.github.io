@@ -1,4 +1,27 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+Principality of Dawn added.
+Angel of Security added.
+Pious Flutist added.
+Territorial Redmaw added.
+Flesh Mound added.
+Solus' Intervention added.
+
+
+Seriin Outpost
+rules_text: Seriin Outpost enters tapped.
+When Seriin Outpost enters, choose two colors. If you weren't the starting player, you may instead choose one color and untap Seriin Outpost.
+{T}: Add one mana of any of the chosen colors. => This land enters tapped.
+When this land enters, choose two colors. If you weren't the starting player, you may instead choose one color and untap this land.
+{T}: Add one mana of any of the chosen colors.
+
+Xarr of the Eternal Cycle
+
+Koios, Reckoner
+
+
+VERSION 4 CHANGELOG
 ====================
 
 Koios, Reckoner added.
