@@ -1,4 +1,65 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+Renewable Explorer added.
+Morien the Avaricious added.
+Weeping Veil added.
+Iris, Starling Captain added.
+Varus, Calamity Architect added.
+Ugin, Ghostflame Scholar added.
+Praerie Beau added.
+Angel of Tranquility added.
+Shigane Manor Burns added.
+Mari, Dawn Resurgent added.
+Flame-Wish Efreet added.
+Nissa, Steward of Zendikar added.
+Cold Case added.
+Beauty added.
+Veles' Blessing added.
+Nictis' Command added.
+Draxoth, Lumbering End added.
+Suncaster Mage added.
+Hydra's Cave added.
+Deathweaver added.
+Heart of Nedrule added.
+Worldsoul's Grandeur added.
+Tarre, Hands That Feed added.
+Beast of the Coiling Abyss added.
+Terraformer Archengine added.
+The Last Bloom added.
+Darkwing Phoenix added.
+
+Angel of Security removed.
+
+Poet and a Pet
+flavor_text: [i]The silver moon on high, I watch her sit
+And wonder if an
+other life she had.
+Majestic, like a 
+lion in her den.
+Tonight I know her
+as my Biscuit fair.[/i] => [i]The silver moon on high. I watch her sit
+and wonder if another life she had.
+Majestic, like a 
+lion in her den.
+Tonight I know her
+as my Biscuit fair.[/i]
+
+Wayward Whelplings
+rules_text: Menace
+Whenever this creature attacks, exile up to one card from your graveyard with a fetch counter. Until end of turn, you may play a card you own in exile with a fetch counter on it. => Menace
+Whenever this creature attacks, exile a card at random from your graveyard with a fetch counter on it. Until end of turn, you may play a card you own in exile with a fetch counter on it.
+
+Meister Bryne
+rules_text: Whenever you cast a noncreature spell, you may have target opponent create a tapped 1/1 blue Fish creature token. If you do, draw a card. => Whenever you cast a noncreature spell, you may draw a card. If you do, an opponent creates a tapped 1/1 blue Fish creature token.
+
+Facsimile of Faith
+rules_text: Flying
+Noncreature spells your opponents cast cost an additional 2 life. => Flying
+Noncreature spells your opponents cast cost an additional 2 life to cast.
+
+
+VERSION 6 CHANGELOG
 ====================
 
 
