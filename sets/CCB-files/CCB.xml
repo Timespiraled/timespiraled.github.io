@@ -323,7 +323,7 @@ Whenever a creature you control attacks, you may exile a number of cards from yo
 		<card>
 			<name>The Puzzlebox CCB</name>
 			<text>{T}, Discard a card: Draw a card.</text>
-			<set rarity="common" picurl="https://timespiraled.github.io/sets/CCB-files/img/17.png" num="4">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/17.png" num="4">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -584,7 +584,7 @@ The second spell you cast each turn has conspire. (You may tap two untapped crea
 		<card>
 			<name>Faerie CCB</name>
 			<text>Flying</text>
-			<set rarity="common" picurl="https://timespiraled.github.io/sets/CCB-files/img/32.png" num="1">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/32.png" num="1">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1716,7 +1716,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Gear CCB</name>
 			<text>{T}, Sacrifice this token: Untap target nonland permanent. Activate only a sorcery.</text>
-			<set rarity="common" picurl="https://timespiraled.github.io/sets/CCB-files/img/93.png" num="3">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/93.png" num="3">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1934,7 +1934,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Kindness CCB</name>
 			<text>You may scry 1 at the beginning of your next upkeep.</text>
-			<set rarity="common" picurl="https://timespiraled.github.io/sets/CCB-files/img/105.png" num="2">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/105.png" num="2">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

@@ -1,4 +1,240 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+
+
+Ultimate Truth
+
+Prosperous Panya
+
+Protean Evangelist
+
+Splitting Bloom
+
+Hermaeus Mora
+
+Audacious Crew
+
+Scourge on Black Sails
+
+Kingdom Outskirts
+
+Scroll Scouting
+
+Haruspex of High Waters
+
+Grasp of the Damned
+
+Amphibian Acolyte
+
+Lunar Luster
+
+Genotype Splicer
+
+Venture Capitalist
+
+Aspiring Anarchist
+
+Fabricated Anomaly
+
+The Puzzlebox
+
+Chigau, the Red Market
+
+Sworn Cohort
+
+Goremound
+
+Silxy, Guardian of the Fae
+
+Forgotten Memories
+
+Bloodhall Knave
+
+Druid of Shifting Seasons
+
+Dasali, Blade of Rahstahde
+
+Ameret, Hope of Night
+
+Planar Archives
+
+Seriin Outpost
+
+Keening Belltower
+
+Court Marshal
+
+Glory-Day Dreamers
+
+Faerie
+
+Me, Divine Aspirant
+
+Ludolf, Wartorn
+
+Xarr of the Eternal Cycle
+
+Gorging Mournswell
+
+Earthly Absolution
+
+Draconos Magistus
+
+Nightfall
+
+Lay Bare Ambitions
+
+Oozing Yaoguai
+
+Lunar Awe
+
+Many Paws Patrol
+
+Smolderhorn Elk
+
+Barten's Journal
+
+Smirk, Darkhand's Favored
+
+Self-Destructing Message
+
+Exorcist of Errors
+
+Symbol of Evolution
+
+Patina Druid
+
+Poet and a Pet
+
+Zadeemay, Glissa's Hound
+
+Korrith Ancient
+
+Varang, Tsahik of Ash
+
+Wayward Whelplings
+
+Skorgrad Infantry
+
+Rollickin' Randy Dandy
+
+The Kasvuhoone Pilgrimage
+
+Meister Bryne
+
+Crest
+
+Riddle-Eater
+
+Meteor Caller
+
+Mythologize
+
+Meticulous Search
+
+Horseman of Conquest
+
+Norn's Exsanguinator
+
+Starshrined Elspeth
+
+Shifting Ecosystems
+
+Crossroads Prowler
+
+Thin the Veil
+
+Gorefeaster
+
+Esalia, Steward of Caer Crann
+
+Jobiah, Devoted Farmer
+
+Behama, Aspect of Might
+
+Made Hero
+
+Reduced to a Statistic
+
+Arcane Encore
+
+Masked Fearcaller
+
+Strike Twice
+
+Voyage into the Unknown
+
+Shomi, Wanderer of Tales
+
+Facsimile of Faith
+
+Too Many Mouths to Feed
+
+Aryeh
+
+Koios, Reckoner
+
+Mare Admirers
+
+Xifang Hu, Light Within
+
+Hsu Fu, Architect of Sunrise
+
+Iterate
+
+Gear
+
+Sting
+
+Breathtaking Vista
+
+Fragrant Basin
+
+Gentle Clearing
+
+Impressive Peak
+
+Inspiring Cairn
+
+Picturesque Field
+
+Placid Icescape
+
+Promising Overlook
+
+Refreshing Spring
+
+Resplendent Moor
+
+Kindness
+
+Retrograde Mage
+
+Scorch
+
+Hexstone
+
+Agent of the Golden Maw
+
+Fireheart Channeler
+
+Molting Abomination
+
+Principality of Dawn
+
+Angel of Security
+
+Pious Flutist
+
+Territorial Redmaw
+
+Flesh Mound
+
+Solus' Intervention
+
+
+VERSION 5 CHANGELOG
 ====================
 
 Principality of Dawn added.

@@ -3,7 +3,7 @@
         {
             "card_name": "Ultimate Truth",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 47,
             "color_identity": "B",
@@ -26,7 +26,7 @@
         {
             "card_name": "Prosperous Panya",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Mouse Rogue",
             "number": 56,
             "color_identity": "R",
@@ -61,7 +61,7 @@
         {
             "card_name": "Protean Evangelist",
             "color": "WU",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Shapeshifter",
             "number": 78,
             "color_identity": "WU",
@@ -84,7 +84,7 @@
         {
             "card_name": "Splitting Bloom",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Plant",
             "number": 76,
             "color_identity": "G",
@@ -107,7 +107,7 @@
         {
             "card_name": "Hermaeus Mora",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Elder Demon",
             "number": 40,
             "color_identity": "B",
@@ -130,7 +130,7 @@
         {
             "card_name": "Audacious Crew",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Elf Pirate",
             "number": 33,
             "color_identity": "B",
@@ -153,7 +153,7 @@
         {
             "card_name": "Scourge on Black Sails",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact \u2013 Vehicle",
             "number": 58,
             "color_identity": "R",
@@ -176,7 +176,7 @@
         {
             "card_name": "Kingdom Outskirts",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 105,
             "color_identity": "C",
@@ -199,7 +199,7 @@
         {
             "card_name": "Scroll Scouting",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 29,
             "color_identity": "U",
@@ -222,7 +222,7 @@
         {
             "card_name": "Haruspex of High Waters",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Wizard",
             "number": 21,
             "color_identity": "U",
@@ -245,7 +245,7 @@
         {
             "card_name": "Grasp of the Damned",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 70,
             "color_identity": "G",
@@ -268,7 +268,7 @@
         {
             "card_name": "Amphibian Acolyte",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Frog Monk",
             "number": 66,
             "color_identity": "G",
@@ -291,7 +291,7 @@
         {
             "card_name": "Lunar Luster",
             "color": "WU",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment",
             "number": 77,
             "color_identity": "WU",
@@ -314,7 +314,7 @@
         {
             "card_name": "Genotype Splicer",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Artificer Mutant",
             "number": 5,
             "color_identity": "W",
@@ -337,7 +337,7 @@
         {
             "card_name": "Venture Capitalist",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Noble",
             "number": 64,
             "color_identity": "R",
@@ -360,7 +360,7 @@
         {
             "card_name": "Aspiring Anarchist",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Crocodile Rebel",
             "number": 67,
             "color_identity": "G",
@@ -383,7 +383,7 @@
         {
             "card_name": "Fabricated Anomaly",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Elemental",
             "number": 50,
             "color_identity": "R",
@@ -406,7 +406,7 @@
         {
             "card_name": "The Puzzlebox",
             "color": "",
-            "rarity": "common",
+            "rarity": "cube",
             "type": "Token Legendary Artifact",
             "number": 4,
             "color_identity": "C",
@@ -429,7 +429,7 @@
         {
             "card_name": "Chigau, the Red Market",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Enchantment",
             "number": 35,
             "color_identity": "B",
@@ -452,7 +452,7 @@
         {
             "card_name": "Sworn Cohort",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Samurai",
             "number": 15,
             "color_identity": "W",
@@ -475,7 +475,7 @@
         {
             "card_name": "Goremound",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Zombie Horror",
             "number": 38,
             "color_identity": "B",
@@ -498,7 +498,7 @@
         {
             "card_name": "Silxy, Guardian of the Fae",
             "color": "WU",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Planeswalker \u2013 Silxy",
             "number": 79,
             "color_identity": "WU",
@@ -521,7 +521,7 @@
         {
             "card_name": "Forgotten Memories",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 4,
             "color_identity": "W",
@@ -544,7 +544,7 @@
         {
             "card_name": "Bloodhall Knave",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Vampire Rogue",
             "number": 34,
             "color_identity": "B",
@@ -567,7 +567,7 @@
         {
             "card_name": "Druid of Shifting Seasons",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Druid",
             "number": 68,
             "color_identity": "G",
@@ -590,7 +590,7 @@
         {
             "card_name": "Dasali, Blade of Rahstahde",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Nephilim Warrior",
             "number": 49,
             "color_identity": "R",
@@ -613,7 +613,7 @@
         {
             "card_name": "Ameret, Hope of Night",
             "color": "WR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Planeswalker \u2013 Ameret",
             "number": 92,
             "color_identity": "WR",
@@ -636,7 +636,7 @@
         {
             "card_name": "Planar Archives",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact",
             "number": 27,
             "color_identity": "U",
@@ -659,7 +659,7 @@
         {
             "card_name": "Seriin Outpost",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land \u2013 Desert",
             "number": 111,
             "color_identity": "C",
@@ -682,7 +682,7 @@
         {
             "card_name": "Keening Belltower",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact",
             "number": 98,
             "color_identity": "C",
@@ -705,7 +705,7 @@
         {
             "card_name": "Court Marshal",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Knight",
             "number": 2,
             "color_identity": "W",
@@ -728,7 +728,7 @@
         {
             "card_name": "Glory-Day Dreamers",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Citizen",
             "number": 20,
             "color_identity": "U",
@@ -751,7 +751,7 @@
         {
             "card_name": "Faerie",
             "color": "U",
-            "rarity": "common",
+            "rarity": "cube",
             "type": "Creature \u2013 Faerie",
             "number": 1,
             "color_identity": "U",
@@ -774,7 +774,7 @@
         {
             "card_name": "Me, Divine Aspirant",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Kobold Rogue",
             "number": 54,
             "color_identity": "R",
@@ -809,7 +809,7 @@
         {
             "card_name": "Ludolf, Wartorn",
             "color": "BR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Planeswalker \u2013 Ludolf",
             "number": 83,
             "color_identity": "BR",
@@ -832,7 +832,7 @@
         {
             "card_name": "Xarr of the Eternal Cycle",
             "color": "BG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Planeswalker \u2013 Xarr",
             "number": 91,
             "color_identity": "BG",
@@ -855,7 +855,7 @@
         {
             "card_name": "Gorging Mournswell",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment Creature \u2013 Leech",
             "number": 39,
             "color_identity": "B",
@@ -878,7 +878,7 @@
         {
             "card_name": "Earthly Absolution",
             "color": "BR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 82,
             "color_identity": "BR",
@@ -901,7 +901,7 @@
         {
             "card_name": "Draconos Magistus",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Dragon Spirit",
             "number": 19,
             "color_identity": "U",
@@ -936,7 +936,7 @@
         {
             "card_name": "Nightfall",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 42,
             "color_identity": "B",
@@ -959,7 +959,7 @@
         {
             "card_name": "Lay Bare Ambitions",
             "color": "WB",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment",
             "number": 88,
             "color_identity": "WB",
@@ -982,7 +982,7 @@
         {
             "card_name": "Oozing Yaoguai",
             "color": "BG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Frog Spirit",
             "number": 90,
             "color_identity": "BG",
@@ -1005,7 +1005,7 @@
         {
             "card_name": "Lunar Awe",
             "color": "UR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 89,
             "color_identity": "UR",
@@ -1028,7 +1028,7 @@
         {
             "card_name": "Many Paws Patrol",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 7,
             "color_identity": "W",
@@ -1051,7 +1051,7 @@
         {
             "card_name": "Smolderhorn Elk",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Elk Mutant",
             "number": 60,
             "color_identity": "R",
@@ -1074,7 +1074,7 @@
         {
             "card_name": "Barten's Journal",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Artifact \u2013 Book",
             "number": 96,
             "color_identity": "C",
@@ -1097,7 +1097,7 @@
         {
             "card_name": "Smirk, Darkhand's Favored",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Cat",
             "number": 43,
             "color_identity": "B",
@@ -1120,7 +1120,7 @@
         {
             "card_name": "Self-Destructing Message",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 59,
             "color_identity": "R",
@@ -1143,7 +1143,7 @@
         {
             "card_name": "Exorcist of Errors",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Warlock",
             "number": 37,
             "color_identity": "B",
@@ -1166,7 +1166,7 @@
         {
             "card_name": "Symbol of Evolution",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Sorceror",
             "number": 62,
             "color_identity": "R",
@@ -1189,7 +1189,7 @@
         {
             "card_name": "Patina Druid",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Lizard Druid",
             "number": 75,
             "color_identity": "G",
@@ -1212,7 +1212,7 @@
         {
             "card_name": "Poet and a Pet",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Elf Bard Cat",
             "number": 11,
             "color_identity": "W",
@@ -1247,7 +1247,7 @@
         {
             "card_name": "Zadeemay, Glissa's Hound",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Phyrexian Dog",
             "number": 48,
             "color_identity": "B",
@@ -1270,7 +1270,7 @@
         {
             "card_name": "Korrith Ancient",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact Creature \u2013 Sphinx",
             "number": 23,
             "color_identity": "U",
@@ -1293,7 +1293,7 @@
         {
             "card_name": "Varang, Tsahik of Ash",
             "color": "BR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Alien Pirate",
             "number": 84,
             "color_identity": "BR",
@@ -1316,7 +1316,7 @@
         {
             "card_name": "Wayward Whelplings",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Dog",
             "number": 65,
             "color_identity": "R",
@@ -1339,7 +1339,7 @@
         {
             "card_name": "Skorgrad Infantry",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Warrior",
             "number": 13,
             "color_identity": "W",
@@ -1362,7 +1362,7 @@
         {
             "card_name": "Rollickin' Randy Dandy",
             "color": "WR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Human Pirate",
             "number": 93,
             "color_identity": "WR",
@@ -1385,7 +1385,7 @@
         {
             "card_name": "The Kasvuhoone Pilgrimage",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Artifact \u2013 Vehicle",
             "number": 73,
             "color_identity": "G",
@@ -1408,7 +1408,7 @@
         {
             "card_name": "Meister Bryne",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Otter Wizard",
             "number": 25,
             "color_identity": "U",
@@ -1431,7 +1431,7 @@
         {
             "card_name": "Crest",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 18,
             "color_identity": "U",
@@ -1454,7 +1454,7 @@
         {
             "card_name": "Riddle-Eater",
             "color": "UB",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment Creature \u2013 Sand Wurm",
             "number": 81,
             "color_identity": "UB",
@@ -1477,7 +1477,7 @@
         {
             "card_name": "Meteor Caller",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Azra Shaman",
             "number": 55,
             "color_identity": "R",
@@ -1500,7 +1500,7 @@
         {
             "card_name": "Mythologize",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 8,
             "color_identity": "W",
@@ -1523,7 +1523,7 @@
         {
             "card_name": "Meticulous Search",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 26,
             "color_identity": "U",
@@ -1546,7 +1546,7 @@
         {
             "card_name": "Horseman of Conquest",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Zombie Knight",
             "number": 6,
             "color_identity": "W",
@@ -1569,7 +1569,7 @@
         {
             "card_name": "Norn's Exsanguinator",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Phyrexian Cleric",
             "number": 9,
             "color_identity": "W",
@@ -1592,7 +1592,7 @@
         {
             "card_name": "Starshrined Elspeth",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Enchantment Planeswalker \u2013 Elspeth",
             "number": 14,
             "color_identity": "W",
@@ -1615,7 +1615,7 @@
         {
             "card_name": "Shifting Ecosystems",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 30,
             "color_identity": "U",
@@ -1638,7 +1638,7 @@
         {
             "card_name": "Crossroads Prowler",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Coyote Spirit",
             "number": 36,
             "color_identity": "B",
@@ -1673,7 +1673,7 @@
         {
             "card_name": "Thin the Veil",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 45,
             "color_identity": "B",
@@ -1696,7 +1696,7 @@
         {
             "card_name": "Gorefeaster",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Orc Berserker",
             "number": 52,
             "color_identity": "R",
@@ -1719,7 +1719,7 @@
         {
             "card_name": "Esalia, Steward of Caer Crann",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Elf Druid",
             "number": 69,
             "color_identity": "G",
@@ -1742,7 +1742,7 @@
         {
             "card_name": "Jobiah, Devoted Farmer",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Goat Farmer",
             "number": 72,
             "color_identity": "G",
@@ -1777,7 +1777,7 @@
         {
             "card_name": "Behama, Aspect of Might",
             "color": "RG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Enchantment Creature \u2013 Elephant God",
             "number": 85,
             "color_identity": "RG",
@@ -1800,7 +1800,7 @@
         {
             "card_name": "Made Hero",
             "color": "WG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact Creature \u2013 Human Construct Soldier",
             "number": 87,
             "color_identity": "WG",
@@ -1823,7 +1823,7 @@
         {
             "card_name": "Reduced to a Statistic",
             "color": "UB",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment \u2013 Aura",
             "number": 80,
             "color_identity": "UB",
@@ -1846,7 +1846,7 @@
         {
             "card_name": "Arcane Encore",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 17,
             "color_identity": "U",
@@ -1869,7 +1869,7 @@
         {
             "card_name": "Masked Fearcaller",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Shaman",
             "number": 41,
             "color_identity": "B",
@@ -1892,7 +1892,7 @@
         {
             "card_name": "Strike Twice",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 61,
             "color_identity": "R",
@@ -1915,7 +1915,7 @@
         {
             "card_name": "Voyage into the Unknown",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Enchantment",
             "number": 31,
             "color_identity": "U",
@@ -1938,7 +1938,7 @@
         {
             "card_name": "Shomi, Wanderer of Tales",
             "color": "UG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Human Pirate",
             "number": 95,
             "color_identity": "UG",
@@ -1961,7 +1961,7 @@
         {
             "card_name": "Facsimile of Faith",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Phyrexian Angel",
             "number": 3,
             "color_identity": "W",
@@ -1984,7 +1984,7 @@
         {
             "card_name": "Too Many Mouths to Feed",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Instant",
             "number": 46,
             "color_identity": "B",
@@ -2007,7 +2007,7 @@
         {
             "card_name": "Aryeh",
             "color": "WG",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Planeswalker \u2013 Aryeh",
             "number": 86,
             "color_identity": "WG",
@@ -2030,7 +2030,7 @@
         {
             "card_name": "Koios, Reckoner",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Enchantment Planeswalker \u2013 Koios",
             "number": 53,
             "color_identity": "R",
@@ -2053,7 +2053,7 @@
         {
             "card_name": "Mare Admirers",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Merfolk",
             "number": 24,
             "color_identity": "U",
@@ -2088,7 +2088,7 @@
         {
             "card_name": "Xifang Hu, Light Within",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Cat Monk",
             "number": 16,
             "color_identity": "W",
@@ -2111,7 +2111,7 @@
         {
             "card_name": "Hsu Fu, Architect of Sunrise",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Legendary Creature \u2013 Lizard Monk",
             "number": 71,
             "color_identity": "G",
@@ -2134,7 +2134,7 @@
         {
             "card_name": "Iterate",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 22,
             "color_identity": "U",
@@ -2157,7 +2157,7 @@
         {
             "card_name": "Gear",
             "color": "",
-            "rarity": "common",
+            "rarity": "cube",
             "type": "Token Artifact \u2013 Gear",
             "number": 3,
             "color_identity": "C",
@@ -2180,7 +2180,7 @@
         {
             "card_name": "Sting",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 44,
             "color_identity": "B",
@@ -2203,7 +2203,7 @@
         {
             "card_name": "Breathtaking Vista",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 99,
             "color_identity": "WU",
@@ -2226,7 +2226,7 @@
         {
             "card_name": "Fragrant Basin",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 101,
             "color_identity": "UR",
@@ -2249,7 +2249,7 @@
         {
             "card_name": "Gentle Clearing",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 102,
             "color_identity": "RG",
@@ -2272,7 +2272,7 @@
         {
             "card_name": "Impressive Peak",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 103,
             "color_identity": "WR",
@@ -2295,7 +2295,7 @@
         {
             "card_name": "Inspiring Cairn",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 104,
             "color_identity": "BR",
@@ -2318,7 +2318,7 @@
         {
             "card_name": "Picturesque Field",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 106,
             "color_identity": "WG",
@@ -2341,7 +2341,7 @@
         {
             "card_name": "Placid Icescape",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 107,
             "color_identity": "UB",
@@ -2364,7 +2364,7 @@
         {
             "card_name": "Promising Overlook",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 108,
             "color_identity": "WB",
@@ -2387,7 +2387,7 @@
         {
             "card_name": "Refreshing Spring",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 109,
             "color_identity": "UG",
@@ -2410,7 +2410,7 @@
         {
             "card_name": "Resplendent Moor",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land",
             "number": 110,
             "color_identity": "BG",
@@ -2433,7 +2433,7 @@
         {
             "card_name": "Kindness",
             "color": "",
-            "rarity": "common",
+            "rarity": "cube",
             "type": "Reminder",
             "number": 2,
             "color_identity": "C",
@@ -2456,7 +2456,7 @@
         {
             "card_name": "Retrograde Mage",
             "color": "U",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Frog Wizard",
             "number": 28,
             "color_identity": "U",
@@ -2479,7 +2479,7 @@
         {
             "card_name": "Scorch",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 57,
             "color_identity": "R",
@@ -2502,7 +2502,7 @@
         {
             "card_name": "Hexstone",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Artifact",
             "number": 97,
             "color_identity": "C",
@@ -2525,7 +2525,7 @@
         {
             "card_name": "Agent of the Golden Maw",
             "color": "B",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Mercenary",
             "number": 32,
             "color_identity": "B",
@@ -2548,7 +2548,7 @@
         {
             "card_name": "Fireheart Channeler",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Wizard",
             "number": 51,
             "color_identity": "R",
@@ -2571,7 +2571,7 @@
         {
             "card_name": "Molting Abomination",
             "color": "G",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Horror",
             "number": 74,
             "color_identity": "G",
@@ -2594,7 +2594,7 @@
         {
             "card_name": "Principality of Dawn",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Angel Soldier",
             "number": 12,
             "color_identity": "W",
@@ -2617,7 +2617,7 @@
         {
             "card_name": "Angel of Security",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Angel",
             "number": 1,
             "color_identity": "W",
@@ -2640,7 +2640,7 @@
         {
             "card_name": "Pious Flutist",
             "color": "W",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Human Bard",
             "number": 10,
             "color_identity": "W",
@@ -2663,7 +2663,7 @@
         {
             "card_name": "Territorial Redmaw",
             "color": "R",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Creature \u2013 Dragon",
             "number": 63,
             "color_identity": "R",
@@ -2686,7 +2686,7 @@
         {
             "card_name": "Flesh Mound",
             "color": "",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Land \u2013 Animus",
             "number": 100,
             "color_identity": "C",
@@ -2709,7 +2709,7 @@
         {
             "card_name": "Solus' Intervention",
             "color": "WR",
-            "rarity": "rare",
+            "rarity": "cube",
             "type": "Sorcery",
             "number": 94,
             "color_identity": "WR",
