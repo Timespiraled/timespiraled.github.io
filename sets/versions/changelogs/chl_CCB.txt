@@ -1,4 +1,25 @@
-﻿VERSION 9 CHANGELOG
+﻿VERSION 10 CHANGELOG
+====================
+
+Towashi Crossroads added.
+Future of Humanity added.
+Liliana Vess, Death's Sage added.
+Coral Hellkite added.
+Thalia, Champion of Herons added.
+Thraben Specter added.
+Portalbound Tome added.
+
+
+Hexstone
+rules_text: At the beginning of your upkeep, put a charge counter on this artifact.
+{T}, Sacrifice this artifact: Choose a nonland permanent type. Destroy each permanent of the chosen type with mana value less than or equal to the number of charge counters on this creature. => At the beginning of your upkeep, put a charge counter on this artifact.
+{T}, Sacrifice this artifact: Choose a nonland permanent type. Destroy each permanent of the chosen type with mana value less than or equal to the number of charge counters on this artifact.
+
+Ender of Infinities
+type: Artifact Creature => Artifact Creature — Robot
+
+
+VERSION 9 CHANGELOG
 ====================
 
 Sister of the Moon added.
