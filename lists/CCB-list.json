@@ -8,16 +8,16 @@
         "position": "124"
     },
     {
-        "card_name": "Arcane Encore",
-        "number": 24,
+        "card_name": "Aether Smuggler",
+        "number": 28,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "80"
+        "position": "164"
     },
     {
         "card_name": "Agent of the Golden Maw",
-        "number": 42,
+        "number": 51,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -25,7 +25,7 @@
     },
     {
         "card_name": "Dasali, Blade of Rahstahde",
-        "number": 65,
+        "number": 81,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -33,31 +33,31 @@
     },
     {
         "card_name": "Acolyte of Evolution",
-        "number": 87,
+        "number": 105,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "150"
     },
     {
-        "card_name": "Beauty",
+        "card_name": "Arbiter of Divine Guidance",
         "number": 3,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "130"
+        "position": "176"
     },
     {
-        "card_name": "Crest",
-        "number": 25,
+        "card_name": "Arcane Encore",
+        "number": 29,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "61"
+        "position": "80"
     },
     {
         "card_name": "Audacious Crew",
-        "number": 43,
+        "number": 52,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -65,7 +65,7 @@
     },
     {
         "card_name": "Fabricated Anomaly",
-        "number": 66,
+        "number": 82,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -73,31 +73,31 @@
     },
     {
         "card_name": "Amphibian Acolyte",
-        "number": 88,
+        "number": 106,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "11"
     },
     {
-        "card_name": "Court Marshal",
+        "card_name": "Beauty",
         "number": 4,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "30"
+        "position": "130"
     },
     {
-        "card_name": "Draconos Magistus",
-        "number": 26,
-        "shape": "adventure",
+        "card_name": "Chartskimmer",
+        "number": 30,
+        "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "39"
+        "position": "170"
     },
     {
         "card_name": "Bloodhall Knave",
-        "number": 44,
+        "number": 53,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -105,7 +105,7 @@
     },
     {
         "card_name": "Fireheart Channeler",
-        "number": 67,
+        "number": 83,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -113,39 +113,39 @@
     },
     {
         "card_name": "Aspiring Anarchist",
-        "number": 89,
+        "number": 107,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "15"
     },
     {
-        "card_name": "Eumorphosiac",
+        "card_name": "Break",
         "number": 5,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "144"
+        "position": "178"
     },
     {
-        "card_name": "Glory-Day Dreamers",
-        "number": 27,
+        "card_name": "Crest",
+        "number": 31,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "31"
+        "position": "61"
     },
     {
-        "card_name": "Chigau, the Red Market",
-        "number": 45,
+        "card_name": "Case the Joint",
+        "number": 54,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "18"
+        "position": "179"
     },
     {
         "card_name": "Flame-Wish Efreet",
-        "number": 68,
+        "number": 84,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -153,15 +153,95 @@
     },
     {
         "card_name": "Beast of the Coiling Abyss",
-        "number": 90,
+        "number": 108,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "140"
     },
     {
-        "card_name": "Facsimile of Faith",
+        "card_name": "Court Marshal",
         "number": 6,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "Draconos Magistus",
+        "number": 32,
+        "shape": "adventure",
+        "set": "CCB",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "Chigau, the Red Market",
+        "number": 55,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "Gorefeaster",
+        "number": 85,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "73"
+    },
+    {
+        "card_name": "Donnybrook",
+        "number": 109,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "171"
+    },
+    {
+        "card_name": "Eumorphosiac",
+        "number": 7,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "144"
+    },
+    {
+        "card_name": "Glory-Day Dreamers",
+        "number": 33,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "Crossroads Prowler",
+        "number": 56,
+        "shape": "transform double faced",
+        "set": "CCB",
+        "rotated": false,
+        "position": "70"
+    },
+    {
+        "card_name": "Koios, Reckoner",
+        "number": 86,
+        "shape": "planeswalker",
+        "set": "CCB",
+        "rotated": false,
+        "position": "88"
+    },
+    {
+        "card_name": "Druid of Shifting Seasons",
+        "number": 110,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "Facsimile of Faith",
+        "number": 8,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -169,39 +249,39 @@
     },
     {
         "card_name": "Haruspex of High Waters",
-        "number": 28,
+        "number": 34,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "9"
     },
     {
-        "card_name": "Crossroads Prowler",
-        "number": 46,
-        "shape": "transform double faced",
-        "set": "CCB",
-        "rotated": false,
-        "position": "70"
-    },
-    {
-        "card_name": "Gorefeaster",
-        "number": 69,
+        "card_name": "Darkwing Phoenix",
+        "number": 57,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "73"
+        "position": "143"
     },
     {
-        "card_name": "Druid of Shifting Seasons",
-        "number": 91,
+        "card_name": "Lightmonger's Chariot",
+        "number": 87,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "24"
+        "position": "149"
+    },
+    {
+        "card_name": "Esalia, Steward of Caer Crann",
+        "number": 111,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "74"
     },
     {
         "card_name": "Final Blow",
-        "number": 7,
+        "number": 9,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -209,39 +289,39 @@
     },
     {
         "card_name": "Iterate",
-        "number": 29,
+        "number": 35,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "92"
     },
     {
-        "card_name": "Darkwing Phoenix",
-        "number": 47,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "143"
-    },
-    {
-        "card_name": "Koios, Reckoner",
-        "number": 70,
+        "card_name": "Davriel Cane",
+        "number": 58,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
-        "position": "88"
+        "position": "163"
     },
     {
-        "card_name": "Esalia, Steward of Caer Crann",
-        "number": 92,
+        "card_name": "Masahita, Bloodtongue",
+        "number": 88,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "74"
+        "position": "158"
+    },
+    {
+        "card_name": "Grasp of the Damned",
+        "number": 112,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "10"
     },
     {
         "card_name": "Forgotten Memories",
-        "number": 8,
+        "number": 10,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -249,7 +329,7 @@
     },
     {
         "card_name": "Korrith Ancient",
-        "number": 30,
+        "number": 36,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -257,55 +337,15 @@
     },
     {
         "card_name": "Draxoth, Lumbering End",
-        "number": 48,
+        "number": 59,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "133"
     },
     {
-        "card_name": "Lightmonger's Chariot",
-        "number": 71,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "149"
-    },
-    {
-        "card_name": "Grasp of the Damned",
-        "number": 93,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "10"
-    },
-    {
-        "card_name": "Genotype Splicer",
-        "number": 9,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "13"
-    },
-    {
-        "card_name": "Mare Admirers",
-        "number": 31,
-        "shape": "adventure",
-        "set": "CCB",
-        "rotated": false,
-        "position": "89"
-    },
-    {
-        "card_name": "Exorcist of Errors",
-        "number": 49,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "49"
-    },
-    {
         "card_name": "Me, Divine Aspirant",
-        "number": 72,
+        "number": 89,
         "shape": "transform double faced",
         "set": "CCB",
         "rotated": false,
@@ -313,39 +353,39 @@
     },
     {
         "card_name": "Hsu Fu, Architect of Sunrise",
-        "number": 94,
+        "number": 113,
         "shape": "class",
         "set": "CCB",
         "rotated": false,
         "position": "91"
     },
     {
-        "card_name": "Horseman of Conquest",
-        "number": 10,
+        "card_name": "Genotype Splicer",
+        "number": 11,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "66"
+        "position": "13"
     },
     {
-        "card_name": "Maw of the Vortex",
-        "number": 32,
-        "shape": "normal",
+        "card_name": "Mare Admirers",
+        "number": 37,
+        "shape": "adventure",
         "set": "CCB",
         "rotated": false,
-        "position": "156"
+        "position": "89"
     },
     {
-        "card_name": "Goremound",
-        "number": 50,
+        "card_name": "Dreadland Tyrant",
+        "number": 60,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "20"
+        "position": "175"
     },
     {
         "card_name": "Meteor Caller",
-        "number": 73,
+        "number": 90,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -353,39 +393,39 @@
     },
     {
         "card_name": "Hydra's Cave",
-        "number": 95,
+        "number": 114,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "135"
     },
     {
-        "card_name": "Many Paws Patrol",
-        "number": 11,
+        "card_name": "Horseman of Conquest",
+        "number": 12,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "44"
+        "position": "66"
     },
     {
-        "card_name": "Meister Bryne",
-        "number": 33,
+        "card_name": "Maw of the Vortex",
+        "number": 38,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "60"
+        "position": "156"
     },
     {
-        "card_name": "Gorging Mournswell",
-        "number": 51,
+        "card_name": "Exorcist of Errors",
+        "number": 61,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "37"
+        "position": "49"
     },
     {
         "card_name": "Praerie Beau",
-        "number": 74,
+        "number": 91,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -393,39 +433,39 @@
     },
     {
         "card_name": "Jobiah, Devoted Farmer",
-        "number": 96,
+        "number": 115,
         "shape": "transform double faced",
         "set": "CCB",
         "rotated": false,
         "position": "76"
     },
     {
-        "card_name": "Mari, Dawn Resurgent",
-        "number": 12,
-        "shape": "planeswalker",
-        "set": "CCB",
-        "rotated": false,
-        "position": "126"
-    },
-    {
-        "card_name": "Meticulous Search",
-        "number": 34,
+        "card_name": "Many Paws Patrol",
+        "number": 13,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "65"
+        "position": "44"
     },
     {
-        "card_name": "Gravehaunt Orestai",
-        "number": 52,
+        "card_name": "Meister Bryne",
+        "number": 39,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "147"
+        "position": "60"
+    },
+    {
+        "card_name": "Goremound",
+        "number": 62,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "20"
     },
     {
         "card_name": "Prosperous Panya",
-        "number": 75,
+        "number": 92,
         "shape": "adventure",
         "set": "CCB",
         "rotated": false,
@@ -433,39 +473,39 @@
     },
     {
         "card_name": "The Kasvuhoone Pilgrimage",
-        "number": 97,
+        "number": 116,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "59"
     },
     {
-        "card_name": "Mythologize",
-        "number": 13,
-        "shape": "normal",
+        "card_name": "Mari, Dawn Resurgent",
+        "number": 14,
+        "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
-        "position": "64"
+        "position": "126"
     },
     {
-        "card_name": "Nictis' Command",
-        "number": 35,
+        "card_name": "Meticulous Search",
+        "number": 40,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "132"
+        "position": "65"
     },
     {
-        "card_name": "Hermaeus Mora",
-        "number": 53,
+        "card_name": "Gorging Mournswell",
+        "number": 63,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "4"
+        "position": "37"
     },
     {
         "card_name": "Scorch",
-        "number": 76,
+        "number": 93,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -473,39 +513,39 @@
     },
     {
         "card_name": "Molting Abomination",
-        "number": 98,
+        "number": 117,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "111"
     },
     {
-        "card_name": "Norn's Exsanguinator",
-        "number": 14,
+        "card_name": "Mythologize",
+        "number": 15,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "67"
+        "position": "64"
     },
     {
-        "card_name": "Planar Archives",
-        "number": 36,
+        "card_name": "Nictis' Command",
+        "number": 41,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "27"
+        "position": "132"
     },
     {
-        "card_name": "Masked Fearcaller",
-        "number": 54,
+        "card_name": "Gravehaunt Orestai",
+        "number": 64,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "81"
+        "position": "147"
     },
     {
         "card_name": "Scourge on Black Sails",
-        "number": 77,
+        "number": 94,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -513,39 +553,39 @@
     },
     {
         "card_name": "Nissa, Steward of Zendikar",
-        "number": 99,
+        "number": 118,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "128"
     },
     {
-        "card_name": "Pious Flutist",
-        "number": 15,
+        "card_name": "Norn's Exsanguinator",
+        "number": 16,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "113"
+        "position": "67"
     },
     {
-        "card_name": "Reflect",
-        "number": 37,
+        "card_name": "Planar Archives",
+        "number": 42,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "146"
+        "position": "27"
     },
     {
-        "card_name": "Mind-Morass Reaper",
-        "number": 55,
+        "card_name": "Guilt",
+        "number": 65,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "148"
+        "position": "160"
     },
     {
         "card_name": "Self-Destructing Message",
-        "number": 78,
+        "number": 95,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -553,39 +593,39 @@
     },
     {
         "card_name": "Olantine Demagogue",
-        "number": 100,
+        "number": 119,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "151"
     },
     {
-        "card_name": "Poet and a Pet",
-        "number": 16,
-        "shape": "adventure",
-        "set": "CCB",
-        "rotated": false,
-        "position": "52"
-    },
-    {
-        "card_name": "Retrograde Mage",
-        "number": 38,
+        "card_name": "Pious Flutist",
+        "number": 17,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "106"
+        "position": "113"
     },
     {
-        "card_name": "Morien the Avaricious",
-        "number": 56,
+        "card_name": "Reflect",
+        "number": 43,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "118"
+        "position": "146"
+    },
+    {
+        "card_name": "Hermaeus Mora",
+        "number": 66,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "4"
     },
     {
         "card_name": "Shigane Manor Burns",
-        "number": 79,
+        "number": 96,
         "shape": "saga",
         "set": "CCB",
         "rotated": false,
@@ -593,119 +633,159 @@
     },
     {
         "card_name": "Patina Druid",
-        "number": 101,
+        "number": 120,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "51"
     },
     {
-        "card_name": "Principality of Dawn",
-        "number": 17,
+        "card_name": "Plasma Strike",
+        "number": 18,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "112"
+        "position": "165"
     },
     {
-        "card_name": "Scroll Scouting",
-        "number": 39,
+        "card_name": "Retrograde Mage",
+        "number": 44,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "8"
+        "position": "106"
     },
     {
-        "card_name": "Nightfall",
-        "number": 57,
+        "card_name": "Masked Fearcaller",
+        "number": 67,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "40"
+        "position": "81"
     },
     {
-        "card_name": "Smolderhorn Elk",
-        "number": 80,
+        "card_name": "Siegebreaker Wyrm",
+        "number": 97,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "45"
+        "position": "168"
     },
     {
         "card_name": "Splitting Bloom",
-        "number": 102,
+        "number": 121,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "3"
     },
     {
-        "card_name": "Skorgrad Infantry",
-        "number": 18,
-        "shape": "normal",
+        "card_name": "Poet and a Pet",
+        "number": 19,
+        "shape": "adventure",
         "set": "CCB",
         "rotated": false,
-        "position": "57"
+        "position": "52"
     },
     {
-        "card_name": "Shifting Ecosystems",
-        "number": 40,
+        "card_name": "Scroll Scouting",
+        "number": 45,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "69"
+        "position": "8"
     },
     {
-        "card_name": "Smirk, Darkhand's Favored",
-        "number": 58,
+        "card_name": "Mind-Morass Reaper",
+        "number": 68,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "47"
+        "position": "148"
     },
     {
-        "card_name": "Strike Twice",
-        "number": 81,
+        "card_name": "Smolderhorn Elk",
+        "number": 98,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "82"
+        "position": "45"
     },
     {
         "card_name": "Terraformer Archengine",
-        "number": 103,
+        "number": 122,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "141"
     },
     {
-        "card_name": "Starshrined Elspeth",
-        "number": 19,
-        "shape": "planeswalker",
-        "set": "CCB",
-        "rotated": false,
-        "position": "68"
-    },
-    {
-        "card_name": "Voyage into the Unknown",
-        "number": 41,
+        "card_name": "Principality of Dawn",
+        "number": 20,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "83"
+        "position": "112"
     },
     {
-        "card_name": "Sting",
-        "number": 59,
+        "card_name": "Shifting Ecosystems",
+        "number": 46,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "94"
+        "position": "69"
+    },
+    {
+        "card_name": "Morien the Avaricious",
+        "number": 69,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "118"
+    },
+    {
+        "card_name": "Strike Twice",
+        "number": 99,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "82"
+    },
+    {
+        "card_name": "Wildheart Guardian",
+        "number": 123,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "169"
+    },
+    {
+        "card_name": "Sioned, Princess of Glyndrol",
+        "number": 21,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "177"
+    },
+    {
+        "card_name": "Sovereign of the Endless Vault",
+        "number": 47,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "167"
+    },
+    {
+        "card_name": "Nightfall",
+        "number": 70,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "40"
     },
     {
         "card_name": "Suncaster Mage",
-        "number": 82,
+        "number": 100,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -713,34 +793,39 @@
     },
     {
         "card_name": "Worldsoul's Grandeur",
-        "number": 104,
+        "number": 124,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "138"
     },
     {
-        "card_name": "Sworn Cohort",
-        "number": 20,
+        "card_name": "Skorgrad Infantry",
+        "number": 22,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "19"
+        "position": "57"
     },
     {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Tarre, Hands That Feed",
-        "number": 60,
+        "card_name": "Think Again",
+        "number": 48,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "139"
+        "position": "159"
+    },
+    {
+        "card_name": "Rite of the Necromancer",
+        "number": 71,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "161"
     },
     {
         "card_name": "Symbol of Evolution",
-        "number": 83,
+        "number": 101,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -750,27 +835,32 @@
         "card_name": "e"
     },
     {
-        "card_name": "Veles' Blessing",
-        "number": 21,
+        "card_name": "Starshrined Elspeth",
+        "number": 23,
+        "shape": "planeswalker",
+        "set": "CCB",
+        "rotated": false,
+        "position": "68"
+    },
+    {
+        "card_name": "Voyage into the Unknown",
+        "number": 49,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "131"
+        "position": "83"
     },
     {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Thin the Veil",
-        "number": 61,
-        "shape": "normal",
+        "card_name": "Sister of the Moon",
+        "number": 72,
+        "shape": "adventure",
         "set": "CCB",
         "rotated": false,
-        "position": "72"
+        "position": "157"
     },
     {
         "card_name": "Territorial Redmaw",
-        "number": 84,
+        "number": 102,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -780,27 +870,32 @@
         "card_name": "e"
     },
     {
-        "card_name": "Weeping Veil",
-        "number": 22,
+        "card_name": "Sworn Cohort",
+        "number": 24,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "119"
+        "position": "19"
     },
     {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Too Many Mouths to Feed",
-        "number": 62,
+        "card_name": "Vune, the Facemaker",
+        "number": 50,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
-        "position": "86"
+        "position": "166"
+    },
+    {
+        "card_name": "Smirk, Darkhand's Favored",
+        "number": 73,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "47"
     },
     {
         "card_name": "Venture Capitalist",
-        "number": 85,
+        "number": 103,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -810,8 +905,63 @@
         "card_name": "e"
     },
     {
+        "card_name": "Veles' Blessing",
+        "number": 25,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "131"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Soulflame Immolator",
+        "number": 74,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "172"
+    },
+    {
+        "card_name": "Wayward Whelplings",
+        "number": 104,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "56"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Weeping Veil",
+        "number": 26,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "119"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Sting",
+        "number": 75,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "94"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
         "card_name": "Xifang Hu, Light Within",
-        "number": 23,
+        "number": 27,
         "shape": "class",
         "set": "CCB",
         "rotated": false,
@@ -821,20 +971,75 @@
         "card_name": "e"
     },
     {
+        "card_name": "Tarre, Hands That Feed",
+        "number": 76,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "139"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Thin the Veil",
+        "number": 77,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "72"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Too Many Mouths to Feed",
+        "number": 78,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "86"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
         "card_name": "Ultimate Truth",
-        "number": 63,
+        "number": 79,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "0"
     },
     {
-        "card_name": "Wayward Whelplings",
-        "number": 86,
-        "shape": "normal",
-        "set": "CCB",
-        "rotated": false,
-        "position": "56"
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -847,7 +1052,7 @@
     },
     {
         "card_name": "Zadeemay, Glissa's Hound",
-        "number": 64,
+        "number": 80,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -874,7 +1079,7 @@
     "a->gold",
     {
         "card_name": "Lunar Luster",
-        "number": 105,
+        "number": 125,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -882,7 +1087,7 @@
     },
     {
         "card_name": "Reduced to a Statistic",
-        "number": 108,
+        "number": 128,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -890,7 +1095,7 @@
     },
     {
         "card_name": "Earthly Absolution",
-        "number": 111,
+        "number": 131,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -898,7 +1103,7 @@
     },
     {
         "card_name": "Behama, Aspect of Might",
-        "number": 114,
+        "number": 134,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -906,7 +1111,7 @@
     },
     {
         "card_name": "Aryeh",
-        "number": 115,
+        "number": 135,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -914,7 +1119,7 @@
     },
     {
         "card_name": "Protean Evangelist",
-        "number": 106,
+        "number": 126,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -922,7 +1127,7 @@
     },
     {
         "card_name": "Riddle-Eater",
-        "number": 109,
+        "number": 129,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -930,7 +1135,7 @@
     },
     {
         "card_name": "Ludolf, Wartorn",
-        "number": 112,
+        "number": 132,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -941,7 +1146,7 @@
     },
     {
         "card_name": "Evolution's Sway",
-        "number": 116,
+        "number": 136,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -949,7 +1154,7 @@
     },
     {
         "card_name": "Silxy, Guardian of the Fae",
-        "number": 107,
+        "number": 127,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -957,7 +1162,7 @@
     },
     {
         "card_name": "Varus, Calamity Architect",
-        "number": 110,
+        "number": 130,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -965,7 +1170,7 @@
     },
     {
         "card_name": "Varang, Tsahik of Ash",
-        "number": 113,
+        "number": 133,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -976,7 +1181,7 @@
     },
     {
         "card_name": "Made Hero",
-        "number": 117,
+        "number": 137,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -999,7 +1204,7 @@
     },
     {
         "card_name": "Deathweaver",
-        "number": 118,
+        "number": 138,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1007,7 +1212,7 @@
     },
     {
         "card_name": "Lunar Awe",
-        "number": 121,
+        "number": 141,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1015,7 +1220,7 @@
     },
     {
         "card_name": "Oozing Yaoguai",
-        "number": 122,
+        "number": 142,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1023,7 +1228,7 @@
     },
     {
         "card_name": "Ameret, Hope of Night",
-        "number": 124,
+        "number": 144,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -1031,7 +1236,7 @@
     },
     {
         "card_name": "Shomi, Wanderer of Tales",
-        "number": 127,
+        "number": 147,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1039,7 +1244,7 @@
     },
     {
         "card_name": "Iris, Starling Captain",
-        "number": 119,
+        "number": 139,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -1050,7 +1255,7 @@
     },
     {
         "card_name": "Xarr of the Eternal Cycle",
-        "number": 123,
+        "number": 143,
         "shape": "planeswalker",
         "set": "CCB",
         "rotated": false,
@@ -1058,7 +1263,7 @@
     },
     {
         "card_name": "Rollickin' Randy Dandy",
-        "number": 125,
+        "number": 145,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1066,7 +1271,7 @@
     },
     {
         "card_name": "Tormenting Questions",
-        "number": 128,
+        "number": 148,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1074,7 +1279,7 @@
     },
     {
         "card_name": "Lay Bare Ambitions",
-        "number": 120,
+        "number": 140,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1088,7 +1293,7 @@
     },
     {
         "card_name": "Solus' Intervention",
-        "number": 126,
+        "number": 146,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1120,7 +1325,7 @@
     },
     {
         "card_name": "Barten's Journal",
-        "number": 129,
+        "number": 149,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1128,15 +1333,23 @@
     },
     {
         "card_name": "Cold Case",
-        "number": 130,
+        "number": 150,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "129"
     },
     {
+        "card_name": "Ender of Infinities",
+        "number": 151,
+        "shape": "normal",
+        "set": "CCB",
+        "rotated": false,
+        "position": "162"
+    },
+    {
         "card_name": "Heart of Nedrule",
-        "number": 131,
+        "number": 152,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1144,7 +1357,7 @@
     },
     {
         "card_name": "Hexstone",
-        "number": 132,
+        "number": 153,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1152,7 +1365,7 @@
     },
     {
         "card_name": "Hollow Sentinel",
-        "number": 133,
+        "number": 154,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1160,7 +1373,7 @@
     },
     {
         "card_name": "Keening Belltower",
-        "number": 134,
+        "number": 155,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1168,7 +1381,7 @@
     },
     {
         "card_name": "The Last Bloom",
-        "number": 135,
+        "number": 156,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1176,14 +1389,11 @@
     },
     {
         "card_name": "Renewable Explorer",
-        "number": 136,
+        "number": 157,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
         "position": "117"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -1202,7 +1412,7 @@
     },
     {
         "card_name": "Breathtaking Vista",
-        "number": 137,
+        "number": 158,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1210,7 +1420,7 @@
     },
     {
         "card_name": "Placid Icescape",
-        "number": 145,
+        "number": 166,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1218,7 +1428,7 @@
     },
     {
         "card_name": "Inspiring Cairn",
-        "number": 142,
+        "number": 163,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1226,7 +1436,7 @@
     },
     {
         "card_name": "Gentle Clearing",
-        "number": 140,
+        "number": 161,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1234,7 +1444,7 @@
     },
     {
         "card_name": "Picturesque Field",
-        "number": 144,
+        "number": 165,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1257,7 +1467,7 @@
     },
     {
         "card_name": "Promising Overlook",
-        "number": 146,
+        "number": 167,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1265,7 +1475,7 @@
     },
     {
         "card_name": "Fragrant Basin",
-        "number": 139,
+        "number": 160,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1273,7 +1483,7 @@
     },
     {
         "card_name": "Resplendent Moor",
-        "number": 148,
+        "number": 169,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1281,7 +1491,7 @@
     },
     {
         "card_name": "Impressive Peak",
-        "number": 141,
+        "number": 162,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1289,7 +1499,7 @@
     },
     {
         "card_name": "Refreshing Spring",
-        "number": 147,
+        "number": 168,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1312,7 +1522,7 @@
     },
     {
         "card_name": "Flesh Mound",
-        "number": 138,
+        "number": 159,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1320,7 +1530,7 @@
     },
     {
         "card_name": "Kingdom Outskirts",
-        "number": 143,
+        "number": 164,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1328,7 +1538,7 @@
     },
     {
         "card_name": "Seriin Outpost",
-        "number": 149,
+        "number": 170,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1336,7 +1546,7 @@
     },
     {
         "card_name": "Unstable Threshold",
-        "number": 150,
+        "number": 171,
         "shape": "normal",
         "set": "CCB",
         "rotated": false,
@@ -1359,16 +1569,32 @@
     },
     "a->token",
     {
+        "card_name": "Copy",
+        "number": 1,
+        "shape": "token",
+        "set": "CCB",
+        "rotated": false,
+        "position": "174"
+    },
+    {
         "card_name": "Kindness",
-        "number": 2,
+        "number": 3,
         "shape": "token",
         "set": "CCB",
         "rotated": false,
         "position": "105"
     },
     {
+        "card_name": "Clue",
+        "number": 4,
+        "shape": "token",
+        "set": "CCB",
+        "rotated": false,
+        "position": "173"
+    },
+    {
         "card_name": "Gear",
-        "number": 3,
+        "number": 5,
         "shape": "token",
         "set": "CCB",
         "rotated": false,
@@ -1376,7 +1602,7 @@
     },
     {
         "card_name": "The Puzzlebox",
-        "number": 4,
+        "number": 6,
         "shape": "token",
         "set": "CCB",
         "rotated": false,
@@ -1384,11 +1610,20 @@
     },
     {
         "card_name": "Faerie",
-        "number": 1,
+        "number": 2,
         "shape": "token",
         "set": "CCB",
         "rotated": false,
         "position": "32"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"

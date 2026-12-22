@@ -1,4 +1,52 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Sister of the Moon added.
+Masahita, Bloodtongue added.
+Think Again added.
+Guilt added.
+Rite of the Necromancer added.
+Ender of Infinities added.
+Davriel Cane added.
+Aether Smuggler added.
+Plasma Strike added.
+Vune, the Facemaker added.
+Sovereign of the Endless Vault added.
+Siegebreaker Wyrm added.
+Wildheart Guardian added.
+Chartskimmer added.
+Donnybrook added.
+Soulflame Immolator added.
+Clue added.
+Copy added.
+Dreadland Tyrant added.
+Arbiter of Divine Guidance added.
+Sioned, Princess of Glyndrol added.
+Break added.
+Case the Joint added.
+
+
+Symbol of Evolution
+type: Creature — Human Sorceror => Creature — Human Sorcerer
+
+Mare Admirers
+
+Gear
+
+Kindness
+
+The Last Bloom
+rules_text: {T}: Create a Black Lotus token. => {T}: Create a Black Lotus token. [i](It's a 0 artifact with “{T}, Sacrifice Black Lotus: Add three mana of any color.)[/i]
+
+Unstable Threshold
+rules_text: When Unstable Threshold enters, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i]
+{T}: Add {C}.
+{1}, {T}, Sacrifice Unstable Threshold: Return target land card with a basic land type from your graveyard to the battlefield tapped. => When Unstable Threshold enters, surveil 1.
+{T}: Add {C}.
+{1}, {T}, Sacrifice Unstable Threshold: Return target land card with a basic land type from your graveyard to the battlefield tapped.
+
+
+VERSION 8 CHANGELOG
 ====================
 
 Eumorphosiac added.
