@@ -1,4 +1,33 @@
-﻿VERSION 13 CHANGELOG
+﻿VERSION 14 CHANGELOG
+====================
+
+Rageplume Phoenix added.
+Voracious Giant added.
+Triumphant Trio added.
+Harvester of Blood added.
+Healer's Harness added.
+Talrand's Favored added.
+Better Days Will Come added.
+Krunamit, the Hexophage added.
+Dotsgi the Unrelenting added.
+Blasphemy's Reward added.
+Seraph of Voyages added.
+Lunella, Werebeast Hunter added.
+Heartfelt Orator added.
+Haunted Starlet added.
+Windcaller Mystic added.
+Esip, Showbird Extraordinaire added.
+
+
+Darkwing Phoenix
+rules_text: Flying
+Whenever this creature or the creature it haunts attacks, you may sacrifice a creature. If you do, you draw a card and you gain 1 life.
+Haunt [i](When this creature dies, exile it haunting target creature.)[/i] => Flying
+Whenever this creature or the creature it haunts attacks, you may sacrifice an artifact or creature. If you do, each opponent loses 2 life and you gain 2 life.
+Haunt [i](When this creature dies, exile it haunting target creature.)[/i]
+
+
+VERSION 13 CHANGELOG
 ====================
 
 Possibility Shaper added.
