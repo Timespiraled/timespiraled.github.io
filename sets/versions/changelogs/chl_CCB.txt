@@ -1,4 +1,16 @@
-﻿VERSION 10 CHANGELOG
+﻿VERSION 11 CHANGELOG
+====================
+
+Millenniapede added.
+Ebb, the Amorphous added.
+Dawn, Blinding Hope added.
+Suitor of the Sea added.
+General of the Folded Fan added.
+Dark Is the Night added.
+
+
+
+VERSION 10 CHANGELOG
 ====================
 
 Towashi Crossroads added.
