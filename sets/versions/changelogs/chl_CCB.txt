@@ -1,4 +1,111 @@
-﻿VERSION 11 CHANGELOG
+﻿VERSION 12 CHANGELOG
+====================
+
+Avatar of the Groves added.
+Melt added.
+Call for Reinforcements added.
+Grim Extractor added.
+Possesive Sculptor added.
+Awoken Cordillera added.
+Fear of Imperfection added.
+Conscripted Savior added.
+Tzuhan, the Last Heir added.
+Dictate of the Heavens added.
+Perfected Ascetic added.
+Ignited Alebrije added.
+Bleached Empress added.
+Rejuvenating Derrigoa added.
+Tanavir, Simulacra Ascetic added.
+Drakkonfell, First Starkarve added.
+
+
+Ultimate Truth
+
+Prosperous Panya
+
+Protean Evangelist
+
+Splitting Bloom
+
+Hermaeus Mora
+
+Audacious Crew
+
+Scourge on Black Sails
+
+Kingdom Outskirts
+
+Scroll Scouting
+
+Haruspex of High Waters
+
+Grasp of the Damned
+
+Amphibian Acolyte
+
+Lunar Luster
+
+Genotype Splicer
+
+Venture Capitalist
+
+Aspiring Anarchist
+
+Chigau, the Red Market
+
+Sworn Cohort
+
+Goremound
+
+Silxy, Guardian of the Fae
+
+Forgotten Memories
+
+Bloodhall Knave
+
+Druid of Shifting Seasons
+
+Dasali, Blade of Rahstahde
+flavor_text: [i]“We have hidden in Nizev's shadows long enough, listen to those wagging tongues whisper gentle lies to every open ear. Tonight, we carry the flames of truth into those shadows. Rise with me, and let Alkabah know how bright honesty can burn.”[/i] => [i]“We have hidden in Nizev's shadows for long enough, listening to those wagging tongues whisper gentle lies to every open ear. Tonight, we carry the flames of truth into those shadows. Rise with me, and let Alkabah know how bright honest can burn.”[/i]
+
+Ameret, Hope of Night
+
+Planar Archives
+
+Seriin Outpost
+
+Keening Belltower
+
+Court Marshal
+
+Glory-Day Dreamers
+
+Me, Divine Aspirant
+
+Gorging Mournswell
+
+Poet and a Pet
+
+Koios, Reckoner
+rules_text: Once each turn, whenever you cast a red spell, you may copy it if its mana value is less than the number of loyalty counters on Koios. [i](Copies of permanent spells become tokens.)[/i]
+[+1]: Discard a card, then draw a card.
+[0]: Add {R}{R}{R}. Spend this mana only to cast red spells.
+[-3]: Koios deals 4 damage to any target. => Once each turn, when you cast a red spell, you may copy it if its mana value is less than the number of loyalty counters on Koios. [i](Copies of permanent spells become tokens.)[/i]
+[+1]: Discard a card, then draw a card.
+[0]: Add {R}{R}{R}. Spend this mana only to cast red spells.
+[-3]: Koios deals 4 damage to any target.
+special_text: Once each turn, whenever you cast a red spell, you may copy it if its mana value is less than the number of loyalty counters on Koios. [i](Copies of permanent spells become tokens.)[/i]
+[+1]: Discard a card, then draw a card.
+[0]: Add {R}{R}{R}. Spend this mana only to cast red spells.
+[-3]: Koios deals 4 damage to any target. => Once each turn, when you cast a red spell, you may copy it if its mana value is less than the number of loyalty counters on Koios. [i](Copies of permanent spells become tokens.)[/i]
+[+1]: Discard a card, then draw a card.
+[0]: Add {R}{R}{R}. Spend this mana only to cast red spells.
+[-3]: Koios deals 4 damage to any target.
+
+Ebb, the Amorphous
+
+
+VERSION 11 CHANGELOG
 ====================
 
 Millenniapede added.
