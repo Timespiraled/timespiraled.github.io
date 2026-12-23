@@ -1,4 +1,19 @@
-﻿VERSION 12 CHANGELOG
+﻿VERSION 13 CHANGELOG
+====================
+
+Possibility Shaper added.
+Valerie Starr, Eye for Talent added.
+Fossilized Grove added.
+Fossilized Marsh added.
+Fossilized Fort added.
+Fossilized Cavern added.
+Fossilized Outpost added.
+
+Masahita, Bloodtongue removed.
+Vune, the Facemaker removed.
+
+
+VERSION 12 CHANGELOG
 ====================
 
 Avatar of the Groves added.

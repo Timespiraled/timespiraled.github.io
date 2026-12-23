@@ -15,7 +15,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Legendary Creature — Mouse Rogue",
-			"collector_number": "110",
+			"collector_number": "109",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/1.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Artifact — Vehicle",
-			"collector_number": "112",
+			"collector_number": "111",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/6.png"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "192",
+			"collector_number": "197",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/7.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
 			"type": "Sorcery",
-			"collector_number": "55",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/8.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land — Desert",
-			"collector_number": "198",
+			"collector_number": "203",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/28.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Creature — Kobold Rogue",
-			"collector_number": "106",
+			"collector_number": "105",
 			"back": {
 				"name": "",
 				"type": "",
@@ -452,7 +452,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Creature — Elk Mutant",
-			"collector_number": "116",
+			"collector_number": "115",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/45.png"
 			}
@@ -482,7 +482,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "113",
+			"collector_number": "112",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/48.png"
 			}
@@ -502,7 +502,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Creature — Human Sorcerer",
-			"collector_number": "120",
+			"collector_number": "119",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/50.png"
 			}
@@ -632,7 +632,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Azra Shaman",
-			"collector_number": "108",
+			"collector_number": "107",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/63.png"
 			}
@@ -692,7 +692,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "56",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/69.png"
 			}
@@ -816,7 +816,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "117",
+			"collector_number": "116",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/82.png"
 			}
@@ -826,7 +826,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Enchantment",
-			"collector_number": "60",
+			"collector_number": "61",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/83.png"
 			}
@@ -956,7 +956,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "188",
+			"collector_number": "193",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/96.png"
 			}
@@ -966,7 +966,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "189",
+			"collector_number": "194",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/97.png"
 			}
@@ -976,7 +976,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "190",
+			"collector_number": "195",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/98.png"
 			}
@@ -986,7 +986,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "191",
+			"collector_number": "196",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/99.png"
 			}
@@ -996,7 +996,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "193",
+			"collector_number": "198",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/100.png"
 			}
@@ -1006,7 +1006,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "194",
+			"collector_number": "199",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/101.png"
 			}
@@ -1016,7 +1016,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "195",
+			"collector_number": "200",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/102.png"
 			}
@@ -1026,7 +1026,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "196",
+			"collector_number": "201",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/103.png"
 			}
@@ -1036,7 +1036,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "197",
+			"collector_number": "202",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/104.png"
 			}
@@ -1056,7 +1056,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Frog Wizard",
-			"collector_number": "54",
+			"collector_number": "55",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/106.png"
 			}
@@ -1066,7 +1066,7 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Sorcery",
-			"collector_number": "111",
+			"collector_number": "110",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/107.png"
 			}
@@ -1136,7 +1136,7 @@
 			"rarity": "special",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Creature — Dragon",
-			"collector_number": "121",
+			"collector_number": "120",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/114.png"
 			}
@@ -1226,7 +1226,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Human Rogue",
-			"collector_number": "109",
+			"collector_number": "108",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/123.png"
 			}
@@ -1246,7 +1246,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment — Saga",
-			"collector_number": "114",
+			"collector_number": "113",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/125.png"
 			}
@@ -1336,7 +1336,7 @@
 			"rarity": "special",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Visone Wizard",
-			"collector_number": "119",
+			"collector_number": "118",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/134.png"
 			}
@@ -1456,7 +1456,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Instant",
-			"collector_number": "53",
+			"collector_number": "54",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/146.png"
 			}
@@ -1546,7 +1546,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "200",
+			"collector_number": "205",
 			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/155.png"
 			}
@@ -1572,23 +1572,13 @@
 			}
 		},
 		{
-			"name": "Masahita, Bloodtongue",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Legendary Creature — Human Wizard",
-			"collector_number": "105",
-			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/158.png"
-			}
-		},
-		{
 			"name": "Think Again",
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "58",
+			"collector_number": "59",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/159.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/158.png"
 			}
 		},
 		{
@@ -1598,7 +1588,7 @@
 			"type": "Enchantment",
 			"collector_number": "79",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/160.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/159.png"
 			}
 		},
 		{
@@ -1608,7 +1598,7 @@
 			"type": "Sorcery",
 			"collector_number": "87",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/161.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/160.png"
 			}
 		},
 		{
@@ -1618,7 +1608,7 @@
 			"type": "Artifact Creature — Robot",
 			"collector_number": "177",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/162.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/161.png"
 			}
 		},
 		{
@@ -1628,7 +1618,7 @@
 			"type": "Legendary Planeswalker — Davriel",
 			"collector_number": "70",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/163.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/162.png"
 			}
 		},
 		{
@@ -1638,7 +1628,7 @@
 			"type": "Creature — Human Pirate Wizard",
 			"collector_number": "34",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/164.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/163.png"
 			}
 		},
 		{
@@ -1648,17 +1638,7 @@
 			"type": "Instant",
 			"collector_number": "22",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/165.png"
-			}
-		},
-		{
-			"name": "Vune, the Facemaker",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Legendary Creature — Shapeshifter",
-			"collector_number": "61",
-			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/166.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/164.png"
 			}
 		},
 		{
@@ -1666,9 +1646,9 @@
 			"rarity": "special",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Creature — Sphinx Wizard",
-			"collector_number": "57",
+			"collector_number": "58",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/167.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/165.png"
 			}
 		},
 		{
@@ -1676,9 +1656,9 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Dragon",
-			"collector_number": "115",
+			"collector_number": "114",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/168.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/166.png"
 			}
 		},
 		{
@@ -1688,7 +1668,7 @@
 			"type": "Creature — Centaur Druid Warrior",
 			"collector_number": "148",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/169.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/167.png"
 			}
 		},
 		{
@@ -1698,7 +1678,7 @@
 			"type": "Artifact Creature — Fish Construct",
 			"collector_number": "36",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/170.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/168.png"
 			}
 		},
 		{
@@ -1708,7 +1688,7 @@
 			"type": "Sorcery",
 			"collector_number": "131",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/171.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/169.png"
 			}
 		},
 		{
@@ -1718,7 +1698,7 @@
 			"type": "Creature — Spirit Warlock",
 			"collector_number": "90",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/172.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/170.png"
 			}
 		},
 		{
@@ -1728,7 +1708,7 @@
 			"type": "Token Artifact — Clue",
 			"collector_number": "4",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/173.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/171.png"
 			}
 		},
 		{
@@ -1738,7 +1718,7 @@
 			"type": "Token",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/174.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/172.png"
 			}
 		},
 		{
@@ -1748,7 +1728,7 @@
 			"type": "Creature — Dragon Spirit",
 			"collector_number": "72",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/175.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/173.png"
 			}
 		},
 		{
@@ -1758,7 +1738,7 @@
 			"type": "Creature — Angel Citizen",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/176.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/174.png"
 			}
 		},
 		{
@@ -1768,7 +1748,7 @@
 			"type": "Legendary Creature — Human Knight",
 			"collector_number": "25",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/177.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/175.png"
 			}
 		},
 		{
@@ -1778,7 +1758,7 @@
 			"type": "Sorcery",
 			"collector_number": "5",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/178.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/176.png"
 			}
 		},
 		{
@@ -1788,7 +1768,7 @@
 			"type": "Sorcery",
 			"collector_number": "65",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/179.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/177.png"
 			}
 		},
 		{
@@ -1796,9 +1776,9 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "199",
+			"collector_number": "204",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/180.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/178.png"
 			}
 		},
 		{
@@ -1808,7 +1788,7 @@
 			"type": "Artifact Creature — Human",
 			"collector_number": "178",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/181.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/179.png"
 			}
 		},
 		{
@@ -1818,7 +1798,7 @@
 			"type": "Legendary Creature — Human Warlock",
 			"collector_number": "81",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/182.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/180.png"
 			}
 		},
 		{
@@ -1828,7 +1808,7 @@
 			"type": "Creature — Dragon",
 			"collector_number": "37",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/183.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/181.png"
 			}
 		},
 		{
@@ -1838,7 +1818,7 @@
 			"type": "Legendary Creature — Human Soldier",
 			"collector_number": "29",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/184.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/182.png"
 			}
 		},
 		{
@@ -1846,9 +1826,9 @@
 			"rarity": "special",
 			"mana_cost": "{U}",
 			"type": "Creature — Spirit Detective",
-			"collector_number": "59",
+			"collector_number": "60",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/185.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/183.png"
 			}
 		},
 		{
@@ -1858,7 +1838,7 @@
 			"type": "Artifact — Book",
 			"collector_number": "184",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/186.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/184.png"
 			}
 		},
 		{
@@ -1868,7 +1848,7 @@
 			"type": "Creature — Elder Insect",
 			"collector_number": "139",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/187.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/185.png"
 			}
 		},
 		{
@@ -1878,7 +1858,7 @@
 			"type": "Legendary Creature — Shapeshifter",
 			"collector_number": "41",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/188.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/186.png"
 			}
 		},
 		{
@@ -1888,7 +1868,7 @@
 			"type": "Legendary Creature — Human Rebel",
 			"collector_number": "9",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/189.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/187.png"
 			}
 		},
 		{
@@ -1896,9 +1876,9 @@
 			"rarity": "special",
 			"mana_cost": "{R}",
 			"type": "Creature — Human Pirate",
-			"collector_number": "118",
+			"collector_number": "117",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/190.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/188.png"
 			}
 		},
 		{
@@ -1908,7 +1888,7 @@
 			"type": "Creature — Human Warrior",
 			"collector_number": "14",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/191.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/189.png"
 			}
 		},
 		{
@@ -1918,7 +1898,7 @@
 			"type": "Enchantment",
 			"collector_number": "68",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/192.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/190.png"
 			}
 		},
 		{
@@ -1928,7 +1908,7 @@
 			"type": "Creature — Avatar",
 			"collector_number": "127",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/193.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/191.png"
 			}
 		},
 		{
@@ -1936,9 +1916,9 @@
 			"rarity": "special",
 			"mana_cost": "{X}{R}",
 			"type": "Instant",
-			"collector_number": "107",
+			"collector_number": "106",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/194.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/192.png"
 			}
 		},
 		{
@@ -1948,7 +1928,7 @@
 			"type": "Sorcery",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/195.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/193.png"
 			}
 		},
 		{
@@ -1958,7 +1938,7 @@
 			"type": "Creature — Human Scout",
 			"collector_number": "78",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/196.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/194.png"
 			}
 		},
 		{
@@ -1968,7 +1948,7 @@
 			"type": "Creature — Gorgon Artist",
 			"collector_number": "52",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/197.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/195.png"
 			}
 		},
 		{
@@ -1978,7 +1958,7 @@
 			"type": "Creature — Eldrazi",
 			"collector_number": "128",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/198.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/196.png"
 			}
 		},
 		{
@@ -1988,7 +1968,7 @@
 			"type": "Enchantment Creature — Nightmare",
 			"collector_number": "74",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/199.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/197.png"
 			}
 		},
 		{
@@ -1998,7 +1978,7 @@
 			"type": "Creature — Human Mercenary",
 			"collector_number": "7",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/200.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/198.png"
 			}
 		},
 		{
@@ -2008,7 +1988,7 @@
 			"type": "Legendary Creature — Human Noble",
 			"collector_number": "30",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/201.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/199.png"
 			}
 		},
 		{
@@ -2018,7 +1998,7 @@
 			"type": "Instant",
 			"collector_number": "39",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/202.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/200.png"
 			}
 		},
 		{
@@ -2028,7 +2008,7 @@
 			"type": "Artifact Creature — Robot Monk",
 			"collector_number": "86",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/203.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/201.png"
 			}
 		},
 		{
@@ -2038,7 +2018,7 @@
 			"type": "Creature — Elemental Dog",
 			"collector_number": "102",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/204.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/202.png"
 			}
 		},
 		{
@@ -2048,7 +2028,7 @@
 			"type": "Creature — Merfolk Lobster Noble",
 			"collector_number": "130",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/205.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/203.png"
 			}
 		},
 		{
@@ -2058,7 +2038,7 @@
 			"type": "Enchantment",
 			"collector_number": "144",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/206.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/204.png"
 			}
 		},
 		{
@@ -2068,7 +2048,7 @@
 			"type": "Legendary Creature — Elf Shaman",
 			"collector_number": "146",
 			"image_uris": {
-				"en": "https://timespiraled.github.io/sets/CCB-files/img/207.png"
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/205.png"
 			}
 		},
 		{
@@ -2078,7 +2058,77 @@
 			"type": "Legendary Artifact — Spacecraft",
 			"collector_number": "176",
 			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/206.png"
+			}
+		},
+		{
+			"name": "Possibility Shaper",
+			"rarity": "special",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/207.png"
+			}
+		},
+		{
+			"name": "Valerie Starr, Eye for Talent",
+			"rarity": "special",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Human Performer",
+			"collector_number": "121",
+			"image_uris": {
 				"en": "https://timespiraled.github.io/sets/CCB-files/img/208.png"
+			}
+		},
+		{
+			"name": "Fossilized Grove",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/209.png"
+			}
+		},
+		{
+			"name": "Fossilized Marsh",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/210.png"
+			}
+		},
+		{
+			"name": "Fossilized Fort",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/211.png"
+			}
+		},
+		{
+			"name": "Fossilized Cavern",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/212.png"
+			}
+		},
+		{
+			"name": "Fossilized Outpost",
+			"rarity": "special",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://timespiraled.github.io/sets/CCB-files/img/213.png"
 			}
 		}
 	]
@@ -2235,7 +2285,6 @@
 	1 Unstable Threshold
 	1 Maw of the Vortex
 	1 Sister of the Moon
-	1 Masahita, Bloodtongue
 	1 Think Again
 	1 Guilt
 	1 Rite of the Necromancer
@@ -2243,7 +2292,6 @@
 	1 Davriel Cane
 	1 Aether Smuggler
 	1 Plasma Strike
-	1 Vune, the Facemaker
 	1 Sovereign of the Endless Vault
 	1 Siegebreaker Wyrm
 	1 Wildheart Guardian
@@ -2284,3 +2332,10 @@
 	1 Rejuvenating Derrigoa
 	1 Tanavir, Simulacra Ascetic
 	1 Drakkonfell, First Starkarve
+	1 Possibility Shaper
+	1 Valerie Starr, Eye for Talent
+	1 Fossilized Grove
+	1 Fossilized Marsh
+	1 Fossilized Fort
+	1 Fossilized Cavern
+	1 Fossilized Outpost
