@@ -1,4 +1,94 @@
-﻿VERSION 14 CHANGELOG
+﻿VERSION 15 CHANGELOG
+====================
+
+Possessive Sculptor added.
+Skudge Newt added.
+What's Yours is Mine added.
+Savannah Lions GX added.
+Quantum Layover added.
+Hillhoarder Captain added.
+Evolving Wilds added.
+
+Dawn, Blinding Hope removed.
+Possesive Sculptor removed.
+Rageplume Phoenix removed.
+
+Splitting Bloom
+rules_text: {T}, Sacrifice a creature: Add one mana of any color.
+[i]Landfall[/i] — Whenever a land you control enters, create a 1/1 green Saproling creature token. => [i]Landfall[/i] — Whenever a land you control enters, create a 1/1 green Saproling creature token.
+{T}, Sacrifice a creature: Add one mana of any color.
+
+Hermaeus Mora
+rules_text: Flying
+Ward—Sacrifice a nonland permanent
+Sacrifice three permanents: Draw a card. => Flying
+Ward—Sacrifice a nonland permanent.
+Sacrifice three permanents: Draw a card.
+
+Scroll Scouting
+rules_text: Draw two cards, then discard a card.
+Skill tree — {5}{U}{U}, Exile this card from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among permanents you control and/or cards you own exiled this turn. => Draw two cards, then discard a card.
+[i]Skill tree[/i] — {5}{U}{U}, Exile this card from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among permanents you control and/or cards you own exiled this turn.
+
+Amphibian Acolyte
+rules_text: Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+Waterbend {1}: Add one mana of any color. Activate only during your turn. [i](While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)[/i] => Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+Waterbend {X}: Add X mana in any combination of colors. Activate only once each turn. [i](While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)[/i]
+
+Glory-Day Dreamers
+rules_text: When this creature enters, you may pay {2}. When you do, create a 2/1 Pirate creature token that's all colors.
+The second spell you cast each turn has conspire. [i](You may tap two untapped creatures you control that share a color with it as you cast it. When you do, copy it. Copies of permanents become tokens.)[/i] => When this creature enters, you may pay {2}. If you do, create a 2/1 Pirate creature token that's all colors.
+The second spell you cast each turn has conspire. [i](You may tap two untapped creatures you control that share a color with it as you cast it. When you do, copy it. Copies of permanents become tokens.)[/i]
+
+Smolderhorn Elk
+rules_text: Haste
+This creature doesn't untap during your untap step.
+Whenever another creature enters under your control, untap this creature. => Haste
+This creature doesn't untap during your untap step.
+Whenever another creature you control enters, untap this creature.
+
+Smirk, Darkhand's Favored
+rules_text: When Smirk enters, add the top two cards of your library to your evil plan. [i](Look at them, then exile them face-down. You may pay {7} once a turn as a sorcery to cast any number of cards in your evil plan without paying their mana costs.)[/i]
+Whenever you cast your second spell each turn, you draw a card and you lose 2 life. => When Smirk enters, add the top two cards of your library to your evil plan. [i](Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to cast any number of cards in your evil plan without paying their mana costs.)[/i]
+Whenever you cast your second spell each turn, you draw a card and you lose 2 life.
+
+Varang, Tsahik of Ash
+rules_text: Double strike, firebending 3, haste [i](Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)[/i]
+{X}: Destroy target artifact or creature with mana value X if its controller was dealt combat damage by a Pirate you control this turn. Activate only once each turn. => Double strike; haste; firebending 3 [i](Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)[/i]
+{X}: Destroy target artifact or creature with mana value X if its controller was dealt combat damage by a Pirate you control this turn. Activate only once each turn.
+
+Skorgrad Infantry
+rules_text: Mentor [i](Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)[/i]
+Whenever this creature attacks, it gains flying until end of turn if a creature you control with a counter has flying. The same is true for first strike, double strike, deathtouch, indestructible, lifelink, menace, and trample. => Mentor [i](Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)[/i]
+Whenever this creature attacks, it gains flying until end of turn if a creature you control with a counter on it has flying. The same is true for first strike, double strike, deathtouch, indestructible, lifelink, menace, and trample.
+
+Reduced to a Statistic
+rules_text: Flash
+Enchant nonland permanent
+Enchanted permanent is an artifact Clue and loses all other types and abilities. [i](It has “{2}, Sacrifice this artifact: Draw a card.”)[/i]
+When this enchantment leaves the battlefield, draw a card and you lose 1 life. => Flash
+Enchant nonland permanent
+Enchanted permanent is a colorless Clue artifact with “{2}, Sacrifice this artifact: Draw a card” and loses all other types and abilities.
+When this enchantment leaves the battlefield, draw a card and you lose 1 life.
+
+Fireheart Channeler
+rules_text: When this creature dies, you may put a blaze counter on target land without a blaze counter on it. As long as that land has a blaze counter on it, it has “At the beginning of your upkeep, this land deals 1 damage to you.” [i](The land continues to burn after this creature has left the battlefield.)[/i] => When this creature dies, you may put a blaze counter on target land without a blaze counter on it. As long as that land has a blaze counter on it, it has “At the beginning of your upkeep, this land deals 1 damage to you.”
+
+Hydra's Cave
+rules_text: When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield tapped.
+{8}: Put ten +1/+1 counters on this enchantment. It becomes a creature and gains protection from everything. Activate only once. [i](This creature can't be blocked, targeted, dealt damage, enchanted, or equipped by anything. This effect is indefinite.)[/i] => When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield tapped.
+{8}: Put ten +1/+1 counters on this enchantment. It becomes a 0/0 Hydra creature and gains protection from everything. Activate only once. [i](It's no longer an enchantment.)[/i]
+
+Siegebreaker Wyrm
+rules_text: Flying, trample
+Whenever this creature attacks, exile the top card of your library. You may create a 1/1 white Soldier creature token. If you don't, you may play that card until end of turn. => Flying, trample
+Whenever this creature attacks, exile the top card of your library. You may create a 1/1 white Soldier creature token. If you don't, you may play that card this turn.
+
+Dotsgi the Unrelenting
+flavor_text: [i][/i] => [i]Innkeepers bring out the good mead and hide the good mugs when Dotsgi is in town.[/i]
+
+
+VERSION 14 CHANGELOG
 ====================
 
 Rageplume Phoenix added.
