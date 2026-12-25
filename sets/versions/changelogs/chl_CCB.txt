@@ -1,4 +1,20 @@
-﻿VERSION 15 CHANGELOG
+﻿VERSION 16 CHANGELOG
+====================
+
+Coronation Delayed added.
+Myrmidon, Coralight Exile added.
+Thirst for Secrets added.
+Soul-Guided Sword added.
+Ignorance added.
+Keg, Iron Shepherd Traitor added.
+Valiant Paladin added.
+Biogenesis added.
+Viano, New Era Blastblight added.
+
+Quantum Layover removed.
+
+
+VERSION 15 CHANGELOG
 ====================
 
 Possessive Sculptor added.
