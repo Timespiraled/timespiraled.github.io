@@ -1,4 +1,13 @@
-﻿VERSION 16 CHANGELOG
+﻿VERSION 17 CHANGELOG
+====================
+
+Dark is the Night added.
+
+Smirk, Darkhand's Favored removed.
+Dark Is the Night removed.
+
+
+VERSION 16 CHANGELOG
 ====================
 
 Coronation Delayed added.

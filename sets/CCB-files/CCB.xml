@@ -12,7 +12,7 @@
 		<card>
 			<name>Ultimate Truth</name>
 			<text>Exile target creature. Its controller creates a 1/1 white Spirit creature token with flying.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/0.png" num="109">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/0.png" num="108">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -34,7 +34,7 @@ Whenever you discard a card, Panya gets +1/+1 until end of turn.
 ---
 
 Discard your hand, then draw seven cards. (Cast a copy of this spell once while this creature is on the battlefield.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/1.png" num="126">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/1.png" num="125">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -52,7 +52,7 @@ Discard your hand, then draw seven cards. (Cast a copy of this spell once while 
 			<name>Protean Evangelist</name>
 			<text>When this creature enters, tap up to one target creature and put a stun counter on it.
 At the beginning of combat on your turn, you may have this creature become a copy of target tapped creature, except it has this ability.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/2.png" num="178">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/2.png" num="177">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -70,7 +70,7 @@ At the beginning of combat on your turn, you may have this creature become a cop
 			<name>Splitting Bloom</name>
 			<text>Landfall — Whenever a land you control enters, create a 1/1 green Saproling creature token.
 {T}, Sacrifice a creature: Add one mana of any color.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/3.png" num="171">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/3.png" num="170">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -126,7 +126,7 @@ Conspire (As you cast this spell, you may tap two untapped creatures you control
 			<text>Creatures you control have haste.
 At the beginning of combat on your turn, create a 2/1 Pirate creature token that&apos;s all colors. Sacrifice that token at the beginning of the next end step.
 Crew 3</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/6.png" num="128">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/6.png" num="127">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -143,7 +143,7 @@ Crew 3</text>
 		<card>
 			<name>Kingdom Outskirts</name>
 			<text>{T}, Pay 1 life, Sacrifice this land: Search your library for a land card with a basic land type, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/7.png" num="224">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/7.png" num="223">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -197,7 +197,7 @@ When this creature enters, choose one —
 • Return target permanent card from your graveyard to your hand.
 • Exile target artifact.
 • Exile up to two target cards from graveyards. Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/10.png" num="155">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/10.png" num="154">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -214,7 +214,7 @@ When this creature enters, choose one —
 			<name>Amphibian Acolyte</name>
 			<text>Increment (Whenever you cast a spell, if the amount of mana you spent is greater than this creature&apos;s power or toughness, put a +1/+1 counter on this creature.)
 Waterbend {X}: Add X mana in any combination of colors. Activate only once each turn. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/11.png" num="144">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/11.png" num="143">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -233,7 +233,7 @@ Waterbend {X}: Add X mana in any combination of colors. Activate only once each 
 			<text>Creatures you control get +1/+1.
 You may look at the top card of your library any time.
 As long as you control a creature with power 4 or greater, you may play the top card of your library.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/12.png" num="177">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/12.png" num="176">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -270,7 +270,7 @@ As long as you control a creature with power 4 or greater, you may play the top 
 			<name>Venture Capitalist</name>
 			<text>When this creature enters, you may search your library for an artifact card, exile it, then shuffle. You may play that card this turn.
 {T}, Sacrifice an artifact: Add one mana of any color.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/14.png" num="139">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/14.png" num="138">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -288,7 +288,7 @@ As long as you control a creature with power 4 or greater, you may play the top 
 			<name>Aspiring Anarchist</name>
 			<text>Trample
 Whenever this creature attacks, you may have its base power and toughness become equal to the power and toughness of another target attacking creature until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/15.png" num="145">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/15.png" num="144">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -306,7 +306,7 @@ Whenever this creature attacks, you may have its base power and toughness become
 			<name>Fabricated Anomaly</name>
 			<text>When this creature enters, create The Puzzlebox, a legendary colorless artifact token with &quot;{T}, Discard a card: Draw a card.&quot;
 Whenever a creature you control attacks, you may exile a number of cards from your graveyard equal to its power. If you do, put a +1/+1 counter on it.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/16.png" num="115">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/16.png" num="114">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -393,7 +393,7 @@ Evoke {1}{B} (You may cast this spell for its evoke cost. If you do, it&apos;s s
 			<text>Whenever one or more creatures you control deal combat damage to an opponent, put a loyalty counter on Silxy.
 [0]: Tap up to one target creature. Create a 1/1 blue Faerie creature token with flying.
 [-2]: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/21.png" num="179">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/21.png" num="178">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -446,7 +446,7 @@ At the beginning of your upkeep, you lose 1 life.</text>
 			<name>Druid of Shifting Seasons</name>
 			<text>{T}: Add {C}.
 {1}, {T}: Add one mana of any color.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/24.png" num="153">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/24.png" num="152">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -463,7 +463,7 @@ At the beginning of your upkeep, you lose 1 life.</text>
 		<card>
 			<name>Dasali, Blade of Rahstahde</name>
 			<text></text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/25.png" num="112">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/25.png" num="111">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -482,7 +482,7 @@ At the beginning of your upkeep, you lose 1 life.</text>
 			<text>At the beginning of combat on your turn, if there are seven or more loyalty counters on Ameret, they become a 5/5 Angel creature with flying and indestructible until end of turn.
 [+1]: Create a 1/1 red and white Cleric creature token with lifelink and haste.
 [-X]: Ameret deals X damage to any target. You gain X life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/26.png" num="196">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/26.png" num="195">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -518,7 +518,7 @@ At the beginning of your upkeep, you lose 1 life.</text>
 			<text>This land enters tapped.
 When this land enters, choose two colors. If you weren&apos;t the starting player, you may instead choose one color and untap this land.
 {T}: Add one mana of any of the chosen colors.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/28.png" num="230">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/28.png" num="229">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -534,7 +534,7 @@ When this land enters, choose two colors. If you weren&apos;t the starting playe
 			<text>Whenever you draw a card, each opponent loses 1 life and you gain 1 life.
 {T}: Each player draws a card.
 {2}, {T}: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/29.png" num="209">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/29.png" num="208">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -608,7 +608,7 @@ Whenever Me attacks, choose one that hasn&apos;t been chosen. If you can&apos;t,
 • Me gets +1/+1 until end of turn.
 ---
 (Back): The Placebo God</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/33_front.png" num="122a">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/33_front.png" num="121a">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -630,7 +630,7 @@ Whenever Me attacks, choose one that hasn&apos;t been chosen. If you can&apos;t,
 [-X]: Exile the top X cards of your library. Until the end of your next turn, you may cast red spells from among the exiled cards.
 ---
 (Front): Me, Divine Aspirant</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/33_back.png" num="122b">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/33_back.png" num="121b">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -650,7 +650,7 @@ Whenever Me attacks, choose one that hasn&apos;t been chosen. If you can&apos;t,
 			<text>[+1]: Each player discards a card. Each player who discarded a nonland card this way draws a card.
 [-1]: Return target nonland card from your graveyard to your hand. Ludolf deals damage to you equal to that card&apos;s mana value.
 [-2]: Sacrifice a permanent. When you do, destroy target permanent that shares a type with the sacrificed permanent.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/35.png" num="184">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/35.png" num="183">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -670,7 +670,7 @@ Whenever Me attacks, choose one that hasn&apos;t been chosen. If you can&apos;t,
 [+1]: Return target land card from your graveyard to the battlefield. It becomes a 2/2 black Zombie creature in addition to its other types.
 [-2]: Target opponent sacrifices a permanent with mana value 3 or greater.
 [-12]: You get an emblem with &quot;Whenever a player sacrifices a permanent, you may draw a card.&quot; Then each opponent sacrifices five permanents.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/36.png" num="195">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/36.png" num="194">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -706,7 +706,7 @@ Whenever another creature dies, any opponent may pay 2 life. If no one does, put
 			<name>Earthly Absolution</name>
 			<text>X can&apos;t be 0.
 Each opponent reveals their hand. For each number 1 to X, each opponent discards a card or sacrifices a permanent with that mana value. For each number that they can&apos;t, they lose 3 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/38.png" num="183">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/38.png" num="182">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -764,7 +764,7 @@ Counter target spell. (Then exile this card. You may cast the creature later fro
 			<name>Lay Bare Ambitions</name>
 			<text>When this enchantment enters, if you cast it, target opponent reveals their hand. Choose a nonland card from it. That player discards that card.
 If a spell or ability an opponent controls would cause them to draw one or more cards, sacrifice this enchantment and they skip those draws.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/41.png" num="192">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/41.png" num="191">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -781,7 +781,7 @@ If a spell or ability an opponent controls would cause them to draw one or more 
 			<name>Oozing Yaoguai</name>
 			<text>When this creature enters or a creature scavenges it, up to one target creature gets -3/-3 until end of turn and you gain 3 life.
 Scavenge {3}{B}{G} ({3}{B}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/42.png" num="194">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/42.png" num="193">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -798,7 +798,7 @@ Scavenge {3}{B}{G} ({3}{B}{G}, Exile this card from your graveyard: Put a number
 		<card>
 			<name>Lunar Awe</name>
 			<text>Lunar Awe deals 3 damage to any target. If a permanent is dealt damage this way, counter all activated and triggered abilities from that source and it loses all abilities until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/43.png" num="193">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/43.png" num="192">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -833,7 +833,7 @@ For each nonland, non-Aura permanent you control, create a token that&apos;s a c
 			<text>Haste
 This creature doesn&apos;t untap during your untap step.
 Whenever another creature you control enters, untap this creature.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/45.png" num="132">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/45.png" num="131">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -851,7 +851,7 @@ Whenever another creature you control enters, untap this creature.</text>
 			<name>Barten&apos;s Journal</name>
 			<text>Each planeswalker you control enters with an additional loyalty counter on it.
 {T}: Add {C}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/46.png" num="201">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/46.png" num="200">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -863,27 +863,9 @@ Whenever another creature you control enters, untap this creature.</text>
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Smirk, Darkhand&apos;s Favored</name>
-			<text>When Smirk enters, add the top two cards of your library to your evil plan. (Look at them, then exile them face down. You may pay {7} once a turn as a sorcery to cast any number of cards in your evil plan without paying their mana costs.)
-Whenever you cast your second spell each turn, you draw a card and you lose 2 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/47.png" num="103">CCB</set>
-			<prop>
-				<layout>normal</layout>
-				<side>front</side>
-				<type>Legendary Creature — Cat</type>
-				<maintype>Creature</maintype>
-				<manacost>BB</manacost>
-				<cmc>2</cmc>
-				<colors>B</colors>
-				<coloridentity>B</coloridentity>
-				<pt>2/3</pt>
-			</prop>
-			<tablerow>2</tablerow>
-		</card>
-		<card>
 			<name>Self-Destructing Message</name>
 			<text>Draw three cards. Discard three cards at the beginning of the next end step.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/48.png" num="129">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/47.png" num="128">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -899,7 +881,7 @@ Whenever you cast your second spell each turn, you draw a card and you lose 2 li
 		<card>
 			<name>Exorcist of Errors</name>
 			<text>When this creature enters, target opponent separates their hand into a face-up pile and a face-down pile. Choose one of those piles, reveal it, and choose a nonland card from it. Exile that card until this creature leaves the battlefield.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/49.png" num="84">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/48.png" num="84">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -916,7 +898,7 @@ Whenever you cast your second spell each turn, you draw a card and you lose 2 li
 		<card>
 			<name>Symbol of Evolution</name>
 			<text>{X}: Until end of turn, this creature becomes a X/X Dragon and gains flying and haste. X can&apos;t be 0. (It loses all other creature types.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/50.png" num="136">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/49.png" num="135">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -936,7 +918,7 @@ Whenever you cast your second spell each turn, you draw a card and you lose 2 li
 • Draw a card.
 • Destroy target artifact or enchantment.
 • Target creature gets +2/+2 and gains trample until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/51.png" num="168">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/50.png" num="167">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -955,7 +937,7 @@ Whenever you cast your second spell each turn, you draw a card and you lose 2 li
 			<text>---
 
 Draw a card. (Cast a copy of this spell once while this creature is on the battlefield.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/52.png" num="25">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/51.png" num="25">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -973,7 +955,7 @@ Draw a card. (Cast a copy of this spell once while this creature is on the battl
 			<name>Zadeemay, Glissa&apos;s Hound</name>
 			<text>Menace, haste
 Discard a card: Zadeemay gets +2/+2 until end of turn. If the discarded card was a historic card, she can&apos;t be blocked except by three or more creatures this turn. Activate only once each turn. (Artifacts, legendaries, and Sagas are historic.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/53.png" num="110">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/52.png" num="109">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -991,7 +973,7 @@ Discard a card: Zadeemay gets +2/+2 until end of turn. If the discarded card was
 			<name>Korrith Ancient</name>
 			<text>Flying
 At the beginning of each opponent&apos;s upkeep, that player chooses main phase or combat phase. The player skips each instance of the chosen phase this turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/54.png" num="53">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/53.png" num="53">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1009,7 +991,7 @@ At the beginning of each opponent&apos;s upkeep, that player chooses main phase 
 			<name>Varang, Tsahik of Ash</name>
 			<text>Double strike; haste; firebending 3 (Whenever this creature attacks, add {R}{R}{R}. This mana lasts until end of combat.)
 {X}: Destroy target artifact or creature with mana value X if its controller was dealt combat damage by a Pirate you control this turn. Activate only once each turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/55.png" num="185">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/54.png" num="184">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1027,7 +1009,7 @@ At the beginning of each opponent&apos;s upkeep, that player chooses main phase 
 			<name>Wayward Whelplings</name>
 			<text>Menace
 Whenever this creature attacks, exile a card at random from your graveyard with a fetch counter on it. Until end of turn, you may play a card you own in exile with a fetch counter on it.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/56.png" num="141">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/55.png" num="140">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1045,7 +1027,7 @@ Whenever this creature attacks, exile a card at random from your graveyard with 
 			<name>Skorgrad Infantry</name>
 			<text>Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)
 Whenever this creature attacks, it gains flying until end of turn if a creature you control with a counter on it has flying. The same is true for first strike, double strike, deathtouch, indestructible, lifelink, menace, and trample.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/57.png" num="30">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/56.png" num="30">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1063,7 +1045,7 @@ Whenever this creature attacks, it gains flying until end of turn if a creature 
 			<name>Rollickin&apos; Randy Dandy</name>
 			<text>Rollickin&apos; Randy Dandy has haste as long as you&apos;re steeled. (You&apos;re steeled if a token you control entered this turn or you control at least three.)
 At the beginning of combat on your turn, create a Treasure token if an opponent controls more lands than you. Put a +1/+1 counter on Rollickin&apos; Randy Dandy if an opponent controls more creatures than you.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/58.png" num="197">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/57.png" num="196">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1082,7 +1064,7 @@ At the beginning of combat on your turn, create a Treasure token if an opponent 
 			<text>If you would create one or more tokens, instead create those tokens plus an additional 1/1 green Saproling creature token.
 As long as this Vehicle is a creature, tokens you control have &quot;{T}: Add {G}.&quot;
 Crew 2</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/59.png" num="161">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/58.png" num="160">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1099,7 +1081,7 @@ Crew 2</text>
 		<card>
 			<name>Meister Bryne</name>
 			<text>Whenever you cast a noncreature spell, you may draw a card. If you do, an opponent creates a tapped 1/1 blue Fish creature token.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/60.png" num="56">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/59.png" num="56">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1117,7 +1099,7 @@ Crew 2</text>
 			<name>Crest</name>
 			<text>Return target nonland permanent to its owner&apos;s hand.
 Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/61.png" num="46">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/60.png" num="46">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1135,7 +1117,7 @@ Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifi
 			<text>At the beginning of your upkeep, you lose 1 life and choose one —
 • Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this artifact: Draw a card.&quot;)
 • You may sacrifice an artifact. If you do, draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/62.png" num="181">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/61.png" num="180">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1154,7 +1136,7 @@ Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifi
 			<text>Haste
 {R}: Target creature gets +1/+0 until end of turn. Activate only as a sorcery.
 Dragoncycling {2}{R} ({2}{R}, Discard this card: Search your library for a Dragon card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/63.png" num="124">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/62.png" num="123">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1171,7 +1153,7 @@ Dragoncycling {2}{R} ({2}{R}, Discard this card: Search your library for a Drago
 		<card>
 			<name>Mythologize</name>
 			<text>Exile target creature, enchantment, or planeswalker. Its controller may scry 1.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/64.png" num="21">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/63.png" num="21">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1187,7 +1169,7 @@ Dragoncycling {2}{R} ({2}{R}, Discard this card: Search your library for a Drago
 		<card>
 			<name>Meticulous Search</name>
 			<text>Look at the top X cards of your library, where X is the number of permanents you control. Put one of them into your hand and the rest on the bottom in a random order.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/65.png" num="57">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/64.png" num="57">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1204,7 +1186,7 @@ Dragoncycling {2}{R} ({2}{R}, Discard this card: Search your library for a Drago
 			<name>Horseman of Conquest</name>
 			<text>Whenever this creature enters or attacks, create a 2/1 white Soldier creature token. Exile up to one target nonland permanent an opponent controls until that token leaves the battlefield.
 Other permanents you control have ward {1}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/66.png" num="16">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/65.png" num="16">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1222,7 +1204,7 @@ Other permanents you control have ward {1}.</text>
 			<name>Norn&apos;s Exsanguinator</name>
 			<text>When this creature enters, create a Blood token. (It&apos;s an artifact with &quot;{1}, {T}, Discard a card, Sacrifice this token: Draw a card.&quot;)
 {T}, Sacrifice an artifact: Another target creature you control gains protection from the color of your choice until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/67.png" num="22">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/66.png" num="22">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1242,7 +1224,7 @@ Other permanents you control have ward {1}.</text>
 Whenever a creature with power 2 or less you control enters, draw a card. This ability triggers only once each turn.
 [+1]: Creatures you control get +1/+1 and gain lifelink until end of turn.
 [-3]: Exile target nonland permanent.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/68.png" num="32">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/67.png" num="32">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1260,7 +1242,7 @@ Whenever a creature with power 2 or less you control enters, draw a card. This a
 			<name>Shifting Ecosystems</name>
 			<text>Counter target activated or triggered ability you don&apos;t control. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/69.png" num="65">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/68.png" num="65">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1280,7 +1262,7 @@ Ride {2}{B} ({2}{B}: Transform this and attach it to target creature you control
 You may activate this card&apos;s ride ability from your graveyard by discarding a card in addition to paying its other costs. (It returns to the battlefield transformed.)
 ---
 (Back): Guide to the Beyond</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/70_front.png" num="78a">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/69_front.png" num="78a">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1302,7 +1284,7 @@ Enchant creature you control
 This Steed&apos;s rider gets gets +2/+1, can&apos;t block, and has &quot;Whenever this creature deals combat damage to a player, that player discards a card.&quot;
 ---
 (Front): Crossroads Prowler</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/70_back.png" num="78b">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/69_back.png" num="78b">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1319,7 +1301,7 @@ This Steed&apos;s rider gets gets +2/+1, can&apos;t block, and has &quot;Wheneve
 		<card>
 			<name>Thin the Veil</name>
 			<text>Search your library for a nonland card not named Thin the Veil, exile it, then shuffle. If it has mana value less than or equal to the number of card types among cards in your graveyard, you may cast it without paying its mana cost. If you don&apos;t, put it into your hand.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/72.png" num="107">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/71.png" num="106">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1337,7 +1319,7 @@ This Steed&apos;s rider gets gets +2/+1, can&apos;t block, and has &quot;Wheneve
 			<text>Battlerush {2}{R}{R} (Cast this for {2}{R}{R} to create a token that&apos;s a copy of it with haste as it enters. Sacrifice that token at the beginning of the next end step.)
 Whenever this creature attacks, create a 1/1 black Warrior creature token with &quot;This creature can&apos;t block.&quot;
 When this creature dies, it deals 2 damage to any target.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/73.png" num="118">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/72.png" num="117">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1355,7 +1337,7 @@ When this creature dies, it deals 2 damage to any target.</text>
 			<name>Esalia, Steward of Caer Crann</name>
 			<text>Vigilance, ward {1}
 {T}: Add one mana of any color. If that mana is spent on a creature spell, it enters the battlefield with an additional +1/+1 counter on it.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/74.png" num="154">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/73.png" num="153">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1375,7 +1357,7 @@ When this creature dies, it deals 2 damage to any target.</text>
 At the beginning of your upkeep, if you control six or more lands with different names, you may transform Jobiah.
 ---
 (Back): Jobiah the World-Shepherd</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/76_front.png" num="160a">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/75_front.png" num="159a">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -1396,7 +1378,7 @@ At the beginning of your upkeep, if you control six or more lands with different
 At the beginning of combat on your turn, you may untap target land you control and have that land become an X/X green Beast creature with haste until end of turn, where X is the number of differently named lands you control. It&apos;s still a land.
 ---
 (Front): Jobiah, Devoted Farmer</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/76_back.png" num="160b">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/75_back.png" num="159b">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -1417,7 +1399,7 @@ At the beginning of combat on your turn, you may untap target land you control a
 • Create a 3/3 green Elephant creature token.
 • Put a trample counter on each other creature you control.
 • Behama deals 2 damage to up to one target creature and up to one target planeswalker.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/77.png" num="186">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/76.png" num="185">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1435,7 +1417,7 @@ At the beginning of combat on your turn, you may untap target land you control a
 			<name>Made Hero</name>
 			<text>When this creature enters, you may exile target nonland permanent with mana value 3 or less. If you do, that permanent&apos;s controller creates two 1/1 red Citizen creature tokens.
 Whenever this creature attacks, other attacking creatures you control get +1/+1 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/78.png" num="189">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/77.png" num="188">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1455,7 +1437,7 @@ Whenever this creature attacks, other attacking creatures you control get +1/+1 
 Enchant nonland permanent
 Enchanted permanent is a colorless Clue artifact with &quot;{2}, Sacrifice this artifact: Draw a card&quot; and loses all other types and abilities.
 When this enchantment leaves the battlefield, draw a card and you lose 1 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/79.png" num="180">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/78.png" num="179">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1474,7 +1456,7 @@ When this enchantment leaves the battlefield, draw a card and you lose 1 life.</
 • Copy target spell. You may choose new targets for the copy. (A copy of a permanent spell becomes a token.)
 • Counter target spell.
 Entwine {3} (Choose both if you pay the entwine cost.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/80.png" num="42">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/79.png" num="42">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1490,7 +1472,7 @@ Entwine {3} (Choose both if you pay the entwine cost.)</text>
 		<card>
 			<name>Masked Fearcaller</name>
 			<text>At the beginning of combat on your turn, put a +1/+1 counter on a Nightmare you control. If you control no Nightmares, create a Banehound token. (It&apos;s a {B} 1/1 Nightmare Dog with lifelink and haste.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/81.png" num="96">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/80.png" num="96">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1508,7 +1490,7 @@ Entwine {3} (Choose both if you pay the entwine cost.)</text>
 			<name>Strike Twice</name>
 			<text>Strike Twice deals 3 damage to any target.
 Flashback {4}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/82.png" num="133">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/81.png" num="132">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1525,7 +1507,7 @@ Flashback {4}{R}{R} (You may cast this card from your graveyard for its flashbac
 			<name>Voyage into the Unknown</name>
 			<text>Whenever you cast a noncreature spell, create a 1/1 white Human Survivor creature token.
 Tap three untapped Humans you control: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/83.png" num="71">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/82.png" num="71">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1543,7 +1525,7 @@ Tap three untapped Humans you control: Draw a card.</text>
 			<text>Flash
 Shomi, Wanderer of Tales can&apos;t be blocked by creatures with power 3 or greater.
 Whenever Shomi deals combat damage to a player or planeswalker, draw a card, then discard a card. If you discarded a nonland card this way, you may return a land card from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/84.png" num="199">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/83.png" num="198">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1561,7 +1543,7 @@ Whenever Shomi deals combat damage to a player or planeswalker, draw a card, the
 			<name>Facsimile of Faith</name>
 			<text>Flying
 Noncreature spells your opponents cast cost an additional 2 life to cast.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/85.png" num="10">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/84.png" num="10">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1579,7 +1561,7 @@ Noncreature spells your opponents cast cost an additional 2 life to cast.</text>
 			<name>Too Many Mouths to Feed</name>
 			<text>X can&apos;t be 0.
 Repeat the following process X times. Each opponent sacrifices a creature or planeswalker with the greatest mana value among creatures and planeswalkers they control.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/86.png" num="108">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/85.png" num="107">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1597,7 +1579,7 @@ Repeat the following process X times. Each opponent sacrifices a creature or pla
 			<text>If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.
 [+1]: Create a 2/2 green Wolf creature token.
 [-3]: You get an emblem with &quot;Whenever a creature you control dies, put a +1/+1 counter on each creature you control.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/87.png" num="187">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/86.png" num="186">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1617,7 +1599,7 @@ Repeat the following process X times. Each opponent sacrifices a creature or pla
 [+1]: Discard a card, then draw a card.
 [0]: Add {R}{R}{R}. Spend this mana only to cast red spells.
 [-3]: Koios deals 4 damage to any target.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/88.png" num="120">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/87.png" num="119">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1639,7 +1621,7 @@ Repeat the following process X times. Each opponent sacrifices a creature or pla
 
 Surveil 1.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/89.png" num="54">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/88.png" num="54">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -1661,7 +1643,7 @@ When Xifang Hu enters, noncreature spells cost {2} more to cast until your next 
 Whenever a creature attacks this turn, create a 1/1 colorless Spirit creature token.
 {4}{W}{W}: God
 Distribute a flying, first strike, indestructible, lifelink, vigilance, and +1/+1 counter among any number of creatures you control.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/90.png" num="40">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/89.png" num="40">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1683,7 +1665,7 @@ Distribute a flying, first strike, indestructible, lifelink, vigilance, and +1/+
 Whenever you cast a creature spell this turn, draw a card.
 {4}{G}{G}: God
 Creatures you control get +3/+3 and gain trample until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/91.png" num="158">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/90.png" num="157">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1700,7 +1682,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Iterate</name>
 			<text>Draw a card. Create a Gear token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Untap target nonland permanent. Activate only as a sorcery.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/92.png" num="52">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/91.png" num="52">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1716,7 +1698,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Gear CCB</name>
 			<text>{T}, Sacrifice this token: Untap target nonland permanent. Activate only a sorcery.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/93.png" num="5">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/92.png" num="5">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1733,7 +1715,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<text>Choose one —
 • Target player reveals their hand. You choose a nonland card from it. They discard that card. You lose life equal to its mana value.
 • Reveal the top card of your library and put it into your hand. You lose life equal to its mana value.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/94.png" num="105">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/93.png" num="104">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1750,7 +1732,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Breathtaking Vista</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {W} or {U}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/95.png" num="213">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/94.png" num="212">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1767,7 +1749,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Fragrant Basin</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {U} or {R}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/96.png" num="220">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/95.png" num="219">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1784,7 +1766,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Gentle Clearing</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {R} or {G}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/97.png" num="221">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/96.png" num="220">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1801,7 +1783,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Impressive Peak</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {R} or {W}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/98.png" num="222">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/97.png" num="221">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1818,7 +1800,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Inspiring Cairn</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {B} or {R}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/99.png" num="223">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/98.png" num="222">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1835,7 +1817,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Picturesque Field</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {G} or {W}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/100.png" num="225">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/99.png" num="224">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1852,7 +1834,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Placid Icescape</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {U} or {B}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/101.png" num="226">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/100.png" num="225">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1869,7 +1851,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Promising Overlook</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {W} or {B}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/102.png" num="227">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/101.png" num="226">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1886,7 +1868,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Refreshing Spring</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {G} or {U}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/103.png" num="228">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/102.png" num="227">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1903,7 +1885,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Resplendent Moor</name>
 			<text>You may have this land enter tapped. When you don&apos;t, target opponent may scry 1 at the beginning of their next upkeep.
 {T}: Add {B} or {G}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/104.png" num="229">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/103.png" num="228">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1919,7 +1901,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Kindness CCB</name>
 			<text>You may scry 1 at the beginning of your next upkeep.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/105.png" num="3">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/104.png" num="3">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1934,7 +1916,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Retrograde Mage</name>
 			<text>When this creature enters, choose up to one target nonland permanent an opponent controls. That player draws a card, then puts that permanent into its owner&apos;s library second from the top.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/106.png" num="63">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/105.png" num="63">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1951,7 +1933,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 		<card>
 			<name>Scorch</name>
 			<text>Scorch deals 3 damage to any target.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/107.png" num="127">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/106.png" num="126">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1968,7 +1950,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Hexstone</name>
 			<text>At the beginning of your upkeep, put a charge counter on this artifact.
 {T}, Sacrifice this artifact: Choose a nonland permanent type. Destroy each permanent of the chosen type with mana value less than or equal to the number of charge counters on this artifact.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/108.png" num="207">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/107.png" num="206">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1983,7 +1965,7 @@ Creatures you control get +3/+3 and gain trample until end of turn.</text>
 			<name>Agent of the Golden Maw</name>
 			<text>Betrayal {B} (You may cast this spell for {B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When this creature enters, you may discard a card. When you do, return target creature card from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/109.png" num="73">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/108.png" num="73">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2000,7 +1982,7 @@ When this creature enters, you may discard a card. When you do, return target cr
 		<card>
 			<name>Fireheart Channeler</name>
 			<text>When this creature dies, you may put a blaze counter on target land without a blaze counter on it. As long as that land has a blaze counter on it, it has &quot;At the beginning of your upkeep, this land deals 1 damage to you.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/110.png" num="116">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/109.png" num="115">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2018,7 +2000,7 @@ When this creature enters, you may discard a card. When you do, return target cr
 			<name>Molting Abomination</name>
 			<text>Molting Abomination can&apos;t be blocked by creatures with power 2 or less.
 Whenever Molting Abomination deals combat damage to a player or planeswalker, create a tapped 3/2 colorless Horror creature token. Put a stun counter on that token.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/111.png" num="164">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/110.png" num="163">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2037,7 +2019,7 @@ Whenever Molting Abomination deals combat damage to a player or planeswalker, cr
 			<text>Deception {W}{W}{W} ({W}{W}{W}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
 Flying, lifelink
 Other creatures you control get +1/+1.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/112.png" num="26">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/111.png" num="26">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2054,7 +2036,7 @@ Other creatures you control get +1/+1.</text>
 		<card>
 			<name>Pious Flutist</name>
 			<text>When Pious Flutist enters, create an Idol token. (It&apos;s an artifact with &quot;{1}, Sacrifice this artifact: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/113.png" num="23">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/112.png" num="23">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2073,7 +2055,7 @@ Other creatures you control get +1/+1.</text>
 			<text>This spell can&apos;t be countered.
 Flying, haste
 When Territorial Redmaw enters, if you cast it, destroy up to two target lands.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/114.png" num="137">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/113.png" num="136">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2092,7 +2074,7 @@ When Territorial Redmaw enters, if you cast it, destroy up to two target lands.<
 			<text>{T}: Add {C}.
 {2}: This land becomes a Beast creature in addition to its other types. (This effect lasts indefinitely.)
 Scavenge {3} ({3}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card&apos;s power on target creature. Scavenge only as a sorcery.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/115.png" num="214">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/114.png" num="213">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2110,7 +2092,7 @@ Scavenge {3} ({3}, Exile this card from your graveyard: Put a number of +1/+1 co
 • Discard a card. If you do, draw two cards.
 • Return a creature card with mana value 3 or less from your graveyard to the battlefield.
 • Creatures you control gain haste and trample until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/116.png" num="198">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/115.png" num="197">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2127,7 +2109,7 @@ Scavenge {3} ({3}, Exile this card from your graveyard: Put a number of +1/+1 co
 			<name>Renewable Explorer</name>
 			<text>When Renewable Explorer enters, search your library for a land card, reveal it, and put it into your hand. Then shuffle.
 Lands you control enter untapped.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/117.png" num="212">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/116.png" num="211">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2143,7 +2125,7 @@ Lands you control enter untapped.</text>
 			<name>Morien the Avaricious</name>
 			<text>Lifelink
 {B}, Pay 4 life: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/118.png" num="98">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/117.png" num="98">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2161,7 +2143,7 @@ Lands you control enter untapped.</text>
 			<name>Weeping Veil</name>
 			<text>When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.
 If a triggered ability of a creature you control with mana value 1 or less triggers, that ability triggers an additional time.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/119.png" num="39">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/118.png" num="39">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2181,7 +2163,7 @@ If a triggered ability of a creature you control with mana value 1 or less trigg
 [-1]: Create two 1/1 white Human Survivor creature tokens.
 [-2]: Destroy target nonland permanent with mana value 3 or less.
 [-4]: Create Grimoire, a legendary colorless Book artifact token with lifelink and &quot;{T}: This token deals 3 damage to any target.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/120.png" num="191">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/119.png" num="190">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2201,7 +2183,7 @@ If a triggered ability of a creature you control with mana value 1 or less trigg
 [+1]: Choose up to one card in your graveyard that was discarded or put there from your library this turn. Put it into your hand.
 [-2]: Destroy target creature or planeswalker if its mana value is less than or equal to the number of cards in your graveyard.
 [-7]: You may cast any number of nonland cards from your graveyard without paying their mana costs.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/121.png" num="182">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/120.png" num="181">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2221,7 +2203,7 @@ If a triggered ability of a creature you control with mana value 1 or less trigg
 [+2]: Manifest the top card of your library. If you chose past, put three +1/+1 counters on that creature. If you chose future, manifest the top card of your library again. (To manifest a card, put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it&apos;s a creature card.)
 [-3]: Exile target nonland permanent if it has mana value 3 or less or if you chose past. If you chose future, manifest the exiled card.
 [-12]: Exile all but the bottom seven cards of target player&apos;s library, then manifest the exiled cards.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/122.png" num="1">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/121.png" num="1">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2237,7 +2219,7 @@ If a triggered ability of a creature you control with mana value 1 or less trigg
 			<name>Praerie Beau</name>
 			<text>This creature has first strike as long as it&apos;s attacking.
 Boast — Discard a card: Draw a card. Add {R}. Until end of turn, you don&apos;t lose this mana as steps and phases end. (Activate only if this creature attacked this turn and only once each turn.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/123.png" num="125">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/122.png" num="124">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2255,7 +2237,7 @@ Boast — Discard a card: Draw a card. Add {R}. Until end of turn, you don&apos;
 			<name>Angel of Tranquility</name>
 			<text>Flying
 Other permanents enter tapped.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/124.png" num="2">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/123.png" num="2">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2275,7 +2257,7 @@ Other permanents enter tapped.</text>
 I — Create a tapped Treasure token.
 II — You may discard a card. If you do, exile the top two cards of your library. You may play one of those cards this turn.
 III — This Saga deals 2 damage to each opponent.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/125.png" num="130">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/124.png" num="129">CCB</set>
 			<prop>
 				<layout>saga</layout>
 				<side>front</side>
@@ -2294,7 +2276,7 @@ III — This Saga deals 2 damage to each opponent.</text>
 [-2]: Create a 4/4 white Angel creature token with flying.
 [-3]: Destroy all creatures. You gain 1 life for each creature destroyed this way.
 [-7]: You get an emblem with &quot;At the beginning of each end step, you gain life equal to twice the life you&apos;ve lost this turn.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/126.png" num="20">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/125.png" num="20">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2312,7 +2294,7 @@ III — This Saga deals 2 damage to each opponent.</text>
 			<name>Flame-Wish Efreet</name>
 			<text>Prowess
 When this creature enters, you may cast a red noncreature card from outside the game this turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/127.png" num="117">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/126.png" num="116">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2330,7 +2312,7 @@ When this creature enters, you may cast a red noncreature card from outside the 
 			<name>Nissa, Steward of Zendikar</name>
 			<text>Vigilance
 Landfall — Whenever a land you control enters, you may put three +1/+1 counters on it. If you do, it becomes a 0/0 creature with vigilance and haste. It&apos;s still a land.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/128.png" num="166">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/127.png" num="165">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2348,7 +2330,7 @@ Landfall — Whenever a land you control enters, you may put three +1/+1 counter
 			<name>Cold Case</name>
 			<text>At the beginning of your upkeep, exile each opponent&apos;s graveyard.
 {2}, Sacrifice this Clue: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/129.png" num="202">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/128.png" num="201">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2364,7 +2346,7 @@ Landfall — Whenever a land you control enters, you may put three +1/+1 counter
 			<text>Lifelink
 Whenever this creature or another creature you control enters, put a +1/+1 counter on each creature you control. This ability triggers only once each turn.
 {W}{W}: Shuffle this card from your graveyard into your library.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/130.png" num="4">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/129.png" num="4">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2383,7 +2365,7 @@ Whenever this creature or another creature you control enters, put a +1/+1 count
 			<text>Enchant permanent
 When this Aura enters, return target creature card with mana value 3 or less from your graveyard to the battlefield. You may attach this Aura to it.
 Enchanted permanent gets +2/+2 and has lifelink as long as its a creature.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/131.png" num="38">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/130.png" num="38">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2403,7 +2385,7 @@ Enchanted permanent gets +2/+2 and has lifelink as long as its a creature.</text
 • Counter target activated or triggered ability.
 • Tap each creature target opponent controls. Distribute three stun counters among them.
 • Creatures target player controls have base power and toughness 0/2 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/132.png" num="58">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/131.png" num="58">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2421,7 +2403,7 @@ Enchanted permanent gets +2/+2 and has lifelink as long as its a creature.</text
 			<text>Deathtouch
 Whenever Draxoth attacks or becomes the target of a spell, each opponent sacrifices a creature.
 If a creature an opponent controls would die, instead exile it and you draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/133.png" num="82">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/132.png" num="82">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2440,7 +2422,7 @@ If a creature an opponent controls would die, instead exile it and you draw a ca
 			<text>Flash
 When this creature enters, if it was cast, you may copy target instant or sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.
 Expressive {1}{R} (When you discard this card, you may cast it from your graveyard for {1}{R}. It can&apos;t block this turn. Sacrifice it when it deals damage.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/134.png" num="135">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/133.png" num="134">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2458,7 +2440,7 @@ Expressive {1}{R} (When you discard this card, you may cast it from your graveya
 			<name>Hydra&apos;s Cave</name>
 			<text>When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield tapped.
 {8}: Put ten +1/+1 counters on this enchantment. It becomes a 0/0 Hydra creature and gains protection from everything. Activate only once. (It&apos;s no longer an enchantment.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/135.png" num="159">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/134.png" num="158">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2475,7 +2457,7 @@ Expressive {1}{R} (When you discard this card, you may cast it from your graveya
 			<name>Deathweaver</name>
 			<text>{WB}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature.
 {2}{W}{B}, Sacrifice this creature: Create a token that&apos;s a copy of a creature card exiled with this creature with mana value X or less, where X is this creature&apos;s power, except it&apos;s a Skeleton in addition to its other types.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/136.png" num="190">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/135.png" num="189">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2495,7 +2477,7 @@ Expressive {1}{R} (When you discard this card, you may cast it from your graveya
 At the beginning of your upkeep, you gain 1 life.
 {T}: Add two mana of different colors.
 {2}, {T}: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/137.png" num="206">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/136.png" num="205">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2511,7 +2493,7 @@ At the beginning of your upkeep, you gain 1 life.
 			<text>Draw cards equal to the greatest power among creatures you control.
 Cycling {1}{G} ({1}{G}, Discard this card: Draw a card.)
 When you cycle this card, kindle 2. (Create a Kindling artifact token with 2 charge counters on it. It has &quot;{T}, Remove a charge counter from this token: Add one mana of any color.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/138.png" num="176">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/137.png" num="175">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2529,7 +2511,7 @@ When you cycle this card, kindle 2. (Create a Kindling artifact token with 2 cha
 			<text>Whenever you cast a noncreature spell, Tarre deals 1 damage to any target.
 Whenever Tarre attacks, he deals 1 damage to each opponent or permanent an opponent controls that has been dealt damage this turn.
 Whenever a creature dies, if it was dealt damage two or more times by sources you controlled this turn, draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/139.png" num="106">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/138.png" num="105">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2549,7 +2531,7 @@ Whenever a creature dies, if it was dealt damage two or more times by sources yo
 Inspirit {1}{G} ({1}{G}: Put a +1/+1 counter on this and up to one other creature. That creature gains the following abilities until end of turn. Activate only as a sorcery and only once.)
 Vigilance, trample
 Whenever this creature deals 5 or more damage to a player, draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/140.png" num="148">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/139.png" num="147">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2568,7 +2550,7 @@ Whenever this creature deals 5 or more damage to a player, draw a card.</text>
 			<text>This artifact enters tapped.
 {T}: Create a colorless land token named Everywhere with every basic land type.
 Whenever you cast a noncreature spell, untap this artifact.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/141.png" num="173">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/140.png" num="172">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2584,7 +2566,7 @@ Whenever you cast a noncreature spell, untap this artifact.</text>
 		<card>
 			<name>The Last Bloom</name>
 			<text>{T}: Create a Black Lotus token. (It&apos;s a 0 artifact with &quot;{T}, Sacrifice Black Lotus: Add three mana of any color.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/142.png" num="210">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/141.png" num="209">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2599,7 +2581,7 @@ Whenever you cast a noncreature spell, untap this artifact.</text>
 			<name>Eumorphosiac</name>
 			<text>Eumorphosiac enters with a +1/+1 counter on it for each creature you control.
 If you would create a token, you may pay {2}. If you do, instead create a token that&apos;s a copy of Eumorphosiac.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/143.png" num="9">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/142.png" num="9">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2616,7 +2598,7 @@ If you would create a token, you may pay {2}. If you do, instead create a token 
 		<card>
 			<name>Final Blow</name>
 			<text>Exile target nonland permanent. Its controller draws a card unless a creature you controlled left the battlefield this turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/144.png" num="11">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/143.png" num="11">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2633,7 +2615,7 @@ If you would create a token, you may pay {2}. If you do, instead create a token 
 			<name>Reflect</name>
 			<text>Create a token that&apos;s a copy of up to one target creature you control, except it has base power and toughness 1/1.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/145.png" num="62">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/144.png" num="62">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2651,7 +2633,7 @@ Draw a card.</text>
 			<text>Flying
 As long as it&apos;s your turn, Gravehaunt Orestai has deathtouch and lifelink.
 Cycling—Pay 2 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/146.png" num="88">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/145.png" num="88">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2669,7 +2651,7 @@ Cycling—Pay 2 life.</text>
 			<name>Mind-Morass Reaper</name>
 			<text>Whenever a creature you control dies, Mind-Morass Reaper deals 1 damage to you and you draw a card.
 {3}{B}, {T}: Create a 3/1 black Zombie Serf creature token with decayed. It gains lifelink and haste until end of turn. (It can&apos;t block. When it attacks, sacrifice it at end of combat.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/147.png" num="97">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/146.png" num="97">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2688,7 +2670,7 @@ Cycling—Pay 2 life.</text>
 			<text>Flying
 Whenever Lightmonger&apos;s Chariot enters or deals combat damage to a player, you may cast an instant or sorcery spell with mana value 3 or less from your hand without paying its mana cost.
 Crew 3</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/148.png" num="121">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/147.png" num="120">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2705,7 +2687,7 @@ Crew 3</text>
 		<card>
 			<name>Acolyte of Evolution</name>
 			<text>Whenever a basic land you control enters, teach Acolyte of Evolution trample. (Put a trample counter on it. If it already has trample, put a +1/+1 counter on it instead.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/149.png" num="143">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/148.png" num="142">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2722,7 +2704,7 @@ Crew 3</text>
 		<card>
 			<name>Olantine Demagogue</name>
 			<text>Basic lands you control have &quot;{T}, Pay 1 life: Add one mana of any color.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/150.png" num="167">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/149.png" num="166">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2739,7 +2721,7 @@ Crew 3</text>
 		<card>
 			<name>Evolution&apos;s Sway</name>
 			<text>Choose two different permanent types. For each of those types, search your library for a card of that type, put it into your hand, then shuffle.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/151.png" num="188">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/150.png" num="187">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2755,7 +2737,7 @@ Crew 3</text>
 		<card>
 			<name>Tormenting Questions</name>
 			<text>Choose creature or noncreature, then reveal the top three cards of your library. Put a card of the chosen characteristic from among them into your hand and the rest into your graveyard. Repeat this process X times.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/152.png" num="200">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/151.png" num="199">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2773,7 +2755,7 @@ Crew 3</text>
 			<text>Hollow Sentinel can&apos;t block.
 At the beginning of your end step, if you discarded one or more cards this turn, you may return Hollow Sentinel from your graveyard to the battlefield.
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/153.png" num="208">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/152.png" num="207">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2790,7 +2772,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<text>When Unstable Threshold enters, surveil 1.
 {T}: Add {C}.
 {1}, {T}, Sacrifice Unstable Threshold: Return target land card with a basic land type from your graveyard to the battlefield tapped.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/154.png" num="232">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/153.png" num="231">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2805,7 +2787,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<name>Maw of the Vortex</name>
 			<text>When this creature enters, shuffle your hand into your library, then draw that many cards.
 Whenever you draw a card, create a 1/1 blue Tentacle creature token.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/155.png" num="55">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/154.png" num="55">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2828,7 +2810,7 @@ Sister of the Moon can&apos;t attack or block as long as she&apos;s prepared.
 ---
 
 Each player sacrifices a creature.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/156.png" num="102">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/155.png" num="102">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -2846,7 +2828,7 @@ Each player sacrifices a creature.</text>
 			<name>Think Again</name>
 			<text>Draw a card.
 Flashback—{1}{U}, Discard a card. (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/157.png" num="68">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/156.png" num="68">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2864,7 +2846,7 @@ Flashback—{1}{U}, Discard a card. (You may cast this card from your graveyard 
 			<text>Flash
 When this enchantment enters, destroy target creature or planeswalker.
 At the beginning of your end step, you lose 1 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/158.png" num="90">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/157.png" num="90">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2881,7 +2863,7 @@ At the beginning of your end step, you lose 1 life.</text>
 			<name>Rite of the Necromancer</name>
 			<text>This spell costs {2} less if it targets a creature or planeswalker card put into your graveyard from anywhere this turn.
 Return target creature or planeswalker card from your graveyard to the battlefield.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/159.png" num="101">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/158.png" num="101">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2899,7 +2881,7 @@ Return target creature or planeswalker card from your graveyard to the battlefie
 			<text>Emerge {12} (You may cast this spell by sacrificing a creature and paying the emerge cost reduced by that creature&apos;s mana value.)
 Menace
 When this creature enters, target creature an opponent controls gets -8/-8 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/160.png" num="204">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/159.png" num="203">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2916,7 +2898,7 @@ When this creature enters, target creature an opponent controls gets -8/-8 until
 			<text>Whenever one or more loyalty counters are removed from Davriel, surveil 2.
 [+1]: Each opponent loses 2 life and you gain 2 life.
 [-2]: Look at target opponent&apos;s hand. Choose a nonland card from it. That player discards that card unless they discard two cards.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/161.png" num="81">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/160.png" num="81">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2934,7 +2916,7 @@ When this creature enters, target creature an opponent controls gets -8/-8 until
 			<name>Aether Smuggler</name>
 			<text>Instant and sorcery spells you cast cost {1} less to cast.
 Exhaust — {3}{U}: Return target instant or sorcery card from your graveyard to your hand. Put a +1/+1 counter on this creature. (Activate each exhaust ability only once.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/162.png" num="41">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/161.png" num="41">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2951,7 +2933,7 @@ Exhaust — {3}{U}: Return target instant or sorcery card from your graveyard to
 		<card>
 			<name>Plasma Strike</name>
 			<text>Plasma Strike deals 3 damage to target attacking, blocking, or tapped creature.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/163.png" num="24">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/162.png" num="24">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2970,7 +2952,7 @@ Exhaust — {3}{U}: Return target instant or sorcery card from your graveyard to
 Flying
 Whenever this creature enters or attacks, draw a card, then create a tapped Treasure token.
 Evoke {1}{U} (You may cast this spell for its evoke cost. If you do, it&apos;s sacrificed when it enters.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/164.png" num="66">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/163.png" num="66">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2988,7 +2970,7 @@ Evoke {1}{U} (You may cast this spell for its evoke cost. If you do, it&apos;s s
 			<name>Siegebreaker Wyrm</name>
 			<text>Flying, trample
 Whenever this creature attacks, exile the top card of your library. You may create a 1/1 white Soldier creature token. If you don&apos;t, you may play that card this turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/165.png" num="131">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/164.png" num="130">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3007,7 +2989,7 @@ Whenever this creature attacks, exile the top card of your library. You may crea
 			<text>Haste
 As long as you control six or more lands, this creature gets +2/+2 and has trample.
 When this creature enters, you may search your library for a land card, reveal it, then shuffle and put that card on top.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/166.png" num="175">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/165.png" num="174">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3026,7 +3008,7 @@ When this creature enters, you may search your library for a land card, reveal i
 			<text>Flash
 Flying
 Whenever this creature enters or deals combat damage to a player or planeswalker, you may sacrifice it. If you do, draw two cards, then discard a card unless you attacked this turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/167.png" num="43">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/166.png" num="43">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3044,7 +3026,7 @@ Whenever this creature enters or deals combat damage to a player or planeswalker
 			<name>Donnybrook</name>
 			<text>Target creature you control fights target creature you don&apos;t control.
 Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/168.png" num="152">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/167.png" num="151">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3062,7 +3044,7 @@ Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifi
 			<text>Flying
 Ward—Pay 4 life.
 Pay X life: Fragment target nontoken creature you control with mana value X. Activate only as a sorcery. (Create a 1/1 token copy of it and put a splinter counter on both. Creatures with splinter counters can&apos;t be fragmented.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/169.png" num="104">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/168.png" num="103">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3079,7 +3061,7 @@ Pay X life: Fragment target nontoken creature you control with mana value X. Act
 		<card>
 			<name>Clue CCB</name>
 			<text>{2}, Sacrifice this artifact: Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/170.png" num="4">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/169.png" num="4">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3094,7 +3076,7 @@ Pay X life: Fragment target nontoken creature you control with mana value X. Act
 		<card>
 			<name>Copy CCB</name>
 			<text></text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/171.png" num="1">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/170.png" num="1">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3111,7 +3093,7 @@ Pay X life: Fragment target nontoken creature you control with mana value X. Act
 			<text>Flying, lifelink
 Morbid — At the beginning of each end step, if a creature died this turn, surveil 2.
 {1}{B}, Discard this card: Create two 1/1 black Warrior creature tokens with &quot;This creature can&apos;t block.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/172.png" num="83">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/171.png" num="83">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3130,7 +3112,7 @@ Morbid — At the beginning of each end step, if a creature died this turn, surv
 			<text>Flying
 Whenever this creature enters or attacks, put a +1/+1 counter on up to one other target creature you control and create a Clue token.
 Evoke {1}{W} (You may cast this spell for its evoke cost. If you do, it&apos;s sacrificed when it enters.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/173.png" num="3">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/172.png" num="3">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3148,7 +3130,7 @@ Evoke {1}{W} (You may cast this spell for its evoke cost. If you do, it&apos;s s
 			<name>Sioned, Princess of Glyndrol</name>
 			<text>First strike
 Whenever a creature you control deals combat damage to an opponent, put a +1/+1 counter on it.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/174.png" num="29">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/173.png" num="29">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3165,7 +3147,7 @@ Whenever a creature you control deals combat damage to an opponent, put a +1/+1 
 		<card>
 			<name>Break</name>
 			<text>Choose target creature. Destroy the rest, then that creature&apos;s base power and toughness become 1/1. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/175.png" num="5">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/174.png" num="5">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3182,7 +3164,7 @@ Whenever a creature you control deals combat damage to an opponent, put a +1/+1 
 			<name>Case the Joint</name>
 			<text>Target player reveals their hand. You choose a nonland card from it. That player discards that card.
 {3}{B}{B}, Exile Case the Joint from your graveyard: Create three 1/1 black Assassin creature tokens with deathtouch. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/176.png" num="76">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/175.png" num="76">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3198,7 +3180,7 @@ Whenever a creature you control deals combat damage to an opponent, put a +1/+1 
 		<card>
 			<name>Towashi Crossroads</name>
 			<text>{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle. Then if you control no nonbasic lands, untap that land.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/177.png" num="231">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/176.png" num="230">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3213,7 +3195,7 @@ Whenever a creature you control deals combat damage to an opponent, put a +1/+1 
 			<name>Future of Humanity</name>
 			<text>Replicate {3} (When you cast this spell, copy it for each time you paid its replicate cost. Each copy becomes a token.)
 At the beginning of combat on your turn, create a Treasure token, Clue token, or 1/1 white Human Survivor creature token.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/178.png" num="205">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/177.png" num="204">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3230,7 +3212,7 @@ At the beginning of combat on your turn, create a Treasure token, Clue token, or
 			<text>Lifelink
 When Liliana enters, mill three cards.
 {1}{B}, {T}: Exile target creature or planeswalker card from a graveyard. Create a tapped 2/2 black Zombie creature token.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/179.png" num="95">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/178.png" num="95">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3252,7 +3234,7 @@ Flying
 ---
 
 Gain control of target noncreature spell. You may choose new targets for it. (Then shuffle this card into its owner&apos;s library.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/180.png" num="44">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/179.png" num="44">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -3270,7 +3252,7 @@ Gain control of target noncreature spell. You may choose new targets for it. (Th
 			<name>Thalia, Champion of Herons</name>
 			<text>First strike
 If an opponent would draw a card except the first one in each of their draw steps or one caused by an ability of a Clue, they investigate instead. (To investigate, create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/181.png" num="34">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/180.png" num="34">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3288,7 +3270,7 @@ If an opponent would draw a card except the first one in each of their draw step
 			<name>Thraben Specter</name>
 			<text>Flying
 {2}{U}: Investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/182.png" num="70">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/181.png" num="70">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3307,7 +3289,7 @@ If an opponent would draw a card except the first one in each of their draw step
 			<text>{T}: Add {C}. Put a page counter on this artifact.
 {3}, {T}: Target creature you control can&apos;t be blocked this turn. Put a page counter on this artifact. 
 When there are four or more page counters on this artifact, exile it. If you do, you gain 4 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/183.png" num="211">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/182.png" num="210">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3322,7 +3304,7 @@ When there are four or more page counters on this artifact, exile it. If you do,
 			<name>Millenniapede</name>
 			<text>When this creature enters, return up to one thousand target permanent cards from your graveyard to your hand.
 {1}{G}, Discard this card: Mill three cards. You may put a permanent card from among the cards milled this way into your hand.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/184.png" num="163">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/183.png" num="162">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3340,7 +3322,7 @@ When there are four or more page counters on this artifact, exile it. If you do,
 			<name>Ebb, the Amorphous</name>
 			<text>Ebb can&apos;t be blocked by creatures with greater power.
 Whenever Ebb attacks, you may have it become a copy of another target attacking creature until end of turn, except it&apos;s 1/1 and it can&apos;t be blocked by creatures with greater power.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/185.png" num="49">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/184.png" num="49">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3357,7 +3339,7 @@ Whenever Ebb attacks, you may have it become a copy of another target attacking 
 		<card>
 			<name>Suitor of the Sea</name>
 			<text>At the beginning of your upkeep, this creature deals 1 damage to each player.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/186.png" num="134">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/185.png" num="133">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3375,7 +3357,7 @@ Whenever Ebb attacks, you may have it become a copy of another target attacking 
 			<name>General of the Folded Fan</name>
 			<text>Whenever General of the Folded Fan or another creature you control enters, create an Idol token. (It&apos;s an artifact with &quot;{1}, Sacrifice this artifact: Put a +1/+1 counter on target creature. Activate only as a sorcery.&quot;)
 {2}, Sacrifice an Idol: Creatures you control get +1/+1 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/187.png" num="13">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/186.png" num="13">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3390,10 +3372,10 @@ Whenever Ebb attacks, you may have it become a copy of another target attacking 
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Dark Is the Night</name>
+			<name>Dark is the Night</name>
 			<text>When this enchantment enters, create a 1/1 white Spirit creature token with flying.
 {2}{B}, Sacrifice a creature and this enchantment: Return up to two target creature cards from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/188.png" num="79">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/187.png" num="79">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3411,7 +3393,7 @@ Whenever Ebb attacks, you may have it become a copy of another target attacking 
 			<text>Trample
 Avatar of the Groves enters with a +1/+1 counter on it for each land you control.
 Landfall — Whenever a land you control enters, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/189.png" num="146">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/188.png" num="145">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3428,7 +3410,7 @@ Landfall — Whenever a land you control enters, proliferate. (Choose any number
 		<card>
 			<name>Melt</name>
 			<text>Melt deals X plus 2 damage to target creature or planeswalker.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/190.png" num="123">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/189.png" num="122">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3445,7 +3427,7 @@ Landfall — Whenever a land you control enters, proliferate. (Choose any number
 			<name>Call for Reinforcements</name>
 			<text>Create two 1/1 white Soldier creature tokens, then put a +1/+1 counter on each creature you control and a loyalty counter on each planeswalker you control.
 Flashback {6}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/191.png" num="6">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/190.png" num="6">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3462,7 +3444,7 @@ Flashback {6}{W} (You may cast this card from your graveyard for its flashback c
 			<name>Grim Extractor</name>
 			<text>Sneak {1}{B} (You may cast this spell for {1}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 Whenever Grim Extractor deals combat damage to an opponent, you draw a card and lose 1 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/192.png" num="89">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/191.png" num="89">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3480,7 +3462,7 @@ Whenever Grim Extractor deals combat damage to an opponent, you draw a card and 
 			<name>Possessive Sculptor</name>
 			<text>Vigilance
 When this creature enters, gain control of target creature for as long as you control this creature. Put a defender counter on it. It becomes an artifact in addition to its other types.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/193.png" num="60">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/192.png" num="60">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3499,7 +3481,7 @@ When this creature enters, gain control of target creature for as long as you co
 			<text>Devoid (This card has no color.)
 Trample
 When this creature dies, return it to the battlefield tapped and face down. For as long as it&apos;s face down, it&apos;s a land with &quot;{T}: Add {C}{C}&quot; and &quot;Whenever you spend your seventh total mana to cast spells each turn, tap this land and turn it face up.&quot;</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/194.png" num="147">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/193.png" num="146">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3516,7 +3498,7 @@ When this creature dies, return it to the battlefield tapped and face down. For 
 			<name>Fear of Imperfection</name>
 			<text>Flying, deathtouch, lifelink
 At the beginning of your end step, put a +1/+1 counter on this creature if you lost life this turn. Then manifest dread if it has power 4 or greater. (Look at the top two cards of your library, then put one onto the battlefield face down as a 2/2 creature and the other into your graveyard. Turn it face up any time for its mana cost if it&apos;s a creature card.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/195.png" num="85">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/194.png" num="85">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3534,7 +3516,7 @@ At the beginning of your end step, put a +1/+1 counter on this creature if you l
 			<name>Conscripted Savior</name>
 			<text>When this creature enters, exile up to one target non-Mercenary creature you own. Return that card to the battlefield tapped under your control at the beginning of the next end step.
 Conspire (As you cast this spell, you may tap two untapped creatures you control that share a color with it. When you do, copy it and you may choose a new target for the copy.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/196.png" num="7">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/195.png" num="7">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3553,7 +3535,7 @@ Conspire (As you cast this spell, you may tap two untapped creatures you control
 			<text>Double strike
 Whenever you cast a multicolored spell, create a 4/4 blue Dragon creature token with flying.
 Exhaust — {3}{W}{U}{B}{R}{G}: Exile any number of multicolored cards from your graveyard. Copy each card exiled this way. You may cast the copies without paying their mana costs. (Activate each exhaust ability only once.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/197.png" num="36">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/196.png" num="36">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3570,7 +3552,7 @@ Exhaust — {3}{W}{U}{B}{R}{G}: Exile any number of multicolored cards from your
 		<card>
 			<name>Dictate of the Heavens</name>
 			<text>Converge — Reveal the top five cards of your library and separate them into two piles. An opponent chooses one of those piles. Put that pile into your hand. You may cast a nonland card with mana value X or less from the other pile without paying its mana cost, where X is the number of colors spent to cast this spell. Put the rest into your graveyard.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/198.png" num="47">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/197.png" num="47">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3587,7 +3569,7 @@ Exhaust — {3}{W}{U}{B}{R}{G}: Exile any number of multicolored cards from your
 			<name>Perfected Ascetic</name>
 			<text>When this creature enters, create a Judgment token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Honor target creature by putting a +1/+1 counter on it or condemn it by sacrificing it to draw a card. Activate only as a sorcery.&quot;)
 Whenever a creature you control with one or more counters on it dies, each opponent loses 1 life and you gain 1 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/199.png" num="100">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/198.png" num="100">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3606,7 +3588,7 @@ Whenever a creature you control with one or more counters on it dies, each oppon
 			<text>Haste
 Whenever this creature attacks, you may discard a card. If you do, draw a card.
 If you would draw a card while you have one or fewer cards in hand, you may instead exile the top two cards of your library. If you do, you may play those cards until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/200.png" num="119">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/199.png" num="118">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3625,7 +3607,7 @@ If you would draw a card while you have one or fewer cards in hand, you may inst
 			<text>Resonate 1 (Whenever this creature attacks, add {C}. This mana lasts until end of combat.)
 You may look at the top card of your library any time.
 You may cast creature spells from the top of your library, and you may cast those spells as though they had flash.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/201.png" num="151">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/200.png" num="150">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3643,7 +3625,7 @@ You may cast creature spells from the top of your library, and you may cast thos
 			<name>Rejuvenating Derrigoa</name>
 			<text>At the beginning of your end step, return any number of land cards from your graveyard to the battlefield tapped.
 Whenever you tap a land for mana, add an additional {G}.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/202.png" num="169">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/201.png" num="168">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3660,7 +3642,7 @@ Whenever you tap a land for mana, add an additional {G}.</text>
 			<name>Tanavir, Simulacra Ascetic</name>
 			<text>Whenever you cast a spell that&apos;s white, blue, black, or red, put a +1/+1 counter on Tanavir.
 {2W}{2U}{2B}{2R}: Double the number of +1/+1 counters on each creature you control.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/203.png" num="172">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/202.png" num="171">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3680,7 +3662,7 @@ Whenever you tap a land for mana, add an additional {G}.</text>
 Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
 [level 8+] Flying
 Whenever Drakkonfell attacks, you may search your library for a land card, put it onto the battlefield tapped, then shuffle. [3/3]</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/204.png" num="203">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/203.png" num="202">CCB</set>
 			<prop>
 				<layout>leveler</layout>
 				<side>front</side>
@@ -3695,7 +3677,7 @@ Whenever Drakkonfell attacks, you may search your library for a land card, put i
 			<name>Possibility Shaper</name>
 			<text>Prowess
 When this creature enters, you may search your library for an artifact, instant, or sorcery card with mana value 3 or less, reveal it, then shuffle and put that card on top.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/205.png" num="61">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/204.png" num="61">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3713,7 +3695,7 @@ When this creature enters, you may search your library for an artifact, instant,
 			<name>Valerie Starr, Eye for Talent</name>
 			<text>Once each turn, when you cast a noncreature spell, you may create a 1/1 red Citizen creature token.
 At the beginning of combat on your turn, Valerie Starr and creature tokens you control gain your choice of menace, haste, or +1/+0 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/206.png" num="138">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/205.png" num="137">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3732,7 +3714,7 @@ At the beginning of combat on your turn, Valerie Starr and creature tokens you c
 			<text>{T}: Add {C}.
 {T}, Pay 1 life: Add {G}.
 {3}{G}{G}: This land becomes a 5/4 Dinosaur creature with trample. It&apos;s still a land. Activate only as a sorcery. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/207.png" num="217">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/206.png" num="216">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3749,7 +3731,7 @@ At the beginning of combat on your turn, Valerie Starr and creature tokens you c
 			<text>{T}: Add {C}.
 {T}, Pay 1 life: Add {B}.
 {2}{B}{B}: This land becomes a 3/3 Dinosaur creature with menace. It&apos;s still a land. Activate only as a sorcery. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/208.png" num="218">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/207.png" num="217">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3766,7 +3748,7 @@ At the beginning of combat on your turn, Valerie Starr and creature tokens you c
 			<text>{T}: Add {C}.
 {T}, Pay 1 life: Add {W}.
 {2}{W}{W}: This land becomes a 3/4 Dinosaur creature with vigilance. It&apos;s still a land. Activate only as a sorcery. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/209.png" num="216">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/208.png" num="215">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3783,7 +3765,7 @@ At the beginning of combat on your turn, Valerie Starr and creature tokens you c
 			<text>{T}: Add {C}.
 {T}, Pay 1 life: Add {R}.
 {2}{R}{R}: This land becomes a 2/2 Dinosaur creature with double strike. It&apos;s still a land. Activate only as a sorcery. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/210.png" num="215">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/209.png" num="214">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3800,7 +3782,7 @@ At the beginning of combat on your turn, Valerie Starr and creature tokens you c
 			<text>{T}: Add {C}.
 {T}, Pay 1 life: Add {U}.
 {3}{U}{U}: This land becomes a 4/3 Dinosaur creature with flying. It&apos;s still a land. Activate only as a sorcery. (This effect lasts indefinitely.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/211.png" num="219">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/210.png" num="218">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3821,7 +3803,7 @@ This creature can&apos;t be blocked by creatures with power 2 or less.
 ---
 
 The next creature you control that enters this turn has bloodthirst 2. (If an opponent was dealt damage this turn, that creature enters with two +1/+1 counters on it.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/212.png" num="174">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/211.png" num="173">CCB</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -3841,7 +3823,7 @@ The next creature you control that enters this turn has bloodthirst 2. (If an op
 • You may pay {2}. If you do, draw a card.
 • Creatures you control get +1/+0 until end of turn.
 • Creatures you control get +0/+1 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/213.png" num="35">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/212.png" num="35">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3859,7 +3841,7 @@ The next creature you control that enters this turn has bloodthirst 2. (If an op
 			<name>Harvester of Blood</name>
 			<text>Flash
 At the beginning of each end step, if a creature died this turn, this creature connives. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/214.png" num="91">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/213.png" num="91">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3878,7 +3860,7 @@ At the beginning of each end step, if a creature died this turn, this creature c
 			<text>Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)
 Equipped creature gets +1/+1 and has flying and lifelink.
 Equip {3}</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/215.png" num="15">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/214.png" num="15">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3895,7 +3877,7 @@ Equip {3}</text>
 			<name>Talrand&apos;s Favored</name>
 			<text>Flying
 As an additional cost to cast an instant or sorcery spell, you may pay {U} and reveal this card from your hand. If you do, put it onto the battlefield tapped.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/216.png" num="67">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/215.png" num="67">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3914,7 +3896,7 @@ As an additional cost to cast an instant or sorcery spell, you may pay {U} and r
 			<text>As an additional cost to cast this spell, sacrifice a land or pay {2}.
 Create a tapped colorless land token named Everywhere with every basic land type.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/217.png" num="149">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/216.png" num="148">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3932,7 +3914,7 @@ Draw a card.</text>
 			<text>Ravenous (This creature enters with X +1/+1 counters on it. If X is 5 or more, draw a card when it enters.)
 Whenever an artifact or enchantment an opponent controls enters, put a +1/+1 counter on Krunamit, the Hexophage.
 When the fifth +1/+1 counter is put on Krunamit, destroy all artifacts and enchantments.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/218.png" num="162">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/217.png" num="161">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3950,7 +3932,7 @@ When the fifth +1/+1 counter is put on Krunamit, destroy all artifacts and encha
 			<name>Dotsgi the Unrelenting</name>
 			<text>Trample
 Exhaust — {X}{X}{R}: Destroy each artifact with mana value X or less. Put X +1/+1 counters on Dotsgi the Unrelenting. (Activate each exhaust ability only once.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/219.png" num="113">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/218.png" num="112">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3968,7 +3950,7 @@ Exhaust — {X}{X}{R}: Destroy each artifact with mana value X or less. Put X +1
 			<name>Blasphemy&apos;s Reward</name>
 			<text>This spell costs {1} less to cast for each creature and each planeswalker on the battlefield.
 Blasphemy&apos;s Reward deals 13 damage to target creature or planeswalker. If that creature or planeswalker would die this turn, exile it instead.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/220.png" num="111">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/219.png" num="110">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3987,7 +3969,7 @@ Blasphemy&apos;s Reward deals 13 damage to target creature or planeswalker. If t
 Flying
 When this creature enters, return each creature card not named Seraph of Voyages in your graveyard that was put there from the battlefield this turn to the battlefield.
 Evoke {1}{W}{W} (You may cast this spell for its evoke cost. If you do, it&apos;s sacrificed when it enters.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/221.png" num="28">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/220.png" num="28">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4006,7 +3988,7 @@ Evoke {1}{W}{W} (You may cast this spell for its evoke cost. If you do, it&apos;
 			<text>Whenever another nontoken creature with mana value 2 or less enters, investigate. Then if you control three or more Clues, transform Lunella, Werebeast Hunter. (To investigate, create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
 ---
 (Back): Queen Lu, Bloodmaw Alpha</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/222_front.png" num="18a">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/221_front.png" num="18a">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>front</side>
@@ -4026,7 +4008,7 @@ Evoke {1}{W}{W} (You may cast this spell for its evoke cost. If you do, it&apos;
 			<text>Whenever Queen Lu, Bloodmaw Alpha attacks, you may sacrifice an artifact or creature. If you do, create a 2/2 green Wolf creature token that is tapped and attacking. If you sacrificed a Clue this way, draw a card.
 ---
 (Front): Lunella, Werebeast Hunter</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/222_back.png" num="18b">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/221_back.png" num="18b">CCB</set>
 			<prop>
 				<layout>transform</layout>
 				<side>back</side>
@@ -4045,7 +4027,7 @@ Evoke {1}{W}{W} (You may cast this spell for its evoke cost. If you do, it&apos;
 			<name>Heartfelt Orator</name>
 			<text>Whenever you cast a permanent spell, put a +1/+1 counter on target creature you control.
 Formidable — {8}{G}{G}, Exile this creature: Draw cards equal to the greatest power among creatures you control, then put any number of creature cards from your hand onto the battlefield. Activate only if creatures you control have total power 8 or greater.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/224.png" num="156">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/223.png" num="155">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4064,7 +4046,7 @@ Formidable — {8}{G}{G}, Exile this creature: Draw cards equal to the greatest 
 			<text>Flying
 Whenever this creature or the creature it haunts attacks, you may sacrifice an artifact or creature. If you do, each opponent loses 2 life and you gain 2 life.
 Haunt (When this creature dies, exile it haunting target creature.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/225.png" num="80">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/224.png" num="80">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4082,7 +4064,7 @@ Haunt (When this creature dies, exile it haunting target creature.)</text>
 			<name>Haunted Starlet</name>
 			<text>Lifelink
 Whenever another creature you control with power 2 or less enters, you lose 1 life and create a 1/1 colorless Eldrazi Scion creature token with &quot;Sacrifice this creature: Add {C}.&quot; This ability triggers only once each turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/226.png" num="92">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/225.png" num="92">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4100,7 +4082,7 @@ Whenever another creature you control with power 2 or less enters, you lose 1 li
 			<name>Windcaller Mystic</name>
 			<text>Flash
 Whenever you draw your second card each turn, exile target creature. Until the end of its owner&apos;s next turn, its owner may cast it without paying its mana cost.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/227.png" num="72">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/226.png" num="72">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4119,7 +4101,7 @@ Whenever you draw your second card each turn, exile target creature. Until the e
 			<text>Flying
 Whenever this creature attacks, discard your hand, then draw two cards.
 Expressive {R} (When you discard this card, you may cast it from your graveyard for {R}. It can&apos;t block this turn. Sacrifice it when it deals damage.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/228.png" num="114">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/227.png" num="113">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4137,7 +4119,7 @@ Expressive {R} (When you discard this card, you may cast it from your graveyard 
 			<name>Skudge Newt</name>
 			<text>When this creature enters, mill four cards. You may put a land card from among them onto the battlefield tapped.
 Whenever this creature attacks while you control four or more differently named lands, it gets +2/+2 until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/229.png" num="170">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/228.png" num="169">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4155,7 +4137,7 @@ Whenever this creature attacks while you control four or more differently named 
 			<name>What&apos;s Yours is Mine</name>
 			<text>Exile the top two cards of your library, then exile the top two cards of target opponent&apos;s library. Until the end of your next turn, you may play those cards.
 Create two Treasure tokens.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/230.png" num="142">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/229.png" num="141">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4171,7 +4153,7 @@ Create two Treasure tokens.</text>
 		<card>
 			<name>Savannah Lions GX</name>
 			<text>Song of the Pride [b]GX[/b] — {1}{W}: Conjure a Glorious Anthem card into your hand. ({1}{W}{W} Enchantment: Creatures you control get +1/+1. Activate only one [b]GX[/b] ability per game.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/231.png" num="27">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/230.png" num="27">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4188,7 +4170,7 @@ Create two Treasure tokens.</text>
 		<card>
 			<name>Coronation Delayed</name>
 			<text>Counter target spell unless its controller pays {3}. If a creature spell is countered this way, put it into its owner&apos;s hand instead of into that player&apos;s graveyard, then draw a card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/232.png" num="45">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/231.png" num="45">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4204,7 +4186,7 @@ Create two Treasure tokens.</text>
 		<card>
 			<name>Hillhoarder Captain</name>
 			<text>At the beginning of your upkeep, create an Evolving Wilds token. (It&apos;s a land with &quot;{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.&quot;)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/233.png" num="157">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/232.png" num="156">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4221,7 +4203,7 @@ Create two Treasure tokens.</text>
 		<card>
 			<name>Evolving Wilds CCB</name>
 			<text>{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/234.png" num="7">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/233.png" num="7">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4238,7 +4220,7 @@ Create two Treasure tokens.</text>
 			<text>[+1]: Create a tapped colorless artifact token named Conch Shell with &quot;{T}: Add one mana of any color. Spend this mana only to cast permanent spells.&quot;
 [-1]: Reveal the top X cards of your library, where X is the number of card types among permanents you control. Put a permanent card from among them into your hand and the rest into your graveyard.
 [-3]: Create two 3/3 red Shark enchantment creature tokens.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/235.png" num="165">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/234.png" num="164">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4255,7 +4237,7 @@ Create two Treasure tokens.</text>
 		<card>
 			<name>Thirst for Secrets</name>
 			<text>Draw three cards. Then discard two cards unless you discard and instant or sorcery card.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/236.png" num="69">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/235.png" num="69">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4272,7 +4254,7 @@ Create two Treasure tokens.</text>
 			<name>Soul-Guided Sword</name>
 			<text>This creature and equipped creature each get +1/+1 for each nonland permanent you control.
 Reconfigure {2}{W} ({2}{W}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn&apos;t a creature.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/237.png" num="31">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/236.png" num="31">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4290,7 +4272,7 @@ Reconfigure {2}{W} ({2}{W}: Attach to target creature you control; or unattach f
 			<name>Ignorance</name>
 			<text>When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield.
 At the beginning of your upkeep, each opponent gains 1 life.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/238.png" num="17">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/237.png" num="17">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4307,7 +4289,7 @@ At the beginning of your upkeep, each opponent gains 1 life.</text>
 			<name>Keg, Iron Shepherd Traitor</name>
 			<text>Keg can&apos;t block.
 Sacrifice another creature: Keg gains lifelink and deathtouch until end of turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/239.png" num="94">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/238.png" num="94">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4325,7 +4307,7 @@ Sacrifice another creature: Keg gains lifelink and deathtouch until end of turn.
 			<name>Valiant Paladin</name>
 			<text>Whenever a creature becomes the target
 of a spell or ability you control, create a 1/1 white Spirit creature token with flying. This ability triggers only once each turn.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/240.png" num="37">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/239.png" num="37">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4342,7 +4324,7 @@ of a spell or ability you control, create a 1/1 white Spirit creature token with
 		<card>
 			<name>Biogenesis</name>
 			<text>Look at the top six cards of your library. You may put a permanent card with mana value 3 or less from among them onto the battlefield. When that permanent enters, create a token that&apos;s a copy of it. Put the rest of the cards on the bottom of your library in a random order.</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/241.png" num="150">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/240.png" num="149">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4360,7 +4342,7 @@ of a spell or ability you control, create a 1/1 white Spirit creature token with
 			<text>As long it&apos;s not an opponent&apos;s combat phase, Viano, New Era Blastblight is a 3/3 Dragon with flying and first strike. (In all zones.)
 [+1]: Whenever a creature you control attacks this turn, add {R}. Until end of combat, you don&apos;t lose this mana as steps and phases end.
 [-3]: Destroy target artifact or land. Its controller creates a Mana Confluence token. (It&apos;s a land with &quot;{T}, Pay 1 life: Add one mana of any color.)</text>
-			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/242.png" num="140">CCB</set>
+			<set rarity="rare" picurl="https://timespiraled.github.io/sets/CCB-files/img/241.png" num="139">CCB</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
