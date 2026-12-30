@@ -1,4 +1,53 @@
-﻿VERSION 17 CHANGELOG
+﻿VERSION 18 CHANGELOG
+====================
+
+Speaker for the Castaways added.
+Endoscopion added.
+Secure added.
+Kakomantis Eskatos added.
+Burn It All added.
+Daughter of the Riven Sun added.
+Rotting Vanquisher added.
+Assassin's Shard added.
+Geltriel the Trickster added.
+Altar of the Damned added.
+Perfect Evasion added.
+Tempered Training added.
+Carrot Whisperer added.
+Toy Modeler added.
+Sih's Servant added.
+Underworks Scavenger added.
+Rapid Genesis added.
+Spirited Conviction added.
+Thunderfoot Grounds added.
+Ferocious Starmane added.
+Amateur Occultists added.
+Ajani, the Guiding Light added.
+Thing from the Bayou added.
+Lord of Fangs added.
+Auditor of Impulses added.
+Improvising Bandit added.
+Cryptspinner added.
+
+The Puzzlebox removed.
+Gear removed.
+Clue removed.
+Copy removed.
+Evolving Wilds removed.
+
+Faerie
+
+Kindness
+
+Better Days Will Come
+rules_text: As an additional cost to cast this spell, sacrifice a land or pay {2}.
+Create a tapped colorless land token named Everywhere with every basic land type.
+Draw a card. => As an additional cost to cast this spell, sacrifice a land or pay {3}.
+Create a tapped colorless land token named Everywhere with every basic land type.
+Draw a card.
+
+
+VERSION 17 CHANGELOG
 ====================
 
 Dark is the Night added.
