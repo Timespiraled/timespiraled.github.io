@@ -1,4 +1,119 @@
-﻿VERSION 23 CHANGELOG
+﻿VERSION 24 CHANGELOG
+====================
+
+Papercraft Prodigy added.
+Inferno Slash added.
+Lord Jessavere added.
+Deeproot Zealot added.
+Synthetic Life added.
+Contraband Halo added.
+Embodied Fury added.
+Truestrike added.
+Far-Seeking Angler added.
+Haruki, Ofuda Duelist added.
+Run Hot added.
+Daiju's Moonsea Barge added.
+The Gate of Divinity added.
+Commerce Sector added.
+Disposal Sector added.
+Entertainment Sector added.
+Game Sector added.
+Garden Sector added.
+Industrial Sector added.
+Infrastructure Sector added.
+Mining Sector added.
+Research Sector added.
+Transit Sector added.
+Gilded Cage added.
+Dreamspeaker Apprentice added.
+Possessed Pistol added.
+Artificial Raiment added.
+Delve the Lost Caverns added.
+
+Lunar Luster removed.
+! removed.
+
+Scroll Scouting
+rules_text: Draw two cards, then discard a card.
+[i]Skill tree[/i] — {5}{U}{U}, Exile this card from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among permanents you control and/or cards you own exiled this turn. => Draw two cards, then discard a card.
+[i]Delirium[/i] — {5}{U}{U}, Exile this card from your graveyard: Create The Elder Scroll, a legendary artifact token with “At the beginning of your first main phase, add {C}{C}{C},” and “{T}: Draw three cards.” Activate only if there are four or more card types among cards in your graveyard.
+
+Breathtaking Vista
+type: Land => Land — Plains Island
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {W} or {U}. => [i]({T}: Add {W} or {U}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Fragrant Basin
+type: Land => Land — Island Mountain
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {U} or {R}. => [i]({T}: Add {U} or {R}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Gentle Clearing
+type: Land => Land — Mountain Forest
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {R} or {G}. => [i]({T}: Add {R} or {G}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Impressive Peak
+type: Land => Land — Mountain Plains
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {R} or {W}. => [i]({T}: Add {R} or {W}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Inspiring Cairn
+type: Land => Land — Swamp Mountain
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {B} or {R}. => [i]({T}: Add {B} or {R}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Picturesque Field
+type: Land => Land — Forest Plains
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {G} or {W}. => [i]({T}: Add {G} or {W}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Placid Icescape
+type: Land => Land — Island Swamp
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {U} or {B}. => [i]({T}: Add {U} or {B}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Promising Overlook
+type: Land => Land — Plains Swamp
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {W} or {B}. => [i]({T}: Add {W} or {B}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Refreshing Spring
+type: Land => Land — Forest Island
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {G} or {U}. => [i]({T}: Add {G} or {U}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Resplendent Moor
+type: Land => Land — Swamp Forest
+rules_text: You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+{T}: Add {B} or {G}. => [i]({T}: Add {B} or {G}.)[/i]
+You may have this land enter tapped. When you don't, target opponent may scry 1 at the beginning of their next upkeep.
+
+Dreadland Tyrant
+rules_text: Flying, lifelink
+[i]Morbid[/i] — At the beginning of each end step, if a creature died this turn, surveil 2.
+{1}{B}, Discard this card: Create two 1/1 black Warrior creature tokens with “This creature can't block.” => Flying, lifelink
+At the beginning of each end step, surveil 2 if a creature died this turn.
+{1}{B}, Discard this card: Create two 1/1 black Warrior creature tokens with “This creature can't block.”
+
+Rotting Vanquisher
+rules_text: Vigilance, trample
+When Rotting Vanquisher enters or you scavenge it, search your library for a creature card, put it into your hand, then shuffle.
+Scavenge {4}{G}{G} [i]({4}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i] => Vigilance, trample
+When Rotting Vanquisher enters or a creature scavenges it, search your library for a creature card, put it into your hand, then shuffle.
+Scavenge {4}{G}{G} [i]({4}{G}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+
+
+VERSION 23 CHANGELOG
 ====================
 
 Hyzalinth, High Ascendant added.
