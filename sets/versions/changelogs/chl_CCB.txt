@@ -1,4 +1,27 @@
-﻿VERSION 22 CHANGELOG
+﻿VERSION 23 CHANGELOG
+====================
+
+Hyzalinth, High Ascendant added.
+Divine Deliverance added.
+The Queen in Red added.
+Raye's Searing Prayer added.
+Mirrorbloom added.
+Snark, Who Consumes added.
+Duskmantle, House of Traitors added.
+Nivix, Towers of Discovery added.
+Novijen, Evolution's Core added.
+Orzhova, Gilded Cathedral added.
+Prahv, Spires of Authority added.
+Rix Madii, Demon's Palace added.
+Skarrg, Monument to Defiance added.
+Sunhome, Radiant Fortress added.
+Svogthos, the Deathless Hall added.
+Vitu-Ghazi, Branching Garden added.
+! added.
+
+
+
+VERSION 22 CHANGELOG
 ====================
 
 No changes.
