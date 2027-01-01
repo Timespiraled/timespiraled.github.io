@@ -1,4 +1,17 @@
-﻿VERSION 25 CHANGELOG
+﻿VERSION 26 CHANGELOG
+====================
+
+Slayer of Champions added.
+
+Goremound removed.
+
+Patina Druid
+cost: {1}{G}{G} => {2}{G}
+
+Crossroads Prowler
+
+
+VERSION 25 CHANGELOG
 ====================
 
 Second-Hand Enforcer added.
