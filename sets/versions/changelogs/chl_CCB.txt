@@ -1,4 +1,24 @@
-﻿VERSION 27 CHANGELOG
+﻿VERSION 28 CHANGELOG
+====================
+
+Solara's Severence added.
+Shimmerplume Phoenix added.
+Vortex Dancer added.
+
+Meteor Caller removed.
+Ebb, the Amorphous removed.
+
+Truestrike
+
+Slayer of Champions
+rules_text: When this creature enters, destroy up to one target creature or planeswalker. You lose 2 life if it wasn't legendary.
+Evoke {1}{B} [i](You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)[/i] => Flash
+When this creature enters, choose creature or planeswalker. Target player sacrifices a permanent of the chosen type.
+Evoke {1}{B} [i](You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.)[/i]
+pt: 3/3 => 3/2
+
+
+VERSION 27 CHANGELOG
 ====================
 
 Frag added.
