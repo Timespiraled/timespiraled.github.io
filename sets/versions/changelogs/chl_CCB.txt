@@ -1,4 +1,58 @@
-﻿VERSION 24 CHANGELOG
+﻿VERSION 25 CHANGELOG
+====================
+
+Second-Hand Enforcer added.
+Ayeshi, Student of Ghostfire added.
+Iris, Tomebound added.
+
+Iris, Starling Captain removed.
+Ugin, Ghostflame Scholar removed.
+
+Crest
+rules_text: Return target nonland permanent to its owner's hand.
+Investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i] => Return target nonland permanent to its owner's hand.
+Investigate. [i](Create a Clue token.)[/i]
+
+Riddle-Eater
+rules_text: At the beginning of your upkeep, you lose 1 life and choose one —
+• Investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this artifact: Draw a card.”)[/i]
+• You may sacrifice an artifact. If you do, draw a card. => At the beginning of your upkeep, you lose 1 life and choose one —
+• Investigate. [i](Create a Clue token.)[/i]
+• You may sacrifice an artifact. If you do, draw a card.
+
+Veles' Blessing
+rules_text: Enchant permanent
+When this Aura enters, return target creature card with mana value 3 or less from your graveyard to the battlefield. You may attach this Aura to it.
+Enchanted permanent gets +2/+2 and has lifelink as long as its a creature. => Enchant permanent
+When this Aura enters, return target creature card with mana value 3 or less from your graveyard to the battlefield. You may attach this Aura to it.
+Enchanted permanent gets +2/+2 and has lifelink as long as it's a creature.
+
+Donnybrook
+rules_text: Target creature you control fights target creature you don't control.
+Investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i] => Target creature you control fights target creature you don't control.
+Investigate. [i](Create a Clue token.)[/i]
+
+Thalia, Champion of Herons
+rules_text: First strike
+If an opponent would draw a card except the first one in each of their draw steps or one caused by an ability of a Clue, they investigate instead. [i](To investigate, create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i] => First strike
+If an opponent would draw a card except the first one in each of their draw steps or one caused by an ability of a Clue, they investigate instead. [i](To investigate, create a Clue token.)[/i]
+
+Thraben Specter
+rules_text: Flying
+{2}{U}: Investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i] => Flying
+{2}{U}: Investigate. [i](Create a Clue token.)[/i]
+
+Lunella, Werebeast Hunter
+rules_text: Whenever another nontoken creature with mana value 2 or less enters, investigate. Then if you control three or more Clues, transform Lunella, Werebeast Hunter. [i](To investigate, create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i] => Whenever another nontoken creature with mana value 2 or less you control enters, investigate. Then if you control three or more Clues, transform Lunella, Werebeast Hunter. [i](To investigate, create a Clue token.)[/i]
+
+Cold Case
+rules_text: At the beginning of your upkeep, exile each opponent's graveyard.
+{2}, Sacrifice this Clue: Draw a card. => At the beginning of your upkeep, exile each opponent's graveyard. If no cards were exiled this way, surveil 1.
+{2}, Sacrifice this Clue: Draw a card.
+flavor_text: [i]“This case has been opened by five investigators, who all later wished they hadn't. Be forewarned.”[/i] => [i]Five investigators have opened it, and all later wished they hadn't.[/i]
+
+
+VERSION 24 CHANGELOG
 ====================
 
 Papercraft Prodigy added.
