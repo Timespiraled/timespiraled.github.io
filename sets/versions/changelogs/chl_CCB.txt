@@ -1,4 +1,44 @@
-﻿VERSION 26 CHANGELOG
+﻿VERSION 27 CHANGELOG
+====================
+
+Frag added.
+
+Self-Destructing Message removed.
+
+Aether Smuggler
+rules_text: Instant and sorcery spells you cast cost {1} less to cast.
+Exhaust — {3}{U}: Return target instant or sorcery card from your graveyard to your hand. Put a +1/+1 counter on this creature. [i](Activate each exhaust ability only once.)[/i] => The first noncreature spell you cast each turn costs {1} less to cast.
+Exhaust — {3}{U}: Return target instant or sorcery card from your graveyard to your hand. Put a +1/+1 counter on this creature. [i](Activate each exhaust ability only once.)[/i]
+
+Wildheart Guardian
+type: Creature — Centaur Druid Warrior => Creature — Centaur Druid
+rules_text: Haste
+As long as you control six or more lands, this creature gets +2/+2 and has trample.
+When this creature enters, you may search your library for a land card, reveal it, then shuffle and put that card on top. => Trample
+When this creature enters, create a 1/1 green Saproling creature token.
+When this creature dies, distribute a +1/+1 counter and a trample counter among up to two target creatures you control.
+
+Chartskimmer
+rules_text: Flash
+Flying
+Whenever this creature enters or deals combat damage to a player or planeswalker, you may sacrifice it. If you do, draw two cards, then discard a card unless you attacked this turn. => Flying
+Whenever you cast a noncreature spell, up to one target creature gets +1/+0 and gains flying until end of turn.
+
+Dreadland Tyrant
+rules_text: Flying, lifelink
+At the beginning of each end step, surveil 2 if a creature died this turn.
+{1}{B}, Discard this card: Create two 1/1 black Warrior creature tokens with “This creature can't block.” => Impending 5—{1}{B} [i](If you cast this spell for its impending cost, it enters with five time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.)[/i]
+Flying, lifelink
+At the beginning of your upkeep, you lose 1 life and create a 1/1 black Warrior creature token with “This creature can't block.”
+
+Dark is the Night
+type: Enchantment => Sorcery
+rules_text: When this enchantment enters, create a 1/1 white Spirit creature token with flying.
+{2}{B}, Sacrifice a creature and this enchantment: Return up to two target creature cards from your graveyard to your hand. => Overload {1}{B}{B} [i](You may cast this spell for its overload cost. If you do, change “target” in its text to “each.”)[/i]
+Target creature gets -2/-2 until end of turn. Surveil 1.
+
+
+VERSION 26 CHANGELOG
 ====================
 
 Slayer of Champions added.
