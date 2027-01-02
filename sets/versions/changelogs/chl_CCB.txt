@@ -1,4 +1,12 @@
-﻿VERSION 29 CHANGELOG
+﻿VERSION 30 CHANGELOG
+====================
+
+Brave Little Yakling added.
+
+Savannah Lions GX removed.
+
+
+VERSION 29 CHANGELOG
 ====================
 
 Imoti, Dread Celebrant added.
