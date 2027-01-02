@@ -1,4 +1,46 @@
-﻿VERSION 28 CHANGELOG
+﻿VERSION 29 CHANGELOG
+====================
+
+Imoti, Dread Celebrant added.
+Goldblossom Angel added.
+Pendragon, the Last Knight added.
+Dracolich's Mastery added.
+Bloodhound Knight added.
+Choice of Blasphemies added.
+Challenge of the Ring added.
+Cadmus, Power Broker added.
+Convergent Cairn added.
+Thousand Moons Monument added.
+
+Varus, Calamity Architect removed.
+Deathweaver removed.
+Tzuhan, the Last Heir removed.
+Dictate of the Heavens removed.
+Perfected Ascetic removed.
+Rejuvenating Derrigoa removed.
+Drakkonfell, First Starkarve removed.
+Far-Seeking Angler removed.
+Run Hot removed.
+The Gate of Divinity removed.
+
+Weeping Veil
+cost: {1}{W}{W} => {2}{W}
+
+Tarre, Hands That Feed
+cost: {1}{B}{B} => {2}{B}
+pt: 2/3 => 2/2
+
+Beast of the Coiling Abyss
+rules_text: This spell can't be countered.
+Inspirit {1}{G} [i]({1}{G}: Put a +1/+1 counter on this and up to one other creature. That creature gains the following abilities until end of turn. Activate only as a sorcery and only once.)[/i]
+Vigilance, trample
+Whenever this creature deals 5 or more damage to a player, draw a card. => This spell can't be countered.
+Inspirit {1}{G} [i]({1}{G}: If this creature has no +1/+1 counters on it, put one on this and up to one other target creature. That creature gains the following abilities until end of turn. Activate only as a sorcery.)[/i]
+Vigilance, trample
+Whenever this creature deals 5 or more damage to a player, draw a card.
+
+
+VERSION 28 CHANGELOG
 ====================
 
 Solara's Severence added.
